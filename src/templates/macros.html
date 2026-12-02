@@ -1,0 +1,96 @@
+{% macro pic(name, alt, sizes="100vw", eager=false, cls="") -%}
+{%- set m = img[name] -%}
+{%- set ws = m.widths -%}
+<img src="/img/{{ name }}-{{ ws[1] if ws|length > 1 else ws[0] }}.webp"
+     srcset="{% for w in ws %}/img/{{ name }}-{{ w }}.webp {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}"
+     sizes="{{ sizes }}" width="{{ m.w }}" height="{{ m.h }}" alt="{{ alt }}"{% if cls %} class="{{ cls }}"{% endif %}
+     {% if eager %}fetchpriority="high" decoding="async"{% else %}loading="lazy" decoding="async"{% endif %}>
+{%- endmacro %}
+
+{% macro icon(n) -%}
+{%- if n == 'phone' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+{%- elif n == 'pin' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+{%- elif n == 'mail' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+{%- elif n == 'clock' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+{%- elif n == 'cal' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+{%- elif n == 'fb' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.8C11.3 2 10.3 3.4 10.3 5.9V8H8v3.2h2.3V22H14V11.2h2.7L17 8z"/></svg>
+{%- elif n == 'ig' -%}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 7c-.1-1.6-.4-3-1.6-4.2C19.1 1.6 17.6 1.2 16 1.1 14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.6 3.7 2.8 2.5 4 2.1 5.4 2.1 7 2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2 1.3 1.2 2.7 1.6 4.3 1.7 1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.7 1.2-1.2 1.6-2.6 1.6-4.2.1-1.6.1-6.4 0-8zm-2.1 9.9c-.3.9-1 1.5-1.9 1.9-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4c-.9-.3-1.5-1-1.9-1.9-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9c.3-.9 1-1.5 1.9-1.9C7.4 2.8 10.5 3 12 3s4.6-.1 5.9.4c.9.3 1.5 1 1.9 1.9.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></svg>
+{%- endif -%}
+{%- endmacro %}
+
+{% macro card(t, cats_by_id, sizes="(max-width:600px) 100vw, (max-width:980px) 50vw, 380px") -%}
+<article class="card reveal" data-cat="{{ t.category }}">
+  <div class="card__img">{{ pic(t.img, t.short_name ~ " – " ~ cats_by_id[t.category].name ~ " a Gallarate", sizes) }}</div>
+  <div class="card__body">
+    <div class="card__tag">{{ cats_by_id[t.category].name }}</div>
+    <h3><a href="/trattamenti/{{ t.slug }}/">{{ t.short_name }}</a></h3>
+    <p>{{ t.short }}</p>
+    <span class="link-arrow" aria-hidden="true">Scopri</span>
+  </div>
+</article>
+{%- endmacro %}
+
+{% macro contact_form(id, title="Richiedi una consulenza gratuita", subtitle="") -%}
+<div class="form-card">
+  <h2 class="h3" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">{{ title }}</h2>
+  {% if subtitle %}<p style="color:var(--muted)">{{ subtitle }}</p>{% endif %}
+  <form class="form" action="{{ site.form_endpoint }}" method="POST" data-ajax="{{ id }}">
+    <input type="hidden" name="_subject" value="Nuova richiesta dal sito – {{ title }}">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="Pagina" value="{{ page.path }}">
+    <div class="hp" aria-hidden="true"><label for="{{ id }}-h">Non compilare</label><input id="{{ id }}-h" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+    <div><label for="{{ id }}-n">Nome e cognome *</label><input id="{{ id }}-n" name="Nome" required autocomplete="name"></div>
+    <div><label for="{{ id }}-t">Telefono *</label><input id="{{ id }}-t" name="Telefono" type="tel" required autocomplete="tel" inputmode="tel"></div>
+    <div><label for="{{ id }}-e">Email</label><input id="{{ id }}-e" name="email" type="email" autocomplete="email"></div>
+    <div><label for="{{ id }}-s">Sono interessata a</label>
+      <select id="{{ id }}-s" name="Tipologia">
+        <option>Trattamenti corpo</option><option>Trattamenti viso</option><option>Epilazione laser</option><option>Parrucchiere</option><option>Offerta nuove clienti</option><option>Altro</option>
+      </select></div>
+    <div class="full"><label for="{{ id }}-m">Messaggio</label><textarea id="{{ id }}-m" name="Messaggio" placeholder="Raccontaci cosa desideri e quando preferisci essere richiamata"></textarea></div>
+    <label class="consent full"><input type="checkbox" required name="Consenso privacy" value="Sì"> <span>Ho letto l'<a href="{{ site.privacy_url }}" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattata. *</span></label>
+    <div class="full"><button class="btn btn--gold" type="submit">Invia la richiesta</button></div>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+</div>
+{%- endmacro %}
+
+{% macro hours_list(cls="hours") -%}
+<ul class="{{ cls }}">
+{% for h in site.hours %}<li{% if not h.open %} class="closed"{% endif %}><span>{{ h.days }}</span><span>{% if h.open %}{{ h.open }} – {{ h.close }}{% else %}Chiuso{% endif %}</span></li>
+{% endfor %}</ul>
+{%- endmacro %}
+
+{% macro faq_list(faqs) -%}
+<div class="faq">
+{% for f in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}</div>
+{%- endmacro %}
+
+{% macro crumbs(items) -%}
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+{% for c in items %}<li>{% if not loop.last %}<a href="{{ c.path }}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}</li>{% endfor %}
+</ol></nav>
+{%- endmacro %}
+
+{% macro page_hero(title, lead, bg, items, extra="") -%}
+<section class="phero">
+  <div class="phero__bg">{{ pic(bg, "", "100vw", true) }}</div>
+  <div class="wrap">
+    {{ crumbs(items) }}
+    <h1>{{ title }}</h1>
+    {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+    {{ extra }}
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro cta_band(title="Prenota la tua consulenza gratuita", text="Ti ascoltiamo, analizziamo le tue esigenze e ti proponiamo il percorso più adatto. Senza impegno.") -%}
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div><h2>{{ title }}</h2><p>{{ text }}</p></div>
+      <div class="btns"><a class="btn btn--gold" href="/appointment/">Prenota ora</a><a class="btn btn--ghost" style="color:#fff" href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></div>
+    </div>
+  </div>
+</section>
+{%- endmacro %}

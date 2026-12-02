@@ -1,0 +1,525 @@
+{
+ "elena-laura-fino-centro-estetico-gallarate": {
+  "w": 529,
+  "h": 568,
+  "widths": [
+   480,
+   529
+  ]
+ },
+ "team-la-charmerie-gallarate": {
+  "w": 1000,
+  "h": 750,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "elena-e-laura-fondatrici-la-charmerie": {
+  "w": 1350,
+  "h": 1080,
+  "widths": [
+   480,
+   800,
+   1200,
+   1350
+  ]
+ },
+ "titolari-la-charmerie-gallarate": {
+  "w": 934,
+  "h": 623,
+  "widths": [
+   480,
+   800,
+   934
+  ]
+ },
+ "elena-fino-beauty-director": {
+  "w": 296,
+  "h": 421,
+  "widths": [
+   296
+  ]
+ },
+ "laura-fino-hair-director": {
+  "w": 296,
+  "h": 421,
+  "widths": [
+   296
+  ]
+ },
+ "giovanna-hair-specialist": {
+  "w": 296,
+  "h": 421,
+  "widths": [
+   296
+  ]
+ },
+ "consulenza-colore-capelli-gallarate": {
+  "w": 1600,
+  "h": 2042,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-viso-centro-estetico-gallarate": {
+  "w": 1600,
+  "h": 2042,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "massaggio-viso-anti-age": {
+  "w": 1600,
+  "h": 1896,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "analisi-pelle-skin-scanner": {
+  "w": 246,
+  "h": 246,
+  "widths": [
+   246
+  ]
+ },
+ "perfect-body-trattamento-corpo": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "pure-skin-pulizia-viso": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "acconciature-gallarate": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "global-age-performance-anti-age": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "onda-acustica-cellulite": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "pressoterapia-gallarate": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "biolift-effetto-lifting": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "colorazioni-bio-capelli": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "new-skin-scrub-corpo": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "perfect-skin-peeling-viso": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "stiratura-capelli": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "epilazione-laser-diodo-808": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "hair-extension-gallarate": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "oxy-station-capelli": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "personal-bio-trainer-dhea": {
+  "w": 1000,
+  "h": 780,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "rimodellamento-corpo-tecnologia": {
+  "w": 1000,
+  "h": 1000,
+  "widths": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "parrucchiera-styling-salone": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "taglio-capelli-donna-gallarate": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "lavaggio-capelli-salone": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-anticaduta-cuoio-capelluto": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "piega-capelli-salone": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "ricostruzione-capelli-piega": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "consulenza-parrucchiere-gallarate": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "tecnologia-trattamenti-corpo": {
+  "w": 1600,
+  "h": 1680,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bendaggio-gambe-drenante": {
+  "w": 1600,
+  "h": 999,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bendaggio-elastocompressivo": {
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "prodotti-professionali-corpo": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "massaggio-corpo-addome": {
+  "w": 1600,
+  "h": 661,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-addome-rimodellante": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "onda-acustica-addome": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "onda-acustica-trattamento-corpo": {
+  "w": 1600,
+  "h": 936,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-viso-siero": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "massaggio-viso-rilassante": {
+  "w": 1600,
+  "h": 1680,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "massaggio-viso-relax": {
+  "w": 1600,
+  "h": 726,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "analisi-viso-tecnologia": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "cosmetici-professionali-la-charmerie": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "epilazione-laser-trattamento": {
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "peeling-viso-professionale": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "skin-led-mask-maschera-viso": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "elena-fino-cosmetici": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-viso-idratante": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "trattamento-viso-tecnologia": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "team-banner": {
+  "w": 1600,
+  "h": 416,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "logo-la-charmerie": {
+  "w": 1080,
+  "h": 420,
+  "logo": true
+ },
+ "logo-la-charmerie-bianco": {
+  "w": 1080,
+  "h": 420,
+  "logo": true
+ },
+ "logo-la-charmerie-tondo": {
+  "w": 512,
+  "h": 512,
+  "logo": true
+ }
+}

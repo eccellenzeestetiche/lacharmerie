@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, card, page_hero, cta_band, faq_list, contact_form with context %}
+{% block content %}
+{{ page_hero(cat.h1, cat.lead, cat.img, page.crumbs) }}
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal prose">
+      <span class="eyebrow">{{ cat.name }} · Gallarate</span>
+      {% for p in cat.body %}<p>{{ p }}</p>{% endfor %}
+      <div class="btns mt-2"><a class="btn btn--gold" href="/appointment/">Prenota una consulenza</a><a class="btn btn--ghost" href="/il-metodo/">Il metodo</a></div>
+    </div>
+    <div class="split__media reveal" style="border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)">
+      {{ pic(cat_photo, cat.name ~ " a Gallarate – La Charmerie", "(max-width:900px) 92vw, 560px") }}
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">I trattamenti</span><h2>{{ cat.name }} da La Charmerie</h2></div>
+    <div class="cards mt-2">
+      {% for t in items if t.category == cat.id %}{{ card(t, cats_by_id) }}{% endfor %}
+    </div>
+    {% if extra_services %}
+    <div class="center mt-2 reveal">
+      <h3>Inoltre</h3>
+      <ul class="areas" style="justify-content:center">{% for s in extra_services %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% if cat_offer %}
+<section class="section section--dark">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Offerta nuove clienti</span>
+      <h2>{{ cat_offer.name }} a <em class="gold">{{ cat_offer.price }} €</em></h2>
+      <p>Anziché {{ cat_offer.old_price }} €. Il modo migliore per conoscere il nostro metodo.</p>
+      <a class="btn btn--gold" href="/appointment/?offerta={{ cat_offer.category }}">Richiedi ora</a>
+    </div>
+    <div class="reveal"><ul class="checks">{% for i in cat_offer['items'] %}<li style="color:#e2d9ce">{{ i }}</li>{% endfor %}</ul></div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Domande frequenti</span><h2>{{ cat.name }}: le risposte</h2></div>
+    <div class="mt-2">{{ faq_list(cat_faq) }}</div>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

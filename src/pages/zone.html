@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band, faq_list, icon with context %}
+{% block content %}
+{{ page_hero("Centro estetico vicino a te: Gallarate e dintorni", "Cerchi un centro estetico o un parrucchiere vicino a te? La Charmerie è a Gallarate, facilmente raggiungibile da tutta la zona tra Busto Arsizio, Malpensa e il Varesotto.", "titolari-la-charmerie-gallarate", page.crumbs) }}
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal prose">
+      <span class="eyebrow">Dove siamo</span>
+      <h2>Via Egidio Checchi 3, <em class="gold">Gallarate</em></h2>
+      <p>Il nostro centro si trova nel cuore di Gallarate (VA), in Via Egidio Checchi 3. Molte delle nostre clienti arrivano dai quartieri della città – Crenna, Cedrate, Arnate, Madonna in Campagna, Caiello, Moriggia – e dai comuni vicini: per loro La Charmerie è il centro estetico e il parrucchiere "sotto casa", con la qualità di un centro specializzato.</p>
+      <p>Se stai cercando un <strong>centro estetico vicino a te</strong> nella zona di Gallarate, Busto Arsizio, Cardano al Campo, Cassano Magnago o Samarate, siamo a pochi minuti di auto.</p>
+      <div class="btns mt-2"><a class="btn btn--gold" href="{{ site.directions_url }}" target="_blank" rel="noopener">Calcola il percorso</a><a class="btn btn--ghost" href="/appointment/">Prenota</a></div>
+    </div>
+    <div class="reveal">
+      <div class="box">
+        <h3>Distanze indicative da La Charmerie</h3>
+        <ul class="hours">
+          {% for a in site.areas %}<li><span>{{ a.name }}{% if a.note %}<br><small style="color:var(--muted)">{{ a.note }}</small>{% endif %}</span><span>{% if a.km == "0" %}in città{% else %}≈ {{ a.km }} km{% endif %}</span></li>
+          {% endfor %}
+        </ul>
+        <p style="font-size:.8rem;color:var(--muted);margin:12px 0 0">Distanze stradali approssimative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Cosa trovi da noi</span><h2>Tutto in un unico centro</h2></div>
+    <div class="grid2 mt-2" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      {% for c in cats %}
+      <a class="box reveal" href="{{ c.path }}" style="text-decoration:none">
+        <h3>{{ c.name }}</h3>
+        <p style="color:var(--muted)">{{ c.lead[:150] }}…</p>
+        <span class="link-arrow">Scopri</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Domande frequenti</span><h2>Raggiungere La Charmerie</h2></div>
+    <div class="mt-2">{{ faq_list(page.faq) }}</div>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

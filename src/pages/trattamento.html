@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, card, page_hero, cta_band, faq_list, contact_form, hours_list, icon with context %}
+{% block content %}
+{{ page_hero(t.h1, t.short, t.img, page.crumbs) }}
+
+<section class="section">
+  <div class="wrap tdetail">
+    <article class="prose">
+      <div class="feature-img reveal">{{ pic(t.img, t.name ~ " a Gallarate – La Charmerie", "(max-width:980px) 92vw, 760px") }}</div>
+      <h2>Cos'è {{ t.short_name }}</h2>
+      {% for p in t.intro %}<p>{{ p }}</p>{% endfor %}
+
+      <div class="grid2 mt-2">
+        <div class="box"><h3>Per chi è indicato</h3><ul class="checks">{% for x in t.for_whom %}<li>{{ x }}</li>{% endfor %}</ul></div>
+        <div class="box"><h3>I benefici</h3><ul class="checks">{% for x in t.benefits %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      </div>
+
+      <h2>Come si svolge da La Charmerie</h2>
+      <p>Come ogni percorso del nostro <a href="/il-metodo/">Metodo Estetico-Scientifico</a>, anche {{ t.short_name }} segue un protocollo preciso:</p>
+      <ol class="steps">{% for s in t.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+
+      {% if offer %}
+      <div class="box box--dark mt-2">
+        <span class="eyebrow">Offerta nuove clienti</span>
+        <h3>{{ offer.name }}: {{ offer.price }} € <s style="color:#9a8f83;font-size:.7em">{{ offer.old_price }} €</s></h3>
+        <p style="margin-bottom:18px">Inizia con il nostro percorso di prova e scopri il metodo La Charmerie.</p>
+        <a class="btn btn--gold" href="/appointment/?offerta={{ offer.category }}">Richiedi l'offerta</a>
+      </div>
+      {% endif %}
+
+      <h2>Domande frequenti su {{ t.short_name }}</h2>
+    </article>
+    <aside class="aside">
+      <div class="box box--dark">
+        <h3>Prenota {{ t.short_name }}</h3>
+        <p>Consulenza iniziale gratuita, con analisi e percorso su misura.</p>
+        <div class="btns"><a class="btn btn--gold" href="/appointment/?trattamento={{ t.slug }}">Prenota</a><a class="btn btn--ghost" style="color:#fff" href="tel:{{ site.phone_e164 }}">Chiama</a></div>
+      </div>
+      <div class="box">
+        <h3>Dove e quando</h3>
+        <p style="margin-bottom:10px"><a href="{{ site.directions_url }}" target="_blank" rel="noopener">{{ site.address.street }}, {{ site.address.city }}</a></p>
+        {{ hours_list() }}
+      </div>
+    </aside>
+  </div>
+  <div class="wrap" style="margin-top:-10px">{{ faq_list(t.faq) }}</div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Potrebbe interessarti</span><h2>Trattamenti correlati</h2></div>
+    <div class="cards mt-2">{% for r in related %}{{ card(r, cats_by_id) }}{% endfor %}</div>
+    <div class="center mt-2"><a class="link-arrow" href="{{ cat.path }}">Tutti i {{ cat.name|lower }} a Gallarate</a></div>
+  </div>
+</section>
+{{ cta_band("Vuoi provare " ~ t.short_name ~ "?") }}
+{% endblock %}

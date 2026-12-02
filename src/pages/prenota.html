@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, contact_form, hours_list, icon with context %}
+{% block content %}
+{{ page_hero("Prenota un appuntamento", "Compila il modulo: verrai richiamata per fissare il tuo appuntamento da La Charmerie, a Gallarate.", "analisi-viso-tecnologia", page.crumbs) }}
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="reveal">{{ contact_form("prenota", "Prenota ora", "Verrai richiamata per fissare un appuntamento.") }}</div>
+    <div class="reveal">
+      <span class="eyebrow">Consulenza professionale</span>
+      <h2>Ricevi una <em class="gold">consulenza estetica</em> su misura</h2>
+      <p>Le nostre estetiste specializzate e parrucchiere esperte ti offriranno una consulenza personalizzata per trovare i trattamenti più adatti alle tue esigenze. Dalle colorazioni bio ai trattamenti corpo innovativi, dai percorsi sposa ai trattamenti anti age, ti accompagneremo in un percorso di benessere e trasformazione.</p>
+      <ul class="cinfo" style="margin-top:28px">
+        <li><span class="ic">{{ icon('phone') }}</span><div><small>Preferisci chiamare?</small><a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></div></li>
+        <li><span class="ic">{{ icon('mail') }}</span><div><small>Email</small><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
+      </ul>
+      <div class="box">{{ hours_list() }}</div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){var q=new URLSearchParams(location.search),s=document.getElementById('prenota-s'),m=document.getElementById('prenota-m');
+if(!s)return;var o=q.get('offerta'),t=q.get('trattamento');
+if(o){s.value='Offerta nuove clienti';m.value='Vorrei informazioni sull\'offerta '+(o==='corpo'?'Percorso Corpo (79 €)':'Percorso Anti Age (69 €)')+'.';}
+if(t){var map={{ slug_map|tojson }};var c=map[t];if(c){s.value=c[1];m.value='Vorrei prenotare: '+c[0]+'.';}}})();
+</script>
+{% endblock %}

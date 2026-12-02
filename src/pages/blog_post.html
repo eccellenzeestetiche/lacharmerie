@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band, card with context %}
+{% block content %}
+{{ page_hero(post.title, post.description, post.img, page.crumbs) }}
+<section class="section">
+  <div class="wrap tdetail">
+    <article class="prose">
+      <p class="post-meta">Di <strong>{{ post.author }}</strong> · <time datetime="{{ post.date }}">{{ post.date_it }}</time>{% if post.updated and post.updated != post.date %} · aggiornato il <time datetime="{{ post.updated }}">{{ post.updated_it }}</time>{% endif %} · {{ post.read_min }} min di lettura</p>
+      {{ post.html }}
+    </article>
+    <aside class="aside">
+      <div class="box box--dark">
+        <h3>Hai domande?</h3>
+        <p>Prenota una consulenza gratuita: analizziamo insieme le tue esigenze.</p>
+        <div class="btns"><a class="btn btn--gold" href="/appointment/">Prenota</a><a class="btn btn--ghost" style="color:#fff" href="tel:{{ site.phone_e164 }}">Chiama</a></div>
+      </div>
+      {% if related %}
+      <div class="box"><h3>Trattamenti citati</h3>
+        <ul class="checks">{% for r in related %}<li><a href="/trattamenti/{{ r.slug }}/">{{ r.short_name }}</a></li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+    </aside>
+  </div>
+</section>
+{% if more %}
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Continua a leggere</span><h2>Altri articoli</h2></div>
+    <div class="posts mt-2">
+      {% for p in more %}
+      <article class="card">
+        <div class="card__img">{{ pic(p.img, p.title, "(max-width:700px) 100vw, 380px") }}</div>
+        <div class="card__body"><div class="card__tag">{{ p.date_it }}</div><h3><a href="/blog/{{ p.slug }}/">{{ p.title }}</a></h3><p>{{ p.description }}</p></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{{ cta_band() }}
+{% endblock %}

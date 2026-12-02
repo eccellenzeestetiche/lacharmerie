@@ -1,0 +1,1078 @@
+{
+ "categories": [
+  {
+   "id": "viso",
+   "name": "Trattamenti Viso",
+   "path": "/trattamenti-viso-gallarate/",
+   "img": "trattamento-viso-centro-estetico-gallarate",
+   "title": "Trattamenti Viso Anti Age a Gallarate | La Charmerie",
+   "description": "Pulizia viso, peeling, LED mask e protocolli anti age a Gallarate con il Metodo Estetico-Scientifico La Charmerie. Analisi della pelle e consulenza gratuita.",
+   "h1": "Trattamenti viso e anti age a Gallarate",
+   "lead": "Dalla pulizia viso dermopurificante ai protocolli anti-età con peeling professionali, onda acustica e LED mask: ogni trattamento parte da un'analisi della tua pelle e segue un protocollo preciso, mai improvvisato.",
+   "body": [
+    "La pelle del viso cambia con l'età, le stagioni, lo stress e lo stile di vita. Per questo da La Charmerie non esiste un trattamento uguale per tutte: prima analizziamo la tua pelle, poi costruiamo un percorso con obiettivi chiari e misurabili.",
+    "Utilizziamo peeling chimici professionali, attivi selezionati e tecnologie come l'onda acustica e la LED mask per lavorare su impurità, macchie, perdita di tono, rughe e luminosità. Il risultato? Una pelle più sana, compatta e uniforme, con un effetto naturale."
+   ]
+  },
+  {
+   "id": "corpo",
+   "name": "Trattamenti Corpo",
+   "path": "/trattamenti-corpo-gallarate/",
+   "img": "perfect-body-trattamento-corpo",
+   "title": "Trattamenti Corpo ed Epilazione Laser a Gallarate",
+   "description": "Trattamenti corpo a Gallarate: onda acustica, pressoterapia, rimodellamento DHEA ed epilazione laser diodo 808 nm. Percorsi contro cellulite.",
+   "h1": "Trattamenti corpo ed epilazione laser a Gallarate",
+   "lead": "Cellulite, adipe localizzato, ritenzione idrica, pelle che ha perso tono: programmi integrati che uniscono tecnologie avanzate e manualità esperte per rimodellare la silhouette. E in più l'epilazione laser diodo 808 nm.",
+   "body": [
+    "Ogni corpo è diverso, e lo sono anche i suoi inestetismi. Il nostro Metodo Estetico-Scientifico parte da un'analisi iniziale approfondita: capiamo dove intervenire, con quali tecnologie e con quale frequenza, e fissiamo obiettivi realistici che monitoriamo seduta dopo seduta.",
+    "Onda acustica, pressoterapia, bendaggi elastocompressivi, mesogel, esfoliazioni detox e il percorso Personal Bio Trainer (DHEA) vengono combinati in protocolli su misura. Per l'epilazione utilizziamo un laser diodo a 808 nm con raffreddamento integrato, adatto a tutti i fototipi."
+   ]
+  },
+  {
+   "id": "capelli",
+   "name": "Parrucchiere",
+   "path": "/parrucchiere-gallarate/",
+   "img": "consulenza-colore-capelli-gallarate",
+   "title": "Parrucchiere a Gallarate: Taglio, Colore Bio, Extension",
+   "description": "Parrucchiere donna e uomo a Gallarate: tagli personalizzati, colorazioni bio vegane, degradé, extension metodo trimmer, stiratura, anticaduta, acconciature sposa.",
+   "h1": "Parrucchiere a Gallarate per donna e uomo",
+   "lead": "Tagli su misura, colorazioni bio con ingredienti naturali, sfumature degradé, extension invisibili, trattamenti ricostruttivi e anticaduta: il salone di Laura Fino unisce tecnica e cura del capello.",
+   "body": [
+    "Nel nostro salone ogni servizio inizia con una consulenza: osserviamo la forma del viso, la struttura e lo stato di salute del capello, il tuo stile di vita e quello che desideri. Solo dopo scegliamo taglio, colore e trattamento.",
+    "Siamo specializzate in colorazioni bio e vegane, che rispettano capello e cuoio capelluto, e in trattamenti mirati come Oxy Station, ricostruzione e anticaduta. Per spose ed eventi creiamo acconciature su misura, con prova dedicata."
+   ]
+  }
+ ],
+ "items": [
+  {
+   "slug": "pulizia-viso-gallarate",
+   "name": "Pure Skin – Pulizia viso",
+   "short_name": "Pure Skin",
+   "category": "viso",
+   "img": "pure-skin-pulizia-viso",
+   "title": "Pulizia Viso Profonda a Gallarate – Pure Skin | La Charmerie",
+   "description": "Pulizia viso profonda a Gallarate: acidi della frutta e attivi personalizzati per ogni tipo di pelle. Pelle pulita, luminosa, senza punti neri.",
+   "short": "Pulizia viso dermopurificante con attivi specifici personalizzati per ogni tipo di pelle, con acidi della frutta per un risultato naturale e delicato.",
+   "intro": [
+    "Pure Skin è la nostra pulizia viso dermopurificante: un trattamento profondo ma delicato che libera i pori da impurità e punti neri, riequilibra la pelle e le restituisce luminosità.",
+    "Gli attivi vengono scelti in base al tuo tipo di pelle – grassa, mista, secca o sensibile – e l'azione degli acidi della frutta favorisce un rinnovamento naturale, senza aggredire."
+   ],
+   "for_whom": [
+    "Pelle con punti neri, pori dilatati e impurità",
+    "Pelle spenta, grigia o disidratata",
+    "Chi vuole una base sana prima di un percorso anti age",
+    "Chi desidera una pulizia professionale periodica"
+   ],
+   "steps": [
+    "Analisi della pelle e scelta degli attivi",
+    "Detersione e preparazione",
+    "Esfoliazione con acidi della frutta",
+    "Pulizia profonda ed estrazione delle impurità",
+    "Maschera e trattamento finale lenitivo e idratante"
+   ],
+   "benefits": [
+    "Pori più puliti e meno visibili",
+    "Riduzione di punti neri e impurità",
+    "Incarnato più luminoso e uniforme",
+    "Pelle più ricettiva ai trattamenti domiciliari"
+   ],
+   "faq": [
+    {
+     "q": "Ogni quanto fare la pulizia viso?",
+     "a": "In genere consigliamo una pulizia profonda ogni 4–6 settimane, ma la frequenza giusta dipende dal tipo di pelle: la stabiliamo insieme durante l'analisi iniziale."
+    },
+    {
+     "q": "La pelle resta arrossata dopo il trattamento?",
+     "a": "Gli acidi della frutta sono delicati: un leggero rossore, quando presente, scompare di solito in poche ore. Ti diamo indicazioni precise per le ore successive."
+    },
+    {
+     "q": "È adatta anche alle pelli sensibili?",
+     "a": "Sì. Gli attivi vengono scelti proprio in base alla sensibilità della tua pelle."
+    }
+   ],
+   "related": [
+    "perfect-skin",
+    "skin-led-mask",
+    "global-age-performance"
+   ]
+  },
+  {
+   "slug": "perfect-skin",
+   "name": "Perfect Skin",
+   "short_name": "Perfect Skin",
+   "category": "viso",
+   "img": "perfect-skin-peeling-viso",
+   "title": "Perfect Skin: Viso Pelle Acneica a Gallarate",
+   "description": "Perfect Skin a Gallarate: pulizia profonda, azione purificante e rigenerante con peeling chimico finale. Ideale per pelli acneiche e con segni di invecchiamento.",
+   "short": "Pulizia profonda, azione purificante e rigenerante con peeling chimico finale. Ideale per pelli acneiche e con segni di invecchiamento.",
+   "intro": [
+    "Perfect Skin è il trattamento viso completo che unisce tre azioni in un'unica seduta: pulizia profonda, purificazione e rigenerazione, con un peeling chimico professionale finale.",
+    "È pensato per due esigenze che spesso convivono: la pelle impura o acneica e i primi segni di invecchiamento, come grana irregolare, macchie e perdita di luminosità."
+   ],
+   "for_whom": [
+    "Pelle acneica o con imperfezioni ricorrenti",
+    "Segni e discromie post-acneiche",
+    "Grana della pelle irregolare",
+    "Primi segni dell'età e pelle spenta"
+   ],
+   "steps": [
+    "Analisi della pelle",
+    "Pulizia profonda",
+    "Fase purificante con attivi specifici",
+    "Fase rigenerante",
+    "Peeling chimico professionale e protezione"
+   ],
+   "benefits": [
+    "Pelle più pulita e uniforme",
+    "Texture più liscia",
+    "Imperfezioni ridotte nel tempo",
+    "Effetto rigenerante e luminoso"
+   ],
+   "faq": [
+    {
+     "q": "Quante sedute servono?",
+     "a": "Dipende dalla condizione della pelle. Dopo l'analisi iniziale ti proponiamo un percorso con un numero di sedute e obiettivi definiti."
+    },
+    {
+     "q": "Posso farlo in estate?",
+     "a": "Alcuni peeling richiedono attenzione all'esposizione solare. Scegliamo il peeling più adatto alla stagione e ti indichiamo la protezione corretta."
+    },
+    {
+     "q": "Va bene anche per gli adolescenti?",
+     "a": "Sì, con attivi e intensità calibrati. Per i minori serve il consenso di un genitore."
+    }
+   ],
+   "related": [
+    "pulizia-viso-gallarate",
+    "biolift",
+    "skin-led-mask"
+   ]
+  },
+  {
+   "slug": "global-age-performance",
+   "name": "Global Age Performance",
+   "short_name": "Global Age Performance",
+   "category": "viso",
+   "img": "global-age-performance-anti-age",
+   "title": "Trattamento Anti Age Global Age a Gallarate",
+   "description": "Protocollo anti-età a Gallarate: peeling professionale e onda acustica per rughe, tono e luminosità. Risultati profondi e duraturi.",
+   "short": "Protocollo completo anti-età che unisce peeling professionale e veicolazione con onda acustica per risultati profondi e duraturi.",
+   "intro": [
+    "Global Age Performance è il nostro protocollo anti-età più completo. Unisce un peeling professionale, che rinnova la superficie della pelle, alla veicolazione degli attivi tramite onda acustica, che ne favorisce la penetrazione in profondità.",
+    "Il risultato è un'azione su più livelli: rughe e linee sottili, perdita di tono, macchie e luminosità."
+   ],
+   "for_whom": [
+    "Rughe e linee d'espressione",
+    "Pelle che ha perso tono e compattezza",
+    "Macchie e colorito disomogeneo",
+    "Chi cerca un'alternativa non invasiva per ringiovanire il viso"
+   ],
+   "steps": [
+    "Analisi della pelle e definizione degli obiettivi",
+    "Preparazione e peeling professionale",
+    "Veicolazione degli attivi con onda acustica",
+    "Maschera e trattamento finale",
+    "Monitoraggio dei risultati nelle sedute successive"
+   ],
+   "benefits": [
+    "Pelle più tonica e compatta",
+    "Rughe sottili attenuate",
+    "Incarnato più uniforme e luminoso",
+    "Risultati progressivi e misurabili"
+   ],
+   "faq": [
+    {
+     "q": "È doloroso?",
+     "a": "No. Il peeling può dare un leggero pizzicore per pochi minuti; l'onda acustica è ben tollerata e piacevole."
+    },
+    {
+     "q": "Quando si vedono i risultati?",
+     "a": "Già dopo la prima seduta la pelle appare più luminosa; i risultati su tono e rughe si costruiscono nel corso del percorso."
+    },
+    {
+     "q": "C'è un'offerta per provarlo?",
+     "a": "Sì, per le nuove clienti c'è il Percorso Anti Age a 69 € anziché 140 €. Chiedici i dettagli."
+    }
+   ],
+   "related": [
+    "biolift",
+    "skin-led-mask",
+    "perfect-skin"
+   ]
+  },
+  {
+   "slug": "biolift",
+   "name": "Biolift",
+   "short_name": "Biolift",
+   "category": "viso",
+   "img": "biolift-effetto-lifting",
+   "title": "Biolift: Trattamento Viso Effetto Lifting Naturale a Gallarate",
+   "description": "Biolift a Gallarate: mix di attivi professionali e peeling chimici biostimolanti, rigeneranti e antiossidanti per un effetto lifting naturale, senza aghi.",
+   "short": "Mix di attivi professionali con peeling chimici ad azione biostimolante, rigenerante e antiossidante per un effetto lifting naturale.",
+   "intro": [
+    "Biolift è il trattamento pensato per chi desidera un viso più tonico e definito senza ricorrere a procedure invasive.",
+    "Combina peeling chimici ad azione biostimolante con un mix di attivi professionali rigeneranti e antiossidanti: la pelle viene stimolata a rinnovarsi, recupera compattezza e appare visibilmente più distesa."
+   ],
+   "for_whom": [
+    "Pelle rilassata, ovale meno definito",
+    "Pelle stanca e segnata",
+    "Chi cerca un effetto lifting naturale prima di un evento",
+    "Mantenimento dopo un percorso anti age"
+   ],
+   "steps": [
+    "Analisi del viso",
+    "Preparazione della pelle",
+    "Peeling biostimolante",
+    "Applicazione del mix di attivi",
+    "Maschera finale e protezione"
+   ],
+   "benefits": [
+    "Effetto lifting naturale",
+    "Pelle più compatta",
+    "Azione antiossidante",
+    "Viso più disteso e luminoso"
+   ],
+   "faq": [
+    {
+     "q": "Biolift usa aghi o filler?",
+     "a": "No, è un trattamento estetico non invasivo, basato su peeling e attivi professionali."
+    },
+    {
+     "q": "Posso truccarmi subito dopo?",
+     "a": "Consigliamo di lasciare respirare la pelle per qualche ora; ti diamo indicazioni personalizzate."
+    },
+    {
+     "q": "È adatto agli uomini?",
+     "a": "Assolutamente sì."
+    }
+   ],
+   "related": [
+    "global-age-performance",
+    "skin-led-mask",
+    "pulizia-viso-gallarate"
+   ]
+  },
+  {
+   "slug": "skin-led-mask",
+   "name": "Skin LED Mask",
+   "short_name": "Skin LED Mask",
+   "category": "viso",
+   "img": "skin-led-mask-maschera-viso",
+   "title": "Skin LED Mask: Peeling e LED Viso a Gallarate",
+   "description": "Skin LED Mask a Gallarate: peeling professionale combinato con LED mask per stimolare il rinnovamento cellulare e la luminosità della pelle.",
+   "short": "Trattamento combinato che integra peeling professionale e terapia con LED mask per massimizzare il rinnovamento cellulare e la luminosità.",
+   "intro": [
+    "Skin LED Mask unisce due tecniche complementari: un peeling professionale, che rimuove le cellule morte e prepara la pelle, e la luce LED, che accompagna i processi naturali di rinnovamento.",
+    "Le diverse lunghezze d'onda della luce vengono scelte in base all'obiettivo: luminosità, pelle impura o segni dell'età."
+   ],
+   "for_whom": [
+    "Pelle spenta e opaca",
+    "Pelle impura",
+    "Prevenzione dei segni dell'età",
+    "Chi cerca un trattamento rilassante e senza disagio"
+   ],
+   "steps": [
+    "Analisi della pelle",
+    "Detersione",
+    "Peeling professionale",
+    "Seduta di LED mask",
+    "Trattamento finale idratante"
+   ],
+   "benefits": [
+    "Luminosità immediata",
+    "Rinnovamento cellulare stimolato",
+    "Pelle più uniforme",
+    "Trattamento confortevole e rilassante"
+   ],
+   "faq": [
+    {
+     "q": "La luce LED è sicura?",
+     "a": "Sì, la LED mask estetica non utilizza raggi UV e non scalda la pelle."
+    },
+    {
+     "q": "Si può abbinare ad altri trattamenti?",
+     "a": "Sì, è spesso inserita nei percorsi anti age e dopo la pulizia viso."
+    },
+    {
+     "q": "Quanto dura una seduta?",
+     "a": "La durata dipende dal protocollo scelto; te la indichiamo al momento della prenotazione."
+    }
+   ],
+   "related": [
+    "global-age-performance",
+    "perfect-skin",
+    "pulizia-viso-gallarate"
+   ]
+  },
+  {
+   "slug": "perfect-body",
+   "name": "Perfect Body",
+   "short_name": "Perfect Body",
+   "category": "corpo",
+   "img": "perfect-body-trattamento-corpo",
+   "title": "Perfect Body: Trattamento Corpo a Gallarate | La Charmerie",
+   "description": "Perfect Body a Gallarate: onda acustica, bendaggio elastocompressivo e mesogel contro cellulite e adipe localizzato. Percorso corpo su misura.",
+   "short": "Programma innovativo di trattamenti corpo localizzati con tecnologia Onda Acustica, bendaggio elastocompressivo e mesogel per risultati mirati e duraturi.",
+   "intro": [
+    "Perfect Body è il nostro programma di trattamenti corpo localizzati. Combina tre strumenti che lavorano in sinergia: la tecnologia a onda acustica, il bendaggio elastocompressivo e il mesogel.",
+    "L'obiettivo è intervenire in modo mirato sulle zone critiche – gambe, glutei, addome, braccia – per contrastare cellulite, adipe localizzato e ritenzione."
+   ],
+   "for_whom": [
+    "Cellulite e pelle a buccia d'arancia",
+    "Adipe localizzato su cosce, glutei, addome",
+    "Gambe pesanti e gonfie",
+    "Chi vuole un programma con obiettivi misurabili"
+   ],
+   "steps": [
+    "Analisi iniziale e misurazioni",
+    "Onda acustica sulle zone da trattare",
+    "Applicazione del mesogel",
+    "Bendaggio elastocompressivo",
+    "Controllo dei progressi lungo il percorso"
+   ],
+   "benefits": [
+    "Zone critiche più definite",
+    "Pelle più liscia e compatta",
+    "Sensazione di leggerezza",
+    "Progressi documentati nel tempo"
+   ],
+   "faq": [
+    {
+     "q": "Quante sedute servono per vedere i risultati?",
+     "a": "Dipende dall'inestetismo e dalla zona. Durante la consulenza definiamo un percorso con un numero di sedute e obiettivi chiari."
+    },
+    {
+     "q": "Il bendaggio è fastidioso?",
+     "a": "No, dà una sensazione di compressione leggera e di freschezza."
+    },
+    {
+     "q": "C'è un'offerta per iniziare?",
+     "a": "Sì: il Percorso Corpo per nuove clienti a 79 € anziché 160 €."
+    }
+   ],
+   "related": [
+    "onda-acustica-cellulite",
+    "pressoterapia-gallarate",
+    "personal-bio-trainer-dhea"
+   ]
+  },
+  {
+   "slug": "onda-acustica-cellulite",
+   "name": "Onda Acustica",
+   "short_name": "Onda Acustica",
+   "category": "corpo",
+   "img": "onda-acustica-cellulite",
+   "title": "Onda Acustica per Cellulite e Adipe a Gallarate | La Charmerie",
+   "description": "Onda acustica a Gallarate: tecnologia all'avanguardia contro cellulite, adipe localizzato, rilassamento cutaneo. Trattamento non invasivo, senza effetti collaterali.",
+   "short": "Tecnologia all'avanguardia che utilizza onde acustiche per contrastare cellulite, adipe localizzato, rilassamento cutaneo e degenerazioni tissutali.",
+   "intro": [
+    "L'onda acustica è una tecnologia che trasmette impulsi meccanici ai tessuti: stimola la microcircolazione, agisce sui tessuti connettivi e favorisce il rimodellamento delle zone trattate.",
+    "È uno dei pilastri dei nostri percorsi corpo e viene utilizzata anche nei protocolli viso per veicolare gli attivi in profondità."
+   ],
+   "for_whom": [
+    "Cellulite di diversi gradi",
+    "Adipe localizzato",
+    "Rilassamento cutaneo",
+    "Pelle poco tonica dopo un dimagrimento"
+   ],
+   "steps": [
+    "Analisi e scelta delle zone",
+    "Preparazione della pelle",
+    "Applicazione dell'onda acustica",
+    "Eventuale abbinamento a bendaggi o pressoterapia",
+    "Monitoraggio dei risultati"
+   ],
+   "benefits": [
+    "Pelle più liscia e tonica",
+    "Riduzione visibile della cellulite",
+    "Azione sull'adipe localizzato",
+    "Trattamento non invasivo"
+   ],
+   "faq": [
+    {
+     "q": "L'onda acustica fa male?",
+     "a": "È un trattamento ben tollerato: si avverte una vibrazione ritmica, regolata in base alla sensibilità."
+    },
+    {
+     "q": "Ci sono tempi di recupero?",
+     "a": "No, puoi riprendere subito le tue attività."
+    },
+    {
+     "q": "Si può fare in qualsiasi stagione?",
+     "a": "Sì, non ci sono controindicazioni legate al sole."
+    }
+   ],
+   "related": [
+    "perfect-body",
+    "pressoterapia-gallarate",
+    "personal-bio-trainer-dhea"
+   ]
+  },
+  {
+   "slug": "pressoterapia-gallarate",
+   "name": "Pressoterapia",
+   "short_name": "Pressoterapia",
+   "category": "corpo",
+   "img": "pressoterapia-gallarate",
+   "title": "Pressoterapia a Gallarate: Ritenzione Idrica e Gambe Leggere",
+   "description": "Pressoterapia a Gallarate da La Charmerie: stimola il sistema linfatico e circolatorio. Ideale per ritenzione idrica, gonfiori e cellulite.",
+   "short": "Pressione controllata per stimolare il sistema linfatico e circolatorio. Ideale per ritenzione idrica, gonfiori e inestetismi della cellulite.",
+   "intro": [
+    "La pressoterapia utilizza gambali e fasce che esercitano una pressione controllata e progressiva, dal basso verso l'alto, per favorire il drenaggio dei liquidi e il ritorno circolatorio.",
+    "È un trattamento rilassante, ideale per chi soffre di gambe pesanti, gonfiori e ritenzione idrica, e si abbina perfettamente ai percorsi contro la cellulite."
+   ],
+   "for_whom": [
+    "Ritenzione idrica e gonfiori",
+    "Gambe pesanti e stanche",
+    "Cellulite edematosa",
+    "Chi sta molte ore in piedi o seduta"
+   ],
+   "steps": [
+    "Valutazione iniziale e controindicazioni",
+    "Posizionamento dei gambali",
+    "Seduta di pressoterapia con programma personalizzato",
+    "Consigli per mantenere i risultati"
+   ],
+   "benefits": [
+    "Gambe più leggere",
+    "Riduzione dei gonfiori",
+    "Drenaggio dei liquidi in eccesso",
+    "Momento di relax"
+   ],
+   "faq": [
+    {
+     "q": "Ogni quanto si fa la pressoterapia?",
+     "a": "In genere si inizia con sedute ravvicinate e poi si passa al mantenimento: lo definiamo insieme in base alle tue esigenze."
+    },
+    {
+     "q": "Ci sono controindicazioni?",
+     "a": "Sì, ad esempio in presenza di alcune patologie circolatorie o cardiache. Per questo facciamo sempre una valutazione iniziale."
+    },
+    {
+     "q": "Si può abbinare ad altri trattamenti?",
+     "a": "Sì, è spesso combinata con onda acustica e bendaggi nei nostri percorsi corpo."
+    }
+   ],
+   "related": [
+    "perfect-body",
+    "onda-acustica-cellulite",
+    "new-skin"
+   ]
+  },
+  {
+   "slug": "personal-bio-trainer-dhea",
+   "name": "Personal Bio Trainer (DHEA)",
+   "short_name": "Personal Bio Trainer",
+   "category": "corpo",
+   "img": "personal-bio-trainer-dhea",
+   "title": "Rimodellamento Corpo DHEA – Personal Bio Trainer a Gallarate",
+   "description": "Metodo DHEA a Gallarate: alimentazione personalizzata, cosmesi avanzata e Personal Bio Trainer per cellulite, adipe localizzato, tono muscolare e metabolismo.",
+   "short": "Rimodellamento completo che combina alimentazione personalizzata, cosmesi avanzata e Personal Bio Trainer. Per cellulite, adipe, tono muscolare e metabolismo rallentato.",
+   "intro": [
+    "Il Personal Bio Trainer (DHEA) è una vera filosofia di rimodellamento corporeo. Non si limita al trattamento in cabina, ma integra tre elementi: un'alimentazione personalizzata, cosmesi avanzata e una tecnologia che lavora sul tono muscolare.",
+    "È il percorso ideale per chi vuole un cambiamento completo della silhouette, con un approccio che coinvolge anche le abitudini quotidiane."
+   ],
+   "for_whom": [
+    "Cellulite e adipe localizzato",
+    "Tono muscolare ridotto",
+    "Metabolismo rallentato",
+    "Chi vuole un percorso completo e seguito"
+   ],
+   "steps": [
+    "Analisi iniziale e definizione degli obiettivi",
+    "Piano alimentare personalizzato",
+    "Sedute con Personal Bio Trainer",
+    "Cosmesi specifica in cabina e a casa",
+    "Monitoraggio costante dei progressi"
+   ],
+   "benefits": [
+    "Silhouette rimodellata",
+    "Tono muscolare migliorato",
+    "Abitudini più sane",
+    "Risultati seguiti passo passo"
+   ],
+   "faq": [
+    {
+     "q": "Devo seguire una dieta?",
+     "a": "Il percorso include indicazioni alimentari personalizzate, pensate per essere sostenibili nella vita di tutti i giorni."
+    },
+    {
+     "q": "Quanto dura il percorso?",
+     "a": "Dipende dagli obiettivi: lo definiamo nella consulenza iniziale, con tappe di controllo."
+    },
+    {
+     "q": "È adatto anche agli uomini?",
+     "a": "Sì."
+    }
+   ],
+   "related": [
+    "perfect-body",
+    "onda-acustica-cellulite",
+    "pressoterapia-gallarate"
+   ]
+  },
+  {
+   "slug": "new-skin",
+   "name": "New Skin – Detox corpo",
+   "short_name": "New Skin",
+   "category": "corpo",
+   "img": "new-skin-scrub-corpo",
+   "title": "New Skin: Scrub e Detox Corpo a Gallarate",
+   "description": "New Skin a Gallarate: trattamento detox con spazzolatura, esfoliazione corporea, sapone specifico e massaggio rilassante per una pelle rinnovata e luminosa.",
+   "short": "Trattamento detox completo con spazzolatura, esfoliazione corporea, sapone specifico e massaggio rilassante per una pelle rinnovata e luminosa.",
+   "intro": [
+    "New Skin è un rituale detox per tutto il corpo: spazzolatura, esfoliazione, detersione con un sapone specifico e un massaggio rilassante finale.",
+    "La pelle viene liberata dalle cellule morte, risulta più morbida e luminosa e diventa più ricettiva ai trattamenti successivi. Un momento per staccare la mente e prenderti cura di te."
+   ],
+   "for_whom": [
+    "Pelle secca, ruvida o spenta",
+    "Preparazione all'abbronzatura o a un evento",
+    "Inizio di un percorso corpo",
+    "Chi cerca un momento di puro relax"
+   ],
+   "steps": [
+    "Spazzolatura a secco",
+    "Esfoliazione corporea",
+    "Detersione con sapone specifico",
+    "Massaggio rilassante con prodotti nutrienti"
+   ],
+   "benefits": [
+    "Pelle levigata e morbida",
+    "Luminosità ritrovata",
+    "Effetto detox",
+    "Profondo relax"
+   ],
+   "faq": [
+    {
+     "q": "Ogni quanto si può fare?",
+     "a": "Come rituale di benessere anche una volta al mese; all'interno di un percorso corpo con frequenza diversa."
+    },
+    {
+     "q": "È adatto alla pelle sensibile?",
+     "a": "Sì, adattiamo intensità e prodotti."
+    },
+    {
+     "q": "Si può regalare?",
+     "a": "Certo, chiedici una gift card."
+    }
+   ],
+   "related": [
+    "pressoterapia-gallarate",
+    "perfect-body",
+    "epilazione-laser-gallarate"
+   ]
+  },
+  {
+   "slug": "epilazione-laser-gallarate",
+   "name": "Epilazione Laser Diodo",
+   "short_name": "Epilazione Laser",
+   "category": "corpo",
+   "img": "epilazione-laser-diodo-808",
+   "title": "Epilazione Laser Diodo 808 nm a Gallarate | La Charmerie",
+   "description": "Epilazione laser a Gallarate con laser diodo 808 nm: riduzione progressiva e duratura dei peli, raffreddamento integrato per il massimo comfort su tutti i fototipi.",
+   "short": "Laser diodo a 808 nm per l'eliminazione progressiva dei peli. Raffreddamento integrato per comfort e sicurezza su tutti i fototipi, anche pelli abbronzate.",
+   "intro": [
+    "L'epilazione laser cosmetica con laser diodo a 808 nm agisce sulla melanina del pelo e sul bulbo, riducendo progressivamente la ricrescita seduta dopo seduta, fino a un risultato duraturo.",
+    "Il sistema di raffreddamento integrato protegge la pelle e rende il trattamento confortevole. La lunghezza d'onda di 808 nm è adatta a tutti i fototipi, anche alle pelli abbronzate."
+   ],
+   "for_whom": [
+    "Donne e uomini",
+    "Chi è stanco di ceretta e rasoio",
+    "Peli incarniti e irritazioni da rasatura",
+    "Tutti i fototipi, anche pelle abbronzata"
+   ],
+   "steps": [
+    "Consulenza, valutazione del fototipo e test",
+    "Preparazione della zona (rasatura il giorno prima)",
+    "Seduta con laser diodo e raffreddamento",
+    "Indicazioni post-trattamento",
+    "Sedute successive a intervalli programmati"
+   ],
+   "benefits": [
+    "Riduzione progressiva e duratura dei peli",
+    "Addio a peli incarniti",
+    "Pelle liscia più a lungo",
+    "Trattamento rapido e confortevole"
+   ],
+   "faq": [
+    {
+     "q": "L'epilazione laser fa male?",
+     "a": "Il raffreddamento integrato rende il trattamento confortevole: si avverte al massimo un leggero pizzicore."
+    },
+    {
+     "q": "Quante sedute servono?",
+     "a": "In genere servono più sedute distanziate di alcune settimane, perché il pelo cresce a cicli. Il numero esatto dipende dalla zona, dal tipo di pelo e dal fototipo."
+    },
+    {
+     "q": "Si può fare d'estate o con la pelle abbronzata?",
+     "a": "Il laser diodo 808 nm è indicato anche per pelli abbronzate; valutiamo sempre la pelle prima di ogni seduta."
+    }
+   ],
+   "related": [
+    "new-skin",
+    "perfect-body",
+    "pulizia-viso-gallarate"
+   ]
+  },
+  {
+   "slug": "tagli-donna-uomo",
+   "name": "Tagli donna e uomo",
+   "short_name": "Tagli donna e uomo",
+   "category": "capelli",
+   "img": "taglio-capelli-donna-gallarate",
+   "title": "Taglio Capelli Donna e Uomo a Gallarate",
+   "description": "Tagli capelli donna e uomo a Gallarate: tagli personalizzati che seguono le tendenze e valorizzano i lineamenti del viso, con consulenza di stile dedicata.",
+   "short": "Tagli personalizzati che seguono le tendenze più attuali e valorizzano i lineamenti del viso, con consulenza di stile dedicata.",
+   "intro": [
+    "Un buon taglio parte dall'ascolto. Prima di prendere le forbici osserviamo la forma del viso, la natura del capello e il modo in cui ti pettini ogni giorno.",
+    "Così creiamo tagli che seguono le tendenze ma restano facili da gestire a casa, per donna e uomo."
+   ],
+   "for_whom": [
+    "Chi vuole cambiare look",
+    "Chi cerca un taglio facile da gestire",
+    "Uomini che vogliono un taglio curato",
+    "Capelli fini, spessi, ricci o lisci"
+   ],
+   "steps": [
+    "Consulenza di stile",
+    "Lavaggio con prodotti professionali",
+    "Taglio su misura",
+    "Piega e consigli per lo styling a casa"
+   ],
+   "benefits": [
+    "Look che valorizza il viso",
+    "Taglio pratico ogni giorno",
+    "Capelli più sani e con movimento",
+    "Consigli personalizzati"
+   ],
+   "faq": [
+    {
+     "q": "Fate tagli da uomo?",
+     "a": "Sì, offriamo servizi dedicati sia alle donne sia agli uomini."
+    },
+    {
+     "q": "Serve prenotare?",
+     "a": "Sì, consigliamo sempre di prenotare per telefono o con il modulo online."
+    },
+    {
+     "q": "Posso portare una foto del taglio che desidero?",
+     "a": "Certo, ci aiuta a capire cosa ti piace e a adattarlo a te."
+    }
+   ],
+   "related": [
+    "colorazioni-bio",
+    "sfumature-degrade",
+    "acconciature-sposa-gallarate"
+   ]
+  },
+  {
+   "slug": "colorazioni-bio",
+   "name": "Colorazioni Bio",
+   "short_name": "Colorazioni Bio",
+   "category": "capelli",
+   "img": "colorazioni-bio-capelli",
+   "title": "Colorazione Capelli Bio e Vegana a Gallarate | La Charmerie",
+   "description": "Colorazioni bio a Gallarate con ingredienti naturali e vegani: capelli più forti, voluminosi e luminosi, meno doppie punte e crespo, senza rischio di irritazione.",
+   "short": "Colorazioni con ingredienti esclusivamente naturali che rendono i capelli più forti, voluminosi e contribuiscono a ridurre doppie punte ed effetto crespo.",
+   "intro": [
+    "Le nostre colorazioni bio utilizzano ingredienti naturali e vegani: coprono e illuminano il colore rispettando la struttura del capello e il cuoio capelluto.",
+    "Oltre al colore, il capello guadagna forza, volume e lucentezza, con meno doppie punte ed effetto crespo."
+   ],
+   "for_whom": [
+    "Copertura dei capelli bianchi",
+    "Cuoio capelluto sensibile",
+    "Chi vuole un colore più naturale",
+    "Capelli sfibrati dalle colorazioni tradizionali"
+   ],
+   "steps": [
+    "Consulenza colore",
+    "Scelta della tonalità",
+    "Applicazione del colore bio",
+    "Trattamento e piega finale"
+   ],
+   "benefits": [
+    "Colore luminoso e naturale",
+    "Capelli più forti e voluminosi",
+    "Rispetto del cuoio capelluto",
+    "Meno crespo e doppie punte"
+   ],
+   "faq": [
+    {
+     "q": "Il colore bio copre i capelli bianchi?",
+     "a": "Sì, valutiamo insieme la percentuale di bianchi e la formula più adatta."
+    },
+    {
+     "q": "Quanto dura?",
+     "a": "La durata dipende dal capello e dai lavaggi; ti consigliamo i prodotti giusti per mantenerlo."
+    },
+    {
+     "q": "Va bene in gravidanza?",
+     "a": "Ne parliamo sempre prima: ti consigliamo di confrontarti anche con il tuo medico."
+    }
+   ],
+   "related": [
+    "sfumature-degrade",
+    "tagli-donna-uomo",
+    "ricostruzione-capelli"
+   ]
+  },
+  {
+   "slug": "sfumature-degrade",
+   "name": "Sfumature Degradé",
+   "short_name": "Sfumature Degradé",
+   "category": "capelli",
+   "img": "piega-capelli-salone",
+   "title": "Degradé e Schiariture Naturali a Gallarate",
+   "description": "Sfumature degradé a Gallarate: tecnica di colorazione per schiariture naturali e luminose, effetto sunkissed personalizzato che illumina il viso.",
+   "short": "Tecnica di colorazione che crea sfumature naturali e luminose. Effetto sunkissed personalizzato che valorizza il movimento del capello e illumina il viso.",
+   "intro": [
+    "Le sfumature degradé creano un passaggio di colore morbido e naturale, come se i capelli fossero stati schiariti dal sole.",
+    "Studiamo i punti luce in base al taglio e al tono della pelle, per illuminare il viso e dare movimento alla chioma."
+   ],
+   "for_whom": [
+    "Chi vuole schiarire senza stacchi netti",
+    "Chi cerca un colore a bassa manutenzione",
+    "Capelli lunghi e medi",
+    "Chi vuole illuminare il viso"
+   ],
+   "steps": [
+    "Consulenza e studio dei punti luce",
+    "Applicazione della tecnica degradé",
+    "Tonalizzazione",
+    "Trattamento e piega"
+   ],
+   "benefits": [
+    "Effetto naturale sunkissed",
+    "Ricrescita meno visibile",
+    "Più luce al viso",
+    "Movimento e profondità"
+   ],
+   "faq": [
+    {
+     "q": "Ogni quanto va rifatto?",
+     "a": "Il degradé è a bassa manutenzione: in genere si ritocca dopo diversi mesi."
+    },
+    {
+     "q": "Si può fare su capelli scuri?",
+     "a": "Sì, calibriamo le schiariture sul tuo colore di partenza."
+    },
+    {
+     "q": "Rovina i capelli?",
+     "a": "Utilizziamo prodotti e trattamenti protettivi per preservare la salute del capello."
+    }
+   ],
+   "related": [
+    "colorazioni-bio",
+    "tagli-donna-uomo",
+    "ricostruzione-capelli"
+   ]
+  },
+  {
+   "slug": "acconciature-sposa-gallarate",
+   "name": "Acconciature e sposa",
+   "short_name": "Acconciature",
+   "category": "capelli",
+   "img": "acconciature-gallarate",
+   "title": "Acconciature Sposa ed Eventi a Gallarate | La Charmerie",
+   "description": "Acconciature a Gallarate per sposa, cerimonie ed eventi: styling personalizzato, prova dedicata e creazioni su misura che esaltano la tua bellezza naturale.",
+   "short": "Styling personalizzato per ogni occasione, dai look quotidiani eleganti alle acconciature per eventi speciali e sposa.",
+   "intro": [
+    "Dal raccolto per una cerimonia all'acconciatura sposa, creiamo look su misura che durano tutta la giornata e rispecchiano la tua personalità.",
+    "Per le spose prevediamo una prova dedicata, per definire insieme ogni dettaglio in base all'abito, agli accessori e allo stile del matrimonio."
+   ],
+   "for_whom": [
+    "Spose",
+    "Mamme della sposa, testimoni e invitate",
+    "Cerimonie, feste ed eventi",
+    "Servizi fotografici"
+   ],
+   "steps": [
+    "Consulenza e raccolta idee",
+    "Prova acconciatura (per le spose)",
+    "Preparazione del capello",
+    "Realizzazione del look il giorno dell'evento"
+   ],
+   "benefits": [
+    "Look su misura",
+    "Tenuta per tutta la giornata",
+    "Armonia con abito e trucco",
+    "Tranquillità nel giorno speciale"
+   ],
+   "faq": [
+    {
+     "q": "Con quanto anticipo prenotare per il matrimonio?",
+     "a": "Prima è, meglio è: contattaci appena hai la data, così fissiamo anche la prova."
+    },
+    {
+     "q": "Fate anche il trucco?",
+     "a": "Chiedici le soluzioni disponibili per la tua data."
+    },
+    {
+     "q": "Acconciate anche le invitate?",
+     "a": "Sì, per cerimonie ed eventi di ogni tipo."
+    }
+   ],
+   "related": [
+    "tagli-donna-uomo",
+    "hair-extension-gallarate",
+    "colorazioni-bio"
+   ]
+  },
+  {
+   "slug": "stiratura-capelli",
+   "name": "Stiratura capelli",
+   "short_name": "Stiratura",
+   "category": "capelli",
+   "img": "stiratura-capelli",
+   "title": "Stiratura Capelli Professionale a Gallarate | La Charmerie",
+   "description": "Stiratura capelli a Gallarate: tecniche professionali per capelli lisci e disciplinati, senza crespo e volumi indesiderati, nel rispetto della salute del capello.",
+   "short": "Tecniche professionali per capelli lisci e disciplinati. Risultati duraturi che eliminano crespo e volumi indesiderati mantenendo la salute del capello.",
+   "intro": [
+    "La stiratura professionale disciplina i capelli e li rende lisci e lucenti per settimane, riducendo i tempi della piega quotidiana.",
+    "Scegliamo la tecnica in base allo stato del capello, per ottenere un risultato duraturo senza comprometterne la salute."
+   ],
+   "for_whom": [
+    "Capelli crespi e difficili da gestire",
+    "Volumi indesiderati",
+    "Chi vuole ridurre i tempi di piega",
+    "Clima umido e capelli che si gonfiano"
+   ],
+   "steps": [
+    "Diagnosi del capello",
+    "Lavaggio preparatorio",
+    "Applicazione del trattamento lisciante",
+    "Sigillatura e piega"
+   ],
+   "benefits": [
+    "Capelli lisci e disciplinati",
+    "Meno crespo",
+    "Piega più veloce",
+    "Lucentezza"
+   ],
+   "faq": [
+    {
+     "q": "Quanto dura la stiratura?",
+     "a": "Dipende dal tipo di capello e dalla routine di lavaggio; ti diamo indicazioni per farla durare di più."
+    },
+    {
+     "q": "Si può fare sui capelli colorati?",
+     "a": "Sì, valutiamo prima lo stato del capello."
+    },
+    {
+     "q": "Rovina i capelli?",
+     "a": "Utilizziamo tecniche professionali che rispettano la struttura del capello."
+    }
+   ],
+   "related": [
+    "ricostruzione-capelli",
+    "oxy-station",
+    "tagli-donna-uomo"
+   ]
+  },
+  {
+   "slug": "ricostruzione-capelli",
+   "name": "Ricostruzione capelli",
+   "short_name": "Ricostruzione",
+   "category": "capelli",
+   "img": "ricostruzione-capelli-piega",
+   "title": "Ricostruzione Capelli Danneggiati a Gallarate | La Charmerie",
+   "description": "Ricostruzione capelli a Gallarate: terapia intensiva per capelli danneggiati, sfibrati o trattati che ripristina la struttura e dona forza, elasticità e lucentezza.",
+   "short": "Terapia intensiva per capelli danneggiati, sfibrati o trattati. Ripristina la struttura del capello dall'interno, donando forza, elasticità e lucentezza.",
+   "intro": [
+    "Decolorazioni, piastra, sole e acqua calcarea mettono a dura prova i capelli. La ricostruzione è una terapia intensiva che lavora dall'interno per ripristinare la struttura della fibra.",
+    "Il capello torna più forte, elastico e lucente, e si spezza meno."
+   ],
+   "for_whom": [
+    "Capelli decolorati o trattati chimicamente",
+    "Capelli sfibrati e spenti",
+    "Doppie punte e rotture",
+    "Dopo l'estate"
+   ],
+   "steps": [
+    "Diagnosi del capello",
+    "Lavaggio specifico",
+    "Trattamento ricostruttivo intensivo",
+    "Sigillatura e piega"
+   ],
+   "benefits": [
+    "Capelli più forti",
+    "Elasticità e morbidezza",
+    "Lucentezza",
+    "Meno rotture"
+   ],
+   "faq": [
+    {
+     "q": "Quante sedute servono?",
+     "a": "Dipende dal danno: a volte basta una seduta, nei casi più importanti consigliamo un breve ciclo."
+    },
+    {
+     "q": "Si può abbinare al colore?",
+     "a": "Sì, anzi è consigliata per proteggere i capelli colorati."
+    },
+    {
+     "q": "Cosa usare a casa?",
+     "a": "Ti consigliamo una routine domiciliare per mantenere il risultato."
+    }
+   ],
+   "related": [
+    "oxy-station",
+    "stiratura-capelli",
+    "trattamento-anticaduta"
+   ]
+  },
+  {
+   "slug": "trattamento-anticaduta",
+   "name": "Trattamento anticaduta",
+   "short_name": "Anticaduta",
+   "category": "capelli",
+   "img": "trattamento-anticaduta-cuoio-capelluto",
+   "title": "Trattamento Anticaduta Capelli a Gallarate | La Charmerie",
+   "description": "Trattamento anticaduta a Gallarate: protocollo specifico per contrastare la caduta dei capelli, rinforzare il cuoio capelluto e stimolare la ricrescita.",
+   "short": "Protocollo specifico per contrastare la caduta dei capelli e stimolare la ricrescita, rinforzando il cuoio capelluto.",
+   "intro": [
+    "La caduta dei capelli può avere molte cause: stagionalità, stress, cambiamenti ormonali, alimentazione. Il nostro protocollo anticaduta lavora sul cuoio capelluto per rinforzarlo e sostenere la ricrescita.",
+    "Partiamo da un'analisi del cuoio capelluto e definiamo un percorso con trattamenti in salone e una routine a casa."
+   ],
+   "for_whom": [
+    "Caduta stagionale",
+    "Capelli diradati",
+    "Cuoio capelluto sensibile o squilibrato",
+    "Donne e uomini"
+   ],
+   "steps": [
+    "Analisi del cuoio capelluto",
+    "Detersione specifica",
+    "Applicazione di attivi mirati",
+    "Programma di sedute e routine a casa"
+   ],
+   "benefits": [
+    "Cuoio capelluto più sano",
+    "Capelli più forti",
+    "Sostegno alla ricrescita",
+    "Percorso monitorato"
+   ],
+   "faq": [
+    {
+     "q": "Funziona anche per gli uomini?",
+     "a": "Sì, il protocollo è pensato per donne e uomini."
+    },
+    {
+     "q": "Quando si vedono i primi risultati?",
+     "a": "Il ciclo del capello è lento: i risultati si valutano nell'arco di alcune settimane."
+    },
+    {
+     "q": "Sostituisce una visita medica?",
+     "a": "No: in caso di caduta importante o improvvisa consigliamo sempre di consultare un dermatologo."
+    }
+   ],
+   "related": [
+    "oxy-station",
+    "ricostruzione-capelli",
+    "hair-extension-gallarate"
+   ]
+  },
+  {
+   "slug": "hair-extension-gallarate",
+   "name": "Hair Extension",
+   "short_name": "Hair Extension",
+   "category": "capelli",
+   "img": "hair-extension-gallarate",
+   "title": "Extension Capelli Naturali a Gallarate | La Charmerie",
+   "description": "Hair extension a Gallarate con metodo trimmer brevettato: allungamento e infoltimento invisibile e leggero con capelli naturali al 100%.",
+   "short": "Metodo trimmer brevettato, senza peso e invisibile, per infoltimento e allungamento con capelli naturali al 100%.",
+   "intro": [
+    "Con le extension puoi trasformare in poche ore lunghezza e volume dei tuoi capelli. Utilizziamo il metodo trimmer brevettato: un'applicazione senza peso, invisibile e confortevole.",
+    "Lavoriamo con capelli naturali al 100%, che si possono lavare, piegare e acconciare come i tuoi."
+   ],
+   "for_whom": [
+    "Chi desidera capelli più lunghi",
+    "Capelli fini o diradati da infoltire",
+    "Spose ed eventi",
+    "Chi vuole aggiungere punti di colore senza trattamenti chimici"
+   ],
+   "steps": [
+    "Consulenza e scelta di colore e lunghezza",
+    "Preparazione del capello",
+    "Applicazione con metodo trimmer",
+    "Taglio di raccordo e piega",
+    "Manutenzione programmata"
+   ],
+   "benefits": [
+    "Risultato naturale e invisibile",
+    "Leggere e confortevoli",
+    "Capelli 100% naturali",
+    "Lunghezza e volume immediati"
+   ],
+   "faq": [
+    {
+     "q": "Le extension rovinano i capelli?",
+     "a": "Il metodo trimmer è leggero e non appesantisce: con la manutenzione corretta i tuoi capelli restano sani."
+    },
+    {
+     "q": "Si vedono?",
+     "a": "No, l'applicazione è pensata per essere invisibile."
+    },
+    {
+     "q": "Quanto durano?",
+     "a": "Dipende dalla crescita dei capelli e dalla cura a casa; programmiamo insieme la manutenzione."
+    }
+   ],
+   "related": [
+    "acconciature-sposa-gallarate",
+    "colorazioni-bio",
+    "tagli-donna-uomo"
+   ]
+  },
+  {
+   "slug": "oxy-station",
+   "name": "Oxy Station",
+   "short_name": "Oxy Station",
+   "category": "capelli",
+   "img": "oxy-station-capelli",
+   "title": "Oxy Station: Trattamento Ossigenante Capelli a Gallarate",
+   "description": "Oxy Station a Gallarate: trattamento ossigenante che rivitalizza capelli e cuoio capelluto, donando energia, lucentezza e benessere.",
+   "short": "Trattamenti ossigenanti che rivitalizzano i capelli dall'interno, donando nuova energia, lucentezza e benessere a capelli e cuoio capelluto.",
+   "intro": [
+    "Oxy Station è un trattamento ossigenante per capelli e cuoio capelluto. L'ossigeno favorisce la penetrazione dei principi attivi e dona una sensazione di freschezza e benessere.",
+    "È ideale come trattamento a sé o in abbinamento ai percorsi di ricostruzione e anticaduta."
+   ],
+   "for_whom": [
+    "Capelli spenti e senza vitalità",
+    "Cuoio capelluto affaticato",
+    "Supporto ai percorsi anticaduta",
+    "Chi cerca un trattamento rilassante"
+   ],
+   "steps": [
+    "Diagnosi",
+    "Detersione",
+    "Seduta Oxy Station con attivi selezionati",
+    "Piega"
+   ],
+   "benefits": [
+    "Capelli più vitali e lucenti",
+    "Cuoio capelluto ossigenato",
+    "Sensazione di freschezza",
+    "Migliore assorbimento degli attivi"
+   ],
+   "faq": [
+    {
+     "q": "È adatto a tutti?",
+     "a": "Sì, lo personalizziamo in base al tipo di capello e cuoio capelluto."
+    },
+    {
+     "q": "Si può fare insieme al colore?",
+     "a": "Sì, ti indichiamo come abbinarlo al meglio."
+    },
+    {
+     "q": "Quante sedute?",
+     "a": "Anche una singola seduta dà beneficio; per obiettivi specifici proponiamo un ciclo."
+    }
+   ],
+   "related": [
+    "trattamento-anticaduta",
+    "ricostruzione-capelli",
+    "stiratura-capelli"
+   ]
+  }
+ ]
+}

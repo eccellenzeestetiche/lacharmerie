@@ -1,0 +1,106 @@
+name: Sito + SEO automatica
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 4 * * *"   # ogni giorno alle 05:30 (ora italiana invernale)
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Forza un'attività"
+        type: choice
+        options: [none, article, optimize]
+        default: none
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # --- Ogni giorno: dati di Search Console (se configurata)
+      - name: Search Console
+        if: github.event_name != 'push'
+        env:
+          GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
+        run: python scripts/gsc.py
+
+      # --- Ogni lunedì: nuovo articolo del blog
+      - name: Articolo settimanale (Claude)
+        if: github.event_name == 'schedule' || inputs.task == 'article'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ inputs.task }}
+        run: |
+          if [ "$FORCE" = "article" ] || [ "$(date -u +%u)" = "1" ]; then python scripts/ai_seo.py article; fi
+
+      - name: Prima build (serve all'ottimizzazione)
+        run: python scripts/build.py
+
+      # --- Il 1° di ogni mese: ottimizzazione title/description dai dati reali
+      - name: Ottimizzazione mensile (Claude + Search Console)
+        if: github.event_name == 'schedule' || inputs.task == 'optimize'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ inputs.task }}
+        run: |
+          if [ "$FORCE" = "optimize" ] || [ "$(date -u +%d)" = "01" ]; then python scripts/ai_seo.py optimize; fi
+
+      - name: Build finale
+        run: python scripts/build.py
+
+      - name: Audit SEO (blocca la pubblicazione se ci sono errori)
+        run: python scripts/audit.py
+
+      - name: Salva dati aggiornati nel repository
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "seo-bot"
+          git config user.email "seo-bot@users.noreply.github.com"
+          git add src reports static/img/og || true
+          git diff --cached --quiet || (git commit -m "SEO automatica $(date -u +%F)" && git push)
+
+      - name: Report mensile
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%d)" = "01" ]; then
+            { echo "Report automatico del $(date -u +%F)"; echo; cat reports/audit-latest.md;
+              echo; echo "## Modifiche SEO recenti"; tail -n 40 reports/seo-changes.md 2>/dev/null || echo "nessuna";
+              echo; echo "## Posizioni parole chiave (ultime righe)"; tail -n 20 reports/gsc-history.csv 2>/dev/null || echo "Search Console non collegata"; } > /tmp/report.md
+            gh issue create --title "Report SEO $(date -u +%B\ %Y)" --body-file /tmp/report.md || true
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: IndexNow (Bing e altri motori)
+        run: python scripts/indexnow.py
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

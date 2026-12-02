@@ -1,0 +1,35 @@
+{
+  "_note": "Coda di argomenti per gli articoli settimanali. L'automazione prende il primo con done=false (o un argomento suggerito dai dati di Search Console) e lo segna come fatto.",
+  "targets": [
+    "centro estetico gallarate",
+    "centro estetico vicino a me",
+    "estetista gallarate",
+    "parrucchiere gallarate",
+    "epilazione laser gallarate",
+    "pressoterapia gallarate",
+    "trattamenti viso gallarate",
+    "pulizia viso gallarate",
+    "trattamenti cellulite gallarate",
+    "extension capelli gallarate",
+    "colorazione capelli bio gallarate",
+    "acconciature sposa gallarate",
+    "centro estetico busto arsizio",
+    "centro estetico cardano al campo",
+    "centro estetico cassano magnago",
+    "centro estetico samarate"
+  ],
+  "queue": [
+    {"topic": "Pulizia viso professionale: ogni quanto farla e perché non basta quella fatta in casa", "keyword": "pulizia viso gallarate", "related": ["pulizia-viso-gallarate", "perfect-skin"], "done": false},
+    {"topic": "Ritenzione idrica: 8 abitudini quotidiane che aiutano davvero (e quando serve la pressoterapia)", "keyword": "pressoterapia gallarate", "related": ["pressoterapia-gallarate", "perfect-body"], "done": false},
+    {"topic": "Colorazioni bio e vegane: cosa sono, differenze con il colore tradizionale e per chi sono indicate", "keyword": "colorazione capelli bio gallarate", "related": ["colorazioni-bio", "sfumature-degrade"], "done": false},
+    {"topic": "Acconciatura sposa: la timeline perfetta dalla prima prova al giorno del matrimonio", "keyword": "acconciature sposa gallarate", "related": ["acconciature-sposa-gallarate", "hair-extension-gallarate"], "done": false},
+    {"topic": "Anti age senza aghi: come funzionano peeling professionali, onda acustica e LED", "keyword": "trattamenti viso anti age gallarate", "related": ["global-age-performance", "biolift", "skin-led-mask"], "done": false},
+    {"topic": "Extension capelli: metodo trimmer, manutenzione e domande frequenti", "keyword": "extension capelli gallarate", "related": ["hair-extension-gallarate"], "done": false},
+    {"topic": "Caduta dei capelli in autunno: cause, cosa fare a casa e quando rivolgersi a uno specialista", "keyword": "trattamento anticaduta capelli", "related": ["trattamento-anticaduta", "oxy-station"], "done": false},
+    {"topic": "Prepararsi all'estate: il calendario dei trattamenti corpo da iniziare in primavera", "keyword": "trattamenti corpo gallarate", "related": ["perfect-body", "onda-acustica-cellulite", "epilazione-laser-gallarate"], "done": false},
+    {"topic": "Epilazione laser per uomo: schiena, petto e barba, cosa sapere", "keyword": "epilazione laser uomo gallarate", "related": ["epilazione-laser-gallarate"], "done": false},
+    {"topic": "Capelli rovinati dopo l'estate: ricostruzione, Oxy Station e routine di recupero", "keyword": "ricostruzione capelli gallarate", "related": ["ricostruzione-capelli", "oxy-station"], "done": false},
+    {"topic": "Pelle acneica da adulta: cause comuni e come la tratta un centro estetico", "keyword": "trattamento pelle acneica gallarate", "related": ["perfect-skin", "pulizia-viso-gallarate"], "done": false},
+    {"topic": "Regalare un trattamento estetico: idee per Natale, compleanni e festa della mamma", "keyword": "idee regalo centro estetico gallarate", "related": ["new-skin", "pulizia-viso-gallarate"], "done": false}
+  ]
+}

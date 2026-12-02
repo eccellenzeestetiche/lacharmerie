@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band with context %}
+{% block content %}
+{{ page_hero("Chi siamo: il team de La Charmerie", "Due sorelle, una passione: dal 2009 il centro estetico e parrucchiere di riferimento a Gallarate.", "team-banner", page.crumbs) }}
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split__media reveal">
+      <div class="collage">
+        <div class="c1">{{ pic("team-la-charmerie-gallarate", "Il team de La Charmerie nel salone di Gallarate", "(max-width:900px) 80vw, 480px") }}</div>
+        <div class="c2">{{ pic("elena-fino-cosmetici", "Elena Fino, Beauty Director de La Charmerie", "(max-width:900px) 40vw, 260px") }}</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Conosciamoci meglio</span>
+      <h2>Una passione nata nel <em class="gold">febbraio 2009</em></h2>
+      <p>La nostra passione per la bellezza e il benessere nasce nel febbraio 2009, quando abbiamo aperto le porte del nostro centro con un sogno: creare un luogo dove ogni persona possa sentirsi speciale e curata nei minimi dettagli.</p>
+      <p>Dopo oltre 10 anni di esperienza, <strong>Elena</strong>, titolare del centro, e sua sorella <strong>Laura</strong>, esperta tecnica parrucchiera, hanno dato vita a La Charmerie: un centro di bellezza a 360° nel cuore di Gallarate, in via Egidio Checchi 3.</p>
+      <p>Attraverso continui aggiornamenti professionali e tecnologie all'avanguardia offriamo trattamenti innovativi e di ultima generazione. La nostra filosofia unisce estetica e hair styling in un percorso completo, per chi ama prendersi cura del proprio corpo e della propria mente.</p>
+      <a class="btn btn--gold" href="/il-metodo/">Scopri il nostro metodo</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Scopri i servizi de La Charmerie</span>
+      <h2>Estetica avanzata e parrucchiere, <em class="gold">sotto lo stesso tetto</em></h2>
+      <p class="lead">Un team altamente qualificato ti accompagna in un percorso di trasformazione e benessere, con prodotti e tecniche certificate per risultati eccellenti in totale sicurezza.</p>
+    </div>
+    <div class="grid2 mt-2">
+      <div class="box reveal">
+        <span class="eyebrow">01</span><h3>Estetica avanzata</h3>
+        <ul class="checks">
+          <li><a href="/trattamenti/epilazione-laser-gallarate/">Epilazione laser</a> ed epilazione Brazilian Skins</li>
+          <li><a href="/trattamenti-viso-gallarate/">Trattamenti viso anti age</a></li>
+          <li>Microblading e Permanent Make Up</li>
+          <li>Ricostruzione unghie professionale</li>
+          <li>Laminazione ciglia di ultima generazione</li>
+          <li><a href="/trattamenti-corpo-gallarate/">Trattamenti corpo dimagranti e rimodellanti</a></li>
+        </ul>
+      </div>
+      <div class="box reveal">
+        <span class="eyebrow">02</span><h3>Parrucchiere</h3>
+        <ul class="checks">
+          <li><a href="/trattamenti/acconciature-sposa-gallarate/">Acconciature sposa su misura</a></li>
+          <li><a href="/trattamenti/colorazioni-bio/">Colorazioni bio naturali</a></li>
+          <li><a href="/trattamenti/trattamento-anticaduta/">Trattamenti anticaduta</a></li>
+          <li><a href="/trattamenti/ricostruzione-capelli/">Ricostruzione</a> e <a href="/trattamenti/stiratura-capelli/">stiratura</a> professionale</li>
+          <li><a href="/trattamenti/hair-extension-gallarate/">Hair extension di qualità</a></li>
+          <li><a href="/trattamenti/tagli-donna-uomo/">Servizi dedicati uomo e donna</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Il nostro team</span><h2>Esperte di bellezza</h2></div>
+    <div class="team">
+      {% for m in site.team %}
+      <div class="member reveal">
+        <div class="member__img">{{ pic(m.img, m.name ~ " – " ~ m.role ~ " La Charmerie Gallarate", "(max-width:540px) 90vw, 360px") }}</div>
+        <h3>{{ m.name }}</h3><span>{{ m.role }}</span><p>{{ m.bio }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

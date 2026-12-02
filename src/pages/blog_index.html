@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band with context %}
+{% block content %}
+{{ page_hero("Blog: consigli di bellezza da Gallarate", "Guide, consigli e novità dal team de La Charmerie su viso, corpo, epilazione laser e capelli.", "cosmetici-professionali-la-charmerie", page.crumbs) }}
+<section class="section">
+  <div class="wrap">
+    <div class="posts">
+      {% for p in posts %}
+      <article class="card reveal">
+        <div class="card__img">{{ pic(p.img, p.title, "(max-width:700px) 100vw, 380px") }}</div>
+        <div class="card__body">
+          <div class="card__tag"><time datetime="{{ p.date }}">{{ p.date_it }}</time> · {{ p.category }}</div>
+          <h3><a href="/blog/{{ p.slug }}/">{{ p.title }}</a></h3>
+          <p>{{ p.description }}</p>
+          <span class="link-arrow" aria-hidden="true">Leggi</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

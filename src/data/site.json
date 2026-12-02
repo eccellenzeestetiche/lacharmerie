@@ -1,0 +1,263 @@
+{
+  "name": "La Charmerie",
+  "legal_name": "La Charmerie – Estetica e Parrucchiere",
+  "tagline": "Centro estetico e parrucchiere a Gallarate",
+  "url": "https://lacharmerie.com",
+  "lang": "it",
+  "locale": "it_IT",
+  "founded": "2009-02",
+  "phone": "+39 0331 220899",
+  "phone_e164": "+390331220899",
+  "email": "lacharmeriegallarate@gmail.com",
+  "address": {
+    "street": "Via Egidio Checchi, 3",
+    "street_short": "Via E. Checchi n. 3",
+    "postal": "21013",
+    "city": "Gallarate",
+    "province": "VA",
+    "region": "Lombardia",
+    "country": "IT"
+  },
+  "geo": {
+    "lat": 45.6498184,
+    "lng": 8.7936525
+  },
+  "maps_url": "https://maps.app.goo.gl/7BNeo2jMu2RgP3Zv7",
+  "maps_cid": "2290310790244729029",
+  "directions_url": "https://www.google.com/maps/dir/?api=1&destination=La+Charmerie+Via+Egidio+Checchi+3+21013+Gallarate+VA",
+  "reviews_url": "https://www.google.com/maps?cid=2290310790244729029",
+  "social": {
+    "facebook": "https://www.facebook.com/lacharmerie1",
+    "instagram": "https://www.instagram.com/la_charmerie/"
+  },
+  "hours": [
+    {
+      "days": "Lunedì",
+      "open": null
+    },
+    {
+      "days": "Martedì",
+      "open": "09:00",
+      "close": "19:30"
+    },
+    {
+      "days": "Mercoledì",
+      "open": "09:00",
+      "close": "19:30"
+    },
+    {
+      "days": "Giovedì",
+      "open": "09:00",
+      "close": "19:30"
+    },
+    {
+      "days": "Venerdì",
+      "open": "09:00",
+      "close": "19:30"
+    },
+    {
+      "days": "Sabato",
+      "open": "09:00",
+      "close": "17:00"
+    },
+    {
+      "days": "Domenica",
+      "open": null
+    }
+  ],
+  "hours_schema": [
+    {
+      "days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "19:30"
+    },
+    {
+      "days": [
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "google_site_verification": "xABKZt8hh5X9pcyRZpPjJ6nc_thH2UqZhmnLy23bwE8",
+  "bing_site_verification": "",
+  "ga4_id": "",
+  "form_endpoint": "https://formsubmit.co/ajax/lacharmeriegallarate@gmail.com",
+  "privacy_url": "https://www.iubenda.com/privacy-policy/94925742/legal",
+  "cookie_url": "https://www.iubenda.com/privacy-policy/94925742/cookie-policy",
+  "stats": {
+    "years": "15+",
+    "clients": "1.000+",
+    "rating": "5,0",
+    "reviews": "21"
+  },
+  "team": [
+    {
+      "name": "Elena Fino",
+      "role": "Founder & Beauty Director",
+      "img": "elena-fino-beauty-director",
+      "bio": "Titolare del centro, guida l'area estetica: viso, corpo, epilazione laser e il Metodo Estetico-Scientifico."
+    },
+    {
+      "name": "Laura Fino",
+      "role": "Founder & Creative Hair Director",
+      "img": "laura-fino-hair-director",
+      "bio": "Esperta tecnica parrucchiera: tagli, colorazioni bio, acconciature sposa ed extension."
+    },
+    {
+      "name": "Giovanna",
+      "role": "Hair Specialist",
+      "img": "giovanna-hair-specialist",
+      "bio": "Specialista capelli: pieghe, trattamenti ricostruttivi e cura del cuoio capelluto."
+    }
+  ],
+  "offers": [
+    {
+      "name": "Percorso Corpo",
+      "price": 79,
+      "old_price": 160,
+      "category": "corpo",
+      "items": [
+        "Sensibile riduzione della cellulite",
+        "Sensibile riduzione dell'adipe localizzato",
+        "Meno gonfiore",
+        "Addio ritenzione idrica",
+        "Rassodamento del tono muscolare",
+        "Purificazione profonda del corpo"
+      ]
+    },
+    {
+      "name": "Percorso Anti Age",
+      "price": 69,
+      "old_price": 140,
+      "category": "viso",
+      "items": [
+        "Detossinazione profonda della pelle",
+        "Riduzione visibile di impurità e punti neri",
+        "Miglioramento di texture ed elasticità",
+        "Colorito uniforme",
+        "Idratazione profonda e duratura"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Ilenia Bianchi",
+      "rating": 5,
+      "text": "Andare alla Charmerie non è solo andare dal parrucchiere o dall'estetista. È andare a rilassarsi ed affidarsi alle loro mani, è meraviglioso. Serie, competenti, sincere. Grazie a tutte loro, che mi fanno sentire bene, bella e mi danno una carica pazzesca ogni volta. Vi adoro!"
+    },
+    {
+      "author": "Anna S.",
+      "rating": 5,
+      "text": "Professionali in tutto, estetica e capelli al top… molto disponibili ad ogni richiesta anche dell'ultimo minuto… davvero gentili."
+    },
+    {
+      "author": "Daniela Martegani",
+      "rating": 5,
+      "text": "Ho scoperto questo centro grazie a Facebook, ho conosciuto Elena che mi ha proposto un trattamento con il macchinario DHEA. Personale preparatissimo, centro molto curato. Oltre a lei ho conosciuto Jessica, Laura, Giovanna: tutte brave e preparate! Centro al di là delle mie aspettative."
+    },
+    {
+      "author": "ossswin",
+      "rating": 5,
+      "text": "Mai stata così contenta per un taglio, fantastica Laura!"
+    },
+    {
+      "author": "Maddalena Chiapperini",
+      "rating": 5,
+      "text": "Professionalità e gentilezza."
+    }
+  ],
+  "areas": [
+    {
+      "name": "Gallarate",
+      "km": "0",
+      "note": "centro, Crenna, Cedrate, Arnate, Madonna in Campagna, Caiello, Moriggia"
+    },
+    {
+      "name": "Cardano al Campo",
+      "km": "3"
+    },
+    {
+      "name": "Cassano Magnago",
+      "km": "4"
+    },
+    {
+      "name": "Samarate",
+      "km": "5"
+    },
+    {
+      "name": "Jerago con Orago",
+      "km": "5"
+    },
+    {
+      "name": "Besnate",
+      "km": "6"
+    },
+    {
+      "name": "Busto Arsizio",
+      "km": "7"
+    },
+    {
+      "name": "Casorate Sempione",
+      "km": "6"
+    },
+    {
+      "name": "Arsago Seprio",
+      "km": "7"
+    },
+    {
+      "name": "Cavaria con Premezzo",
+      "km": "5"
+    },
+    {
+      "name": "Ferno",
+      "km": "8"
+    },
+    {
+      "name": "Somma Lombardo",
+      "km": "9"
+    },
+    {
+      "name": "Solbiate Arno",
+      "km": "7"
+    },
+    {
+      "name": "Oggiona con Santo Stefano",
+      "km": "4"
+    },
+    {
+      "name": "Castellanza",
+      "km": "12"
+    },
+    {
+      "name": "Legnano",
+      "km": "15"
+    },
+    {
+      "name": "Varese",
+      "km": "20"
+    }
+  ],
+  "other_services": {
+    "estetica": [
+      "Epilazione Brazilian Skins",
+      "Microblading e Permanent Make Up",
+      "Ricostruzione unghie",
+      "Laminazione ciglia",
+      "Massaggi rilassanti",
+      "Body wrap drenanti"
+    ],
+    "capelli": [
+      "Acconciature sposa su misura",
+      "Servizi dedicati uomo e donna",
+      "Consulenza d'immagine e colore"
+    ]
+  },
+  "indexnow_key": "aceaa3b767e5e2ecce20cb506250eb1d",
+  "live": false
+}

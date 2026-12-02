@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band, contact_form with context %}
+{% block content %}
+{{ page_hero("Il Metodo Estetico-Scientifico de La Charmerie", "Elena e Laura hanno sviluppato un metodo unico: l'approccio scientifico che porta risultati concreti nel nostro centro estetico di Gallarate.", "elena-e-laura-fondatrici-la-charmerie", page.crumbs) }}
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Perché è diverso</span>
+      <h2>Risultati concreti grazie a un <em class="gold">approccio scientifico</em></h2>
+      <p>Troppo spesso un trattamento estetico è uguale per tutte, con risultati incerti. Il nostro metodo nasce per fare l'opposto: partiamo da un'analisi accurata, applichiamo protocolli testati, fissiamo obiettivi misurabili e monitoriamo ogni progresso.</p>
+      <p>È così che ogni percorso – viso, corpo o capelli – diventa davvero tuo.</p>
+      <a class="btn btn--gold" href="#cta">Richiedi una consulenza</a>
+    </div>
+    <div class="split__media reveal" style="border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)">
+      {{ pic("titolari-la-charmerie-gallarate", "Elena e Laura Fino, ideatrici del Metodo Estetico-Scientifico", "(max-width:900px) 92vw, 560px") }}
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Il confronto</span><h2>La differenza si vede</h2></div>
+    <div class="compare">
+      <div class="them reveal"><h3>Un approccio standard</h3>
+        <ul><li>Trattamenti uguali per tutte</li><li>Risultati incerti e improvvisati</li><li>Nessun obiettivo misurabile</li><li>Formazione non sempre aggiornata</li><li>Approccio commerciale</li><li>Tecnologie datate</li></ul></div>
+      <div class="us reveal"><h3>Il Metodo La Charmerie</h3>
+        <ul><li>Percorso personalizzato al 100%</li><li>Risultati misurabili e monitorati</li><li>Obiettivi chiari e condivisi</li><li>Staff in formazione continua</li><li>Tecnologie all'avanguardia</li><li>Approccio scientifico rigoroso</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Le colonne portanti</span><h2>Gli 8 pilastri del <em class="gold">nostro metodo</em></h2></div>
+    <div class="pillars">
+      <div class="pillar reveal"><h3>Analisi approfondita iniziale</h3><p>Ogni trattamento inizia con un'analisi dettagliata delle tue esigenze per creare un percorso personalizzato al 100%.</p></div>
+      <div class="pillar reveal"><h3>Protocolli testati e certificati</h3><p>Solo procedure provate, mai improvvisazione o tentativi casuali.</p></div>
+      <div class="pillar reveal"><h3>Obiettivi misurabili e realistici</h3><p>Stabiliamo insieme traguardi concreti e raggiungibili, con tempi definiti.</p></div>
+      <div class="pillar reveal"><h3>Tecnologie all'avanguardia</h3><p>Investiamo costantemente in strumentazioni professionali innovative.</p></div>
+      <div class="pillar reveal"><h3>Formazione continua del team</h3><p>Il nostro staff si aggiorna sulle ultime novità del settore estetico.</p></div>
+      <div class="pillar reveal"><h3>Monitoraggio costante dei progressi</h3><p>Controlliamo e documentiamo ogni fase per raggiungere gli obiettivi.</p></div>
+      <div class="pillar reveal"><h3>Prodotti professionali selezionati</h3><p>Cosmetici di qualità, testati per sicurezza ed efficacia.</p></div>
+      <div class="pillar reveal"><h3>Garanzia sul risultato finale</h3><p>Il metodo ci permette di accompagnarti fino al successo del percorso intrapreso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cta">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Inizia da qui</span>
+      <h2>Il primo passo è <em class="gold">l'analisi gratuita</em></h2>
+      <p>Raccontaci cosa desideri migliorare: ti ricontattiamo per fissare la consulenza in cui analizziamo pelle, corpo o capelli e ti proponiamo il percorso più adatto.</p>
+      <ul class="checks"><li>Nessun impegno</li><li>Obiettivi chiari fin dall'inizio</li><li>Percorso con tappe e verifiche</li></ul>
+    </div>
+    <div class="reveal">{{ contact_form("metodo") }}</div>
+  </div>
+</section>
+{% endblock %}

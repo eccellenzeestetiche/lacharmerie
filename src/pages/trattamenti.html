@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, card, page_hero, cta_band with context %}
+{% block content %}
+{{ page_hero("Trattamenti estetici e parrucchiere a Gallarate", "La più ampia gamma di trattamenti professionali a Gallarate: oltre 15 anni di esperienza, tecnologie all'avanguardia e il nostro Metodo Estetico-Scientifico per trasformarti da testa a piedi.", "trattamento-viso-centro-estetico-gallarate", page.crumbs) }}
+
+{% for c in cats %}
+<section class="section{% if loop.index is even %} section--sand{% endif %}" id="{{ c.id }}">
+  <div class="wrap">
+    <div class="reviews-head reveal">
+      <div><span class="eyebrow">{{ c.name }}</span><h2 class="mb-0"><a href="{{ c.path }}" style="text-decoration:none">{{ c.h1 }}</a></h2></div>
+      <a class="link-arrow" href="{{ c.path }}">Panoramica {{ c.name|lower }}</a>
+    </div>
+    <p class="lead" style="margin-bottom:36px">{{ c.lead }}</p>
+    <div class="cards">
+      {% for t in items if t.category == c.id %}{{ card(t, cats_by_id) }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endfor %}
+
+<section class="section section--white">
+  <div class="wrap narrow center reveal">
+    <span class="eyebrow">E ancora</span>
+    <h2>Altri servizi</h2>
+    <ul class="areas" style="justify-content:center">
+      {% for s in site.other_services.estetica + site.other_services.capelli %}<li>{{ s }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

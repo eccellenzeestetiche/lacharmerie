@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, contact_form, hours_list, icon with context %}
+{% block content %}
+{{ page_hero(page.h1, "Ti rispondiamo entro 24 ore via email. Se vuoi un riscontro immediato, chiamaci: saremo felici di aiutarti.", "consulenza-parrucchiere-gallarate", page.crumbs) }}
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contattaci</span>
+      <h2>Vieni a trovarci a <em class="gold">Gallarate</em></h2>
+      <ul class="cinfo">
+        <li><span class="ic">{{ icon('pin') }}</span><div><small>Indirizzo</small><a href="{{ site.directions_url }}" target="_blank" rel="noopener">{{ site.address.street }}<br>{{ site.address.postal }} {{ site.address.city }} ({{ site.address.province }})</a></div></li>
+        <li><span class="ic">{{ icon('phone') }}</span><div><small>Telefono</small><a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></div></li>
+        <li><span class="ic">{{ icon('mail') }}</span><div><small>Email</small><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
+      </ul>
+      <div class="box"><h3>Orari di apertura</h3>{{ hours_list() }}</div>
+    </div>
+    <div class="reveal">{{ contact_form("contatti", "Scrivici", "Compila il modulo: ti ricontattiamo noi.") }}</div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap">
+    <div class="map" data-map="https://maps.google.com/maps?q={{ site.geo.lat }},{{ site.geo.lng }}&amp;hl=it&amp;z=16&amp;output=embed" style="aspect-ratio:21/9">
+      <div class="map__inner"><div class="map__pin"></div><p>La Charmerie – Via Egidio Checchi 3, Gallarate</p><div class="btns" style="justify-content:center"><button class="btn btn--gold" type="button">Mostra la mappa</button><a class="btn btn--ghost" style="color:#fff" href="{{ site.directions_url }}" target="_blank" rel="noopener">Indicazioni stradali</a></div></div>
+    </div>
+    <p class="center" style="margin-top:28px">Arrivi da fuori Gallarate? <a href="/zone-servite/" style="color:var(--gold)">Ecco le zone da cui ci raggiungono le nostre clienti</a>.</p>
+  </div>
+</section>
+{% endblock %}

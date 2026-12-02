@@ -1,0 +1,59 @@
+# La Charmerie – sito web
+
+Sito statico di **La Charmerie**, centro estetico e parrucchiere a Gallarate (VA) – https://lacharmerie.com
+
+Generato con Python (Jinja2 + Markdown), pubblicato con GitHub Pages, con un'automazione SEO che gira ogni giorno.
+
+## Struttura
+
+| Cartella | Contenuto |
+|---|---|
+| `src/data/site.json` | Dati del centro: indirizzo, telefono, orari, team, offerte, recensioni, zone servite |
+| `src/data/trattamenti.json` | Categorie e 20 trattamenti (testi, FAQ, SEO) |
+| `src/data/seo.json` | Title/description modificati dall'automazione mensile (hanno la precedenza) |
+| `src/data/keywords.json` | Parole chiave monitorate e coda degli articoli del blog |
+| `src/blog/*.md` | Articoli del blog |
+| `src/templates`, `src/pages` | Template HTML |
+| `static/` | CSS, JS, font locali, immagini WebP ottimizzate |
+| `scripts/` | Build, audit SEO, Search Console, IndexNow, scrittura AI |
+| `reports/` | Audit, storico posizioni, modifiche SEO |
+
+## Modificare il sito
+
+- **Orari, telefono, offerte, prezzi, team** → `src/data/site.json`
+- **Testi di un trattamento** → `src/data/trattamenti.json`
+- **Nuovo articolo** → nuovo file `src/blog/nome-articolo.md` (copia l'intestazione di uno esistente)
+
+Ogni modifica su `main` viene pubblicata automaticamente in 1–2 minuti.
+
+## Build locale
+
+```bash
+pip install -r requirements.txt
+python scripts/build.py      # genera _site/
+python scripts/audit.py      # controlli SEO
+python -m http.server 8000 --directory _site
+```
+
+## Automazione SEO (`.github/workflows/site.yml`)
+
+| Quando | Cosa fa |
+|---|---|
+| Ogni push | Build, audit SEO bloccante, pubblicazione, notifica IndexNow |
+| Ogni giorno | Scarica i dati di Search Console, aggiorna la sitemap (lastmod reali), ripubblica |
+| Ogni lunedì | Claude scrive un nuovo articolo sulla prossima parola chiave in coda o sulle query reali in posizione 4–20 |
+| Il 1° del mese | Claude riscrive title/description delle pagine con CTR basso; apre un'issue con il report |
+
+### Secrets da impostare (Settings → Secrets and variables → Actions)
+
+- `ANTHROPIC_API_KEY` – per articoli e ottimizzazioni AI (senza, quei passaggi vengono saltati)
+- `GSC_CREDENTIALS` – JSON di un service account Google aggiunto come utente in Search Console (senza, i dati di posizionamento non vengono letti)
+
+## Passaggio del dominio
+
+Quando il sito è approvato: impostare `"live": true` in `src/data/site.json` (crea il file CNAME e attiva IndexNow), poi su SiteGround puntare i DNS:
+
+- `A  @  185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
+- `CNAME  www  eccellenzeestetiche.github.io`
+
+I record MX (email) non vanno toccati.
