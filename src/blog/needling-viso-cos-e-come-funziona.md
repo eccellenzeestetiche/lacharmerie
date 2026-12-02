@@ -5,7 +5,7 @@ description: Needling viso a Gallarate: come funziona la micro-stimolazione dell
 date: 2026-12-02
 author: Team La Charmerie
 category: Viso
-img: needling-viso-gallarate
+img: needling-viso-penna
 keyword: needling gallarate
 related: needling-viso-gallarate, skin-analyzer-gallarate, global-age-performance
 ---

@@ -93,7 +93,7 @@ def main(src: Path, new_src: Path = None):
     manifest = json.loads(mf.read_text()) if mf.exists() else {}
     jobs = dict(MAP)
     if new_src:
-        src_new = {f"{n}.jpg": n for n in NEW}
+        src_new = {f.name: f.stem for f in sorted(new_src.glob("*.jpg")) if not f.name.startswith("._")}
         jobs = src_new
         src = new_src
     for fname, name in jobs.items():

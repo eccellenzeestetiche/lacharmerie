@@ -5,7 +5,7 @@ description: Capelli che cadono o si diradano? Perché analizzare cute e capello
 date: 2026-12-02
 author: Team La Charmerie
 category: Capelli
-img: anticaduta-lavaggio-laura
+img: analisi-capello-microcamera-laura
 keyword: trattamento anticaduta capelli gallarate
 related: analisi-capello-microcamera, trattamento-anticaduta, oxy-station
 ---
@@ -15,7 +15,7 @@ related: analisi-capello-microcamera, trattamento-anticaduta, oxy-station
 
 La caduta può avere cause molto diverse: cambi di stagione, stress, alimentazione, cambiamenti ormonali, cute troppo grassa o troppo secca, trattamenti aggressivi. Un prodotto generico lavora "alla cieca". Se invece osserviamo da vicino cute e capelli, possiamo scegliere un percorso mirato.
 
-[[img:trattamento-anticaduta-cuoio-capelluto|Trattamento del cuoio capelluto nel salone La Charmerie di Gallarate|Il cuoio capelluto è il punto di partenza di ogni percorso anticaduta]]
+[[video:analisi-capello-microcamera|Laura Fino durante un'analisi del capello con microcamera|analisi-capello-microcamera-schermo]]
 
 ## Cosa si vede con la microcamera
 

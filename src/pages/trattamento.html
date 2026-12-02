@@ -6,7 +6,11 @@
 <section class="section">
   <div class="wrap tdetail">
     <article class="prose">
+      {% if t.video %}
+      <figure class="feature-video reveal"><video src="/video/{{ t.video }}.mp4" poster="/img/{{ t.img }}-800.webp" autoplay muted loop playsinline preload="metadata" aria-label="{{ t.name }} da La Charmerie a Gallarate"></video><figcaption>{{ t.video_caption }}</figcaption></figure>
+      {% else %}
       <div class="feature-img reveal">{{ pic(t.img, t.name ~ " a Gallarate – La Charmerie", "(max-width:980px) 92vw, 760px") }}</div>
+      {% endif %}
       <h2>Cos'è {{ t.short_name }}</h2>
       {% for p in t.intro %}<p>{{ p }}</p>{% endfor %}
 

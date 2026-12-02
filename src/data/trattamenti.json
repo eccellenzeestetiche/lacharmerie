@@ -1079,7 +1079,7 @@
    "name": "Needling viso",
    "short_name": "Needling",
    "category": "viso",
-   "img": "needling-viso-gallarate",
+   "img": "needling-viso-penna",
    "title": "Needling Viso a Gallarate: Pelle più Compatta | La Charmerie",
    "description": "Needling estetico a Gallarate: micro-stimolazione della pelle per texture più uniforme, pori meno evidenti e luminosità. Analisi della pelle e protocollo su misura.",
    "short": "Micro-stimolazione estetica della pelle con penna professionale: texture più uniforme, pori meno evidenti e un incarnato più compatto e luminoso.",
@@ -1183,7 +1183,7 @@
    "name": "Analisi del capello con microcamera",
    "short_name": "Analisi capello con microcamera",
    "category": "capelli",
-   "img": "trattamento-anticaduta-cuoio-capelluto",
+   "img": "analisi-capello-microcamera-schermo",
    "title": "Analisi Capello e Cuoio Capelluto con Microcamera a Gallarate",
    "description": "Analisi tricologica estetica con microcamera a Gallarate: osserviamo cuoio capelluto e fusto del capello ingranditi per scegliere il trattamento più adatto.",
    "short": "Osserviamo cuoio capelluto e capello ingranditi con la microcamera per capire lo stato reale di cute e fibra e scegliere il trattamento giusto.",
@@ -1228,7 +1228,9 @@
     "trattamento-anticaduta",
     "oxy-station",
     "ricostruzione-capelli"
-   ]
+   ],
+   "video": "analisi-capello-microcamera",
+   "video_caption": "Laura Fino durante un'analisi con microcamera: sul tablet il capello ingrandito."
   }
  ]
 }

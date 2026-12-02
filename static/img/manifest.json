@@ -618,5 +618,93 @@
    800,
    1125
   ]
+ },
+ "analisi-capello-microcamera-laura": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   480,
+   800,
+   1080
+  ]
+ },
+ "analisi-capello-microcamera-schermo": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   480,
+   800,
+   1080
+  ]
+ },
+ "benvenuta-la-charmerie": {
+  "w": 1351,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1351
+  ]
+ },
+ "elena-fino-team": {
+  "w": 1517,
+  "h": 2050,
+  "widths": [
+   480,
+   800,
+   1200,
+   1517
+  ]
+ },
+ "elena-laura-fino-chi-siamo": {
+  "w": 1600,
+  "h": 2001,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "elena-laura-fino-hero": {
+  "w": 1600,
+  "h": 1840,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "laura-fino-team": {
+  "w": 1600,
+  "h": 2163,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "needling-viso-penna": {
+  "w": 1351,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1351
+  ]
+ },
+ "skin-analyzer-spiegazione": {
+  "w": 1351,
+  "h": 2400,
+  "widths": [
+   480,
+   800,
+   1200,
+   1351
+  ]
  }
 }

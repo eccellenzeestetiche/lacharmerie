@@ -204,6 +204,18 @@ def parse_post(p: Path):
             html_fig += f"<figcaption>{cap}</figcaption>"
         return "\n" + html_fig + "</figure>\n"
     body = re.sub(r"\[\[img:([^\]]+)\]\]", figure, body)
+
+    # Video in loop (stile GIF): [[video:nome|didascalia|immagine-poster]]
+    def video(mm):
+        parts = [x.strip() for x in mm.group(1).split("|")]
+        name = parts[0]; cap = parts[1] if len(parts) > 1 else ""; poster = parts[2] if len(parts) > 2 else ""
+        pa = f' poster="/img/{poster}-800.webp"' if poster in img else ""
+        v = (f'<figure class="post-fig post-video"><video src="/video/{name}.mp4"{pa} autoplay muted loop playsinline '
+             f'preload="metadata" aria-label="{cap}"></video>')
+        if cap:
+            v += f"<figcaption>{cap}</figcaption>"
+        return "\n" + v + "</figure>\n"
+    body = re.sub(r"\[\[video:([^\]]+)\]\]", video, body)
     md = markdown.Markdown(extensions=["toc", "tables", "sane_lists", "attr_list"])
     html = md.convert(body)
     html = re.sub(r'<a href="(https?://(?!lacharmerie\.com)[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', html)
@@ -265,7 +277,7 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    for sub in ("fonts", "img", "js"):
+    for sub in ("fonts", "img", "js", "video"):
         shutil.copytree(STATIC / sub, OUT / sub, ignore=shutil.ignore_patterns("manifest.json"))
     for f in ("favicon.ico", "apple-touch-icon.png"):
         shutil.copy(STATIC / f, OUT / f)
@@ -384,7 +396,7 @@ def apply_base_path():
 
     for f in OUT.rglob("*.html"):
         h = f.read_text(encoding="utf-8")
-        h = re.sub(r'((?:href|src|action)=")/(?!/)', lambda m: m.group(1) + base + "/", h)
+        h = re.sub(r'((?:href|src|action|poster)=")/(?!/)', lambda m: m.group(1) + base + "/", h)
         h = re.sub(r'(srcset=")([^"]*)"', fix_srcset, h)
         h = h.replace("url(/fonts/", "url(" + base + "/fonts/").replace("url=/", "url=" + base + "/")
         f.write_text(h, encoding="utf-8")
