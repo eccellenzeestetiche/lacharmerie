@@ -752,5 +752,25 @@
    1200,
    1600
   ]
+ },
+ "elena-laura-fino-conosciamoci": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "onda-acustica-trattamento-addome": {
+  "w": 1600,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
  }
 }

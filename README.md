@@ -41,7 +41,7 @@ python -m http.server 8000 --directory _site
 |---|---|
 | Ogni push | Build, audit SEO bloccante, pubblicazione, notifica IndexNow |
 | Ogni giorno | Sincronizza le recensioni Google, scarica i dati di Search Console, aggiorna la sitemap (lastmod reali), ripubblica |
-| Ogni lunedì | Claude scrive un nuovo articolo sulla prossima parola chiave in coda o sulle query reali in posizione 4–20 |
+| Lunedì e giovedì | Claude cerca sul web i temi di estetica più caldi del momento e scrive un articolo che li collega ai trattamenti de La Charmerie (con foto, link interni, fonti e keyword locale) |
 | Il 1° del mese | Claude riscrive title/description delle pagine con CTR basso; apre un'issue con il report |
 
 ### Secrets da impostare (Settings → Secrets and variables → Actions)

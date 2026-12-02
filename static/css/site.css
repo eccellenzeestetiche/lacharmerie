@@ -349,3 +349,4 @@ html,body{overflow-x:clip}
   body.nav-open{overflow:hidden}
   body.nav-open .mbar{display:none}
 }
+.photo-land{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}.photo-land img{width:100%;height:100%;object-fit:cover}

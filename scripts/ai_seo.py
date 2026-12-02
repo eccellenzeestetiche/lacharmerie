@@ -87,6 +87,40 @@ def parse(schema, prompt, max_tokens=16000):
 
 
 # ------------------------------------------------------------------ article
+def research_trends(existing_titles, services):
+    """Ricerca web: i temi di estetica più caldi in Italia in questo momento."""
+    c = client()
+    today = dt.date.today()
+    prompt = f"""Oggi è il {today.isoformat()}. Cerca sul web quali sono i temi più caldi e discussi in Italia
+nelle ultime 3-4 settimane su estetica, skincare, trattamenti viso e corpo, capelli e benessere
+(notizie, tendenze social, stagionalità, domande frequenti delle persone).
+
+Servizi che La Charmerie offre: {services}
+
+Restituisci 6 temi in forma di elenco. Per ciascuno: titolo del tema, perché è attuale adesso (con la fonte e il
+link), quale servizio de La Charmerie risponde a quel bisogno. Escludi temi che non c'entrano con i servizi del centro
+e temi già trattati in questi articoli: {existing_titles}"""
+    msgs = [{"role": "user", "content": prompt}]
+    resp = None
+    for _ in range(4):
+        resp = c.beta.messages.create(
+            model=MODEL, max_tokens=8000, system=STYLE,
+            betas=["server-side-fallback-2026-07-01"], fallbacks="default",
+            output_config={"effort": "medium"},
+            tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 8,
+                    "user_location": {"type": "approximate", "country": "IT", "region": "Lombardia",
+                                      "city": "Gallarate", "timezone": "Europe/Rome"}}],
+            messages=msgs,
+        )
+        if resp.stop_reason == "pause_turn":  # ricerca lunga: si continua dal punto in cui si è fermata
+            msgs = msgs + [{"role": "assistant", "content": resp.content}]
+            continue
+        break
+    if resp is None or resp.stop_reason == "refusal":
+        return ""
+    return "\n".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
+
+
 def article():
     from pydantic import BaseModel, Field
 
@@ -95,54 +129,72 @@ def article():
         seo_title: str = Field(description="Tag <title>, 35-60 caratteri, con la keyword")
         description: str = Field(description="Meta description, 120-155 caratteri")
         slug: str = Field(description="slug-in-minuscolo-con-trattini, max 60 caratteri")
+        keyword: str = Field(description="Keyword principale, con riferimento locale (es. '... gallarate')")
         category: str = Field(description="Una parola: Viso, Corpo, Capelli, Epilazione, Guide o Benessere")
-        image: str = Field(description="Una delle immagini disponibili, nome esatto")
-        markdown: str = Field(description="Corpo in Markdown, 700-1100 parole, con titoli ## e almeno 3 link interni; senza H1")
+        image: str = Field(description="Immagine di copertina: una delle immagini disponibili, nome esatto")
+        related: List[str] = Field(description="1-3 slug dei trattamenti collegati, presi dall'elenco")
+        markdown: str = Field(description="Corpo in Markdown, 800-1200 parole, titoli ##, almeno 3 link interni, "
+                                          "1-2 foto con la sintassi [[img:nome|testo alternativo|didascalia]], "
+                                          "una sezione finale '## Fonti' con i link esterni usati; senza H1")
 
     kw = json.loads((DATA / "keywords.json").read_text())
-    item = next((q for q in kw["queue"] if not q.get("done")), None)
+    paths, tr = site_paths()
+    slugs = {t["slug"]: t["name"] for t in tr["items"]}
+    imgs = [k for k, v in json.loads((ROOT / "static" / "img" / "manifest.json").read_text()).items() if "widths" in v]
+    posts = list((ROOT / "src" / "blog").glob("*.md"))
+    existing = [p.stem for p in posts]
+    titles = [re.search(r"^title: (.*)$", p.read_text(), re.M).group(1) for p in posts]
+
+    trends = ""
+    try:
+        trends = research_trends(titles, ", ".join(slugs.values()))
+    except Exception as e:  # la ricerca non deve bloccare l'articolo
+        print("Ricerca tendenze non riuscita:", e)
+    queue = [q for q in kw["queue"] if not q.get("done")][:4]
     g = gsc()
     hint = ""
     if g and g.get("opportunities"):
-        hint = "\nQuery reali da Search Console in posizione 4-20 (sfruttale se pertinenti):\n" + \
+        hint = "Query reali da Search Console in posizione 4-20 (sfruttale se pertinenti):\n" + \
                "\n".join(f'- {o["query"]} (pos. {o["position"]}, {o["impressions"]} impressioni)' for o in g["opportunities"][:15])
-    if not item:
-        if not hint:
-            print("Coda articoli vuota e nessun dato GSC: niente da scrivere.")
-            return
-        item = {"topic": "Scegli tu l'argomento più utile in base alle query reali qui sotto", "keyword": "", "related": []}
-    paths, _ = site_paths()
-    imgs = [k for k, v in json.loads((ROOT / "static" / "img" / "manifest.json").read_text()).items() if "widths" in v]
-    existing = [p.stem for p in (ROOT / "src" / "blog").glob("*.md")]
-    prompt = f"""Scrivi un nuovo articolo per il blog.
-Argomento: {item['topic']}
-Keyword principale: {item.get('keyword') or 'a tua scelta tra le query sotto'}
-Trattamenti da collegare: {', '.join('/trattamenti/'+s+'/' for s in item.get('related', []))}
+
+    prompt = f"""Scrivi un nuovo articolo per il blog de La Charmerie.
+
+1. Scegli UN tema tra i temi caldi qui sotto (il più utile per chi cerca un centro estetico a Gallarate e dintorni).
+   Se la ricerca è vuota o nessun tema è adatto, usa una delle idee in coda.
+2. Spiega il tema in modo chiaro e utile, poi collegalo in modo naturale alla soluzione che offre La Charmerie
+   (trattamento, metodo, consulenza), senza toni da pubblicità.
+3. Ottimizza per la ricerca locale: keyword con "Gallarate" (o comuni vicini) nel titolo SEO, nella description,
+   in un titolo ## e nel testo, senza ripetizioni forzate.
+
+TEMI CALDI (ricerca web di oggi):
+{trends or '(ricerca non disponibile)'}
+
+IDEE IN CODA: {json.dumps(queue, ensure_ascii=False)}
 {hint}
 
-Percorsi interni disponibili (usa solo questi per i link):
+Trattamenti (slug: nome): {json.dumps(slugs, ensure_ascii=False)}
+Percorsi interni disponibili (usa solo questi per i link interni):
 {json.dumps(paths, ensure_ascii=False, indent=0)}
+Immagini disponibili (per copertina e [[img:...]]): {', '.join(imgs)}
+Articoli già esistenti (non duplicarli): {json.dumps(titles, ensure_ascii=False)}
 
-Immagini disponibili: {', '.join(imgs)}
-Articoli già esistenti (non duplicarli): {', '.join(existing)}
-
-Chiudi con un paragrafo che invita alla consulenza gratuita con link a /appointment/."""
+Chiudi con un paragrafo che invita alla consulenza gratuita con link a /appointment/ e al numero 0331 220899."""
     a = parse(Article, prompt)
     slug = re.sub(r"[^a-z0-9-]", "", a.slug.lower())[:60].strip("-")
     if not slug or slug in existing:
         slug = (slug or "articolo") + "-" + dt.date.today().strftime("%Y%m%d")
     image = a.image if a.image in imgs else "cosmetici-professionali-la-charmerie"
     body = clean_links(a.markdown.strip(), paths)
-    related = [s for s in item.get("related", [])]
+    related = [s for s in a.related if s in slugs][:3]
     one = lambda s: " ".join(s.split())
     fm = ["---", f"title: {one(a.title)}", f"seo_title: {one(a.seo_title)[:62]}", f"description: {one(a.description)[:160]}",
           f"date: {dt.date.today().isoformat()}", "author: Team La Charmerie", f"category: {one(a.category)}",
-          f"img: {image}", f"keyword: {item.get('keyword', '')}", f"related: {', '.join(related)}", "generated: ai", "---"]
+          f"img: {image}", f"keyword: {one(a.keyword)}", f"related: {', '.join(related)}", "generated: ai", "---"]
     (ROOT / "src" / "blog" / f"{slug}.md").write_text("\n".join(fm) + "\n" + body + "\n", encoding="utf-8")
-    if "done" in item:
-        item["done"] = True
-        item["slug"] = slug
-        (DATA / "keywords.json").write_text(json.dumps(kw, ensure_ascii=False, indent=2) + "\n")
+    for q in kw["queue"]:  # se ha usato un'idea in coda, la segna come fatta
+        if not q.get("done") and q.get("keyword") and q["keyword"].lower() in (a.keyword + " " + a.title).lower():
+            q["done"] = True; q["slug"] = slug
+    (DATA / "keywords.json").write_text(json.dumps(kw, ensure_ascii=False, indent=2) + "\n")
     print("Nuovo articolo:", slug)
 
 
