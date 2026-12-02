@@ -13,9 +13,6 @@ on:
         options: [none, article, optimize]
         default: none
 
-env:
-  BASE_PATH: /lacharmerie   # solo anteprima: ignorato quando site.json ha "live": true
-
 permissions:
   contents: write
   issues: write
@@ -98,11 +95,11 @@ jobs:
 
       - name: Prepara la versione da pubblicare (ramo "deploy", letto da SiteGround ogni 15 minuti)
         run: |
-          git config user.name "seo-bot"
-          git config user.email "seo-bot@users.noreply.github.com"
           echo "$(git rev-parse HEAD)" > _site/VERSION
           cd _site
           git init -q -b deploy
+          git config user.name "seo-bot"
+          git config user.email "seo-bot@users.noreply.github.com"
           git add -A
           git commit -q -m "Sito pronto per SiteGround $(date -u +%F' '%H:%M)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" deploy
