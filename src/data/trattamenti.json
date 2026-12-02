@@ -925,13 +925,13 @@
    "name": "Trattamento anticaduta",
    "short_name": "Anticaduta",
    "category": "capelli",
-   "img": "trattamento-anticaduta-cuoio-capelluto",
+   "img": "anticaduta-lavaggio-laura",
    "title": "Trattamento Anticaduta Capelli a Gallarate | La Charmerie",
    "description": "Trattamento anticaduta a Gallarate: protocollo specifico per contrastare la caduta dei capelli, rinforzare il cuoio capelluto e stimolare la ricrescita.",
    "short": "Protocollo specifico per contrastare la caduta dei capelli e stimolare la ricrescita, rinforzando il cuoio capelluto.",
    "intro": [
     "La caduta dei capelli può avere molte cause: stagionalità, stress, cambiamenti ormonali, alimentazione. Il nostro protocollo anticaduta lavora sul cuoio capelluto per rinforzarlo e sostenere la ricrescita.",
-    "Partiamo da un'analisi del cuoio capelluto e definiamo un percorso con trattamenti in salone e una routine a casa."
+    "Partiamo dall'analisi del cuoio capelluto con la microcamera, che ci mostra lo stato reale di cute e capelli, e definiamo un percorso con trattamenti in salone e una routine a casa."
    ],
    "for_whom": [
     "Caduta stagionale",
@@ -940,7 +940,7 @@
     "Donne e uomini"
    ],
    "steps": [
-    "Analisi del cuoio capelluto",
+    "Analisi del cuoio capelluto con microcamera",
     "Detersione specifica",
     "Applicazione di attivi mirati",
     "Programma di sedute e routine a casa"
@@ -966,9 +966,9 @@
     }
    ],
    "related": [
+    "analisi-capello-microcamera",
     "oxy-station",
-    "ricostruzione-capelli",
-    "hair-extension-gallarate"
+    "ricostruzione-capelli"
    ]
   },
   {
@@ -1072,6 +1072,162 @@
     "trattamento-anticaduta",
     "ricostruzione-capelli",
     "stiratura-capelli"
+   ]
+  },
+  {
+   "slug": "needling-viso-gallarate",
+   "name": "Needling viso",
+   "short_name": "Needling",
+   "category": "viso",
+   "img": "needling-viso-gallarate",
+   "title": "Needling Viso a Gallarate: Pelle più Compatta | La Charmerie",
+   "description": "Needling estetico a Gallarate: micro-stimolazione della pelle per texture più uniforme, pori meno evidenti e luminosità. Analisi della pelle e protocollo su misura.",
+   "short": "Micro-stimolazione estetica della pelle con penna professionale: texture più uniforme, pori meno evidenti e un incarnato più compatto e luminoso.",
+   "intro": [
+    "Il needling estetico è un trattamento che utilizza una penna professionale a micro-aghi per stimolare la superficie della pelle in modo controllato. Questa stimolazione attiva i naturali processi di rinnovamento cutaneo e favorisce l'assorbimento dei principi attivi applicati durante la seduta.",
+    "Da La Charmerie il needling viene eseguito da Elena Fino all'interno di un protocollo personalizzato: prima analizziamo la pelle con lo Skin Analyzer, poi scegliamo profondità di lavoro, attivi e frequenza delle sedute in base ai tuoi obiettivi."
+   ],
+   "for_whom": [
+    "Pelle con grana irregolare e pori dilatati",
+    "Segni e discromie lasciati dall'acne",
+    "Pelle spenta, poco tonica",
+    "Primi segni dell'età e linee sottili"
+   ],
+   "steps": [
+    "Analisi della pelle con Skin Analyzer",
+    "Detersione e preparazione",
+    "Applicazione degli attivi selezionati",
+    "Needling con penna professionale",
+    "Maschera lenitiva e indicazioni per i giorni successivi"
+   ],
+   "benefits": [
+    "Texture più liscia e uniforme",
+    "Pori meno evidenti",
+    "Maggiore luminosità",
+    "Migliore assorbimento degli attivi"
+   ],
+   "faq": [
+    {
+     "q": "Il needling fa male?",
+     "a": "Si avverte una leggera sensazione di pizzicore, ben tollerata. Lavoriamo sempre con la massima attenzione al comfort."
+    },
+    {
+     "q": "La pelle resta arrossata?",
+     "a": "Un rossore leggero è normale nelle ore successive. Ti diamo indicazioni precise su detersione, idratazione e protezione solare."
+    },
+    {
+     "q": "Quante sedute servono?",
+     "a": "Dipende dalla pelle e dall'obiettivo: lo definiamo dopo l'analisi iniziale, con un percorso e controlli programmati."
+    }
+   ],
+   "related": [
+    "skin-analyzer-gallarate",
+    "global-age-performance",
+    "perfect-skin"
+   ]
+  },
+  {
+   "slug": "skin-analyzer-gallarate",
+   "name": "Skin Analyzer – Analisi della pelle",
+   "short_name": "Skin Analyzer",
+   "category": "viso",
+   "img": "skin-analyzer-gallarate",
+   "title": "Skin Analyzer: Analisi della Pelle a Gallarate | La Charmerie",
+   "description": "Analisi della pelle con Skin Analyzer a Gallarate: idratazione, pori, macchie, rughe e sensibilità misurati con precisione per un trattamento viso su misura.",
+   "short": "Analisi digitale della pelle: idratazione, pori, macchie, rughe e sensibilità misurati e confrontabili nel tempo, per scegliere il trattamento giusto.",
+   "intro": [
+    "Lo Skin Analyzer è il primo passo del nostro Metodo Estetico-Scientifico per il viso. Con una scansione digitale del volto rileviamo lo stato reale della pelle: idratazione, sebo, pori, macchie, rughe, sensibilità e uniformità del colorito.",
+    "I risultati compaiono sullo schermo e li commentiamo insieme: così non scegliamo il trattamento a occhio, ma sulla base di dati che possiamo confrontare nel tempo per misurare i progressi."
+   ],
+   "for_whom": [
+    "Chi non sa quale trattamento viso scegliere",
+    "Chi inizia un percorso anti age o purificante",
+    "Chi vuole verificare i risultati di un percorso",
+    "Pelle con esigenze diverse in zone diverse del viso"
+   ],
+   "steps": [
+    "Detersione del viso",
+    "Scansione con Skin Analyzer",
+    "Lettura dei risultati insieme a te",
+    "Proposta di un percorso personalizzato",
+    "Nuova analisi di controllo durante il percorso"
+   ],
+   "benefits": [
+    "Diagnosi estetica precisa",
+    "Trattamenti scelti su dati reali",
+    "Progressi misurabili nel tempo",
+    "Consigli mirati per la routine a casa"
+   ],
+   "faq": [
+    {
+     "q": "Quanto dura l'analisi?",
+     "a": "Pochi minuti per la scansione, più il tempo per commentare insieme i risultati."
+    },
+    {
+     "q": "Serve presentarsi senza trucco?",
+     "a": "Non è necessario: prima della scansione eseguiamo una detersione del viso."
+    },
+    {
+     "q": "L'analisi è inclusa nella consulenza?",
+     "a": "L'analisi fa parte della consulenza iniziale per i percorsi viso: chiedici i dettagli quando prenoti."
+    }
+   ],
+   "related": [
+    "needling-viso-gallarate",
+    "pulizia-viso-gallarate",
+    "global-age-performance"
+   ]
+  },
+  {
+   "slug": "analisi-capello-microcamera",
+   "name": "Analisi del capello con microcamera",
+   "short_name": "Analisi capello con microcamera",
+   "category": "capelli",
+   "img": "trattamento-anticaduta-cuoio-capelluto",
+   "title": "Analisi Capello e Cuoio Capelluto con Microcamera a Gallarate",
+   "description": "Analisi tricologica estetica con microcamera a Gallarate: osserviamo cuoio capelluto e fusto del capello ingranditi per scegliere il trattamento più adatto.",
+   "short": "Osserviamo cuoio capelluto e capello ingranditi con la microcamera per capire lo stato reale di cute e fibra e scegliere il trattamento giusto.",
+   "intro": [
+    "Con la microcamera ingrandiamo cuoio capelluto e fusto del capello e li vediamo insieme sullo schermo: eccesso di sebo, desquamazione, sensibilità, densità, diametro e condizioni della fibra.",
+    "È il punto di partenza dei nostri percorsi anticaduta, ricostruzione e Oxy Station: invece di andare per tentativi, scegliamo prodotti e trattamenti in base a ciò che vediamo, e ripetiamo l'analisi per verificare i progressi."
+   ],
+   "for_whom": [
+    "Caduta o diradamento dei capelli",
+    "Cute grassa, secca, sensibile o con forfora",
+    "Capelli fragili, sfibrati o che non crescono",
+    "Chi vuole una routine di cura su misura"
+   ],
+   "steps": [
+    "Breve colloquio su abitudini e trattamenti fatti",
+    "Osservazione con microcamera di più zone della cute",
+    "Lettura delle immagini insieme a te",
+    "Proposta di trattamento in salone e routine a casa",
+    "Analisi di controllo nel tempo"
+   ],
+   "benefits": [
+    "Vedi con i tuoi occhi lo stato della cute",
+    "Trattamenti scelti con precisione",
+    "Progressi documentati con immagini",
+    "Meno prodotti sbagliati, più risultati"
+   ],
+   "faq": [
+    {
+     "q": "L'analisi è invasiva?",
+     "a": "No: la microcamera si appoggia delicatamente sulla cute, senza alcun fastidio."
+    },
+    {
+     "q": "Sostituisce una visita dermatologica?",
+     "a": "No, è un'analisi estetica. In caso di caduta importante o improvvisa ti consigliamo di rivolgerti a un dermatologo."
+    },
+    {
+     "q": "Fate l'analisi anche agli uomini?",
+     "a": "Sì, è indicata per donne e uomini."
+    }
+   ],
+   "related": [
+    "trattamento-anticaduta",
+    "oxy-station",
+    "ricostruzione-capelli"
    ]
   }
  ]

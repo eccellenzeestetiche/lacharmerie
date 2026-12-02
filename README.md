@@ -40,13 +40,14 @@ python -m http.server 8000 --directory _site
 | Quando | Cosa fa |
 |---|---|
 | Ogni push | Build, audit SEO bloccante, pubblicazione, notifica IndexNow |
-| Ogni giorno | Scarica i dati di Search Console, aggiorna la sitemap (lastmod reali), ripubblica |
+| Ogni giorno | Sincronizza le recensioni Google, scarica i dati di Search Console, aggiorna la sitemap (lastmod reali), ripubblica |
 | Ogni lunedì | Claude scrive un nuovo articolo sulla prossima parola chiave in coda o sulle query reali in posizione 4–20 |
 | Il 1° del mese | Claude riscrive title/description delle pagine con CTR basso; apre un'issue con il report |
 
 ### Secrets da impostare (Settings → Secrets and variables → Actions)
 
 - `ANTHROPIC_API_KEY` – per articoli e ottimizzazioni AI (senza, quei passaggi vengono saltati)
+- `GOOGLE_PLACES_API_KEY` – chiave Google Places API: sincronizza ogni giorno voto, numero e nuove recensioni Google
 - `GSC_CREDENTIALS` – JSON di un service account Google aggiunto come utente in Search Console (senza, i dati di posizionamento non vengono letti)
 
 ## Passaggio del dominio

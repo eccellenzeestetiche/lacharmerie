@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "macros.html" import pic, page_hero, cta_band with context %}
+{% block content %}
+{{ page_hero("Le recensioni delle nostre clienti", "Cosa dicono di La Charmerie le clienti che ci hanno lasciato una recensione su Google.", "elena-laura-fino-la-charmerie", page.crumbs) }}
+<section class="section">
+  <div class="wrap">
+    <div class="reviews-head reveal">
+      <div>
+        <span class="eyebrow">Recensioni Google</span>
+        <h2 class="mb-0">{{ site.stats.rating }} stelle su {{ site.stats.reviews }} recensioni</h2>
+      </div>
+      <a class="gscore" href="{{ site.reviews_url }}" target="_blank" rel="noopener"><strong>{{ site.stats.rating }}</strong><div><span class="stars">★★★★★</span><small>Leggi e scrivi una recensione su Google</small></div></a>
+    </div>
+    <div class="reviews">
+      {% for r in site.reviews %}
+      <figure class="review reveal">
+        <span class="stars" aria-label="{{ r.rating }} stelle su 5">{{ "★" * r.rating }}</span>
+        <blockquote>“{{ r.text }}”</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">{{ r.author[0]|upper }}</span><span>{{ r.author }}<small>Recensione Google · {{ r.year }}</small></span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="center mt-2" style="color:var(--muted);font-size:.9rem">Recensioni pubblicate dalle clienti sul profilo Google de La Charmerie, riportate testualmente. Ultimo aggiornamento: {{ site.reviews_synced }}.</p>
+    <div class="center mt-2"><a class="btn btn--gold" href="{{ site.reviews_url }}" target="_blank" rel="noopener">Lascia la tua recensione su Google</a></div>
+  </div>
+</section>
+{{ cta_band() }}
+{% endblock %}

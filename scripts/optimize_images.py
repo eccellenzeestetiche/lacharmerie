@@ -81,10 +81,22 @@ LOGOS = {
 }
 
 
-def main(src: Path):
+# Shooting 2026 (cartella "SHOOTING LA CHARMERIE", ritagli già preparati con nome SEO)
+NEW = ["elena-fino-ritratto", "laura-fino-ritratto", "elena-laura-fino-la-charmerie", "elena-laura-fino-ritratto",
+       "needling-viso-gallarate", "needling-elena-fino", "skin-analyzer-gallarate", "skin-analyzer-risultati",
+       "anticaduta-lavaggio-laura", "trattamento-viso-elena-fino"]
+
+
+def main(src: Path, new_src: Path = None):
     OUT.mkdir(parents=True, exist_ok=True)
-    manifest = {}
-    for fname, name in MAP.items():
+    mf = OUT / "manifest.json"
+    manifest = json.loads(mf.read_text()) if mf.exists() else {}
+    jobs = dict(MAP)
+    if new_src:
+        src_new = {f"{n}.jpg": n for n in NEW}
+        jobs = src_new
+        src = new_src
+    for fname, name in jobs.items():
         p = src / fname
         if not p.exists():
             print("manca", fname)
@@ -105,6 +117,9 @@ def main(src: Path):
         manifest[name] = {"w": w if w <= WIDTHS[-1] else WIDTHS[-1],
                           "h": round(h * min(w, WIDTHS[-1]) / w), "widths": widths}
         print(f"ok {name} {widths}")
+    if new_src:
+        mf.write_text(json.dumps(manifest, indent=1))
+        return
     for fname, name in LOGOS.items():
         p = src / fname
         im = Image.open(p).convert("RGBA")
@@ -121,4 +136,8 @@ def main(src: Path):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    # python scripts/optimize_images.py <sorgente_originali> [--new <cartella_ritagli_shooting>]
+    if len(sys.argv) > 2 and sys.argv[2] == "--new":
+        main(None, Path(sys.argv[3]))
+    else:
+        main(Path(sys.argv[1]))

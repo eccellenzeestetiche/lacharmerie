@@ -68,8 +68,8 @@ def business_schema():
         "description": "Centro estetico e parrucchiere a Gallarate dal 2009. Trattamenti viso anti age, corpo, epilazione laser diodo, colorazioni bio, extension e acconciature con il Metodo Estetico-Scientifico.",
         "url": U + "/",
         "logo": {"@type": "ImageObject", "url": U + "/img/logo-la-charmerie.png", "width": 1080, "height": 420},
-        "image": [U + "/img/team-la-charmerie-gallarate-1000.webp", U + "/img/og/home.jpg",
-                  U + "/img/elena-laura-fino-centro-estetico-gallarate-529.webp"],
+        "image": [U + "/img/elena-laura-fino-la-charmerie-1600.webp", U + "/img/team-la-charmerie-gallarate-1000.webp",
+                  U + "/img/skin-analyzer-gallarate-1600.webp"],
         "legalName": site["company"],
         "vatID": "IT" + site["vat"],
         "taxID": site["vat"],
@@ -169,10 +169,10 @@ CAT_PHOTO = {"viso": "massaggio-viso-anti-age", "corpo": "onda-acustica-addome",
 CAT_EXTRA = {"viso": ["Microblading e Permanent Make Up", "Laminazione ciglia", "Ricostruzione unghie"],
              "corpo": ["Epilazione Brazilian Skins", "Massaggi rilassanti", "Body wrap drenanti"],
              "capelli": site["other_services"]["capelli"]}
-FEATURED = ["perfect-body", "pulizia-viso-gallarate", "epilazione-laser-gallarate", "global-age-performance",
-            "onda-acustica-cellulite", "pressoterapia-gallarate", "colorazioni-bio", "hair-extension-gallarate",
-            "tagli-donna-uomo"]
-NAV = [{"name": "Chi siamo", "path": "/about/"}, {"name": "Il Metodo", "path": "/il-metodo/"},
+FEATURED = ["needling-viso-gallarate", "skin-analyzer-gallarate", "perfect-body", "pulizia-viso-gallarate",
+            "epilazione-laser-gallarate", "global-age-performance", "pressoterapia-gallarate", "onda-acustica-cellulite",
+            "analisi-capello-microcamera", "trattamento-anticaduta", "colorazioni-bio", "hair-extension-gallarate"]
+NAV = [{"name": "Home", "path": "/"}, {"name": "Chi siamo", "path": "/about/"}, {"name": "Il Metodo", "path": "/il-metodo/"},
        {"name": "Trattamenti", "path": "/trattamenti/"}, {"name": "Blog", "path": "/blog/"},
        {"name": "Contatti", "path": "/contact/"}]
 HOME = {"name": "Home", "path": "/"}
@@ -186,6 +186,24 @@ def parse_post(p: Path):
         k, _, v = line.partition(":")
         meta[k.strip()] = v.strip()
     body = m.group(2)
+
+    # Foto nel testo: [[img:nome-immagine|testo alternativo|didascalia]]
+    def figure(mm):
+        parts = mm.group(1).split("|")
+        name, alt = parts[0].strip(), (parts[1].strip() if len(parts) > 1 else "")
+        cap = parts[2].strip() if len(parts) > 2 else ""
+        if name not in img:
+            return ""
+        ws = img[name]["widths"]
+        srcset = ", ".join(f"/img/{name}-{w}.webp {w}w" for w in ws)
+        mid = ws[1] if len(ws) > 1 else ws[0]
+        html_fig = (f'<figure class="post-fig"><img src="/img/{name}-{mid}.webp" srcset="{srcset}" '
+                    f'sizes="(max-width:980px) 92vw, 760px" width="{img[name]["w"]}" height="{img[name]["h"]}" '
+                    f'alt="{alt}" loading="lazy" decoding="async">')
+        if cap:
+            html_fig += f"<figcaption>{cap}</figcaption>"
+        return "\n" + html_fig + "</figure>\n"
+    body = re.sub(r"\[\[img:([^\]]+)\]\]", figure, body)
     md = markdown.Markdown(extensions=["toc", "tables", "sane_lists", "attr_list"])
     html = md.convert(body)
     html = re.sub(r'<a href="(https?://(?!lacharmerie\.com)[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', html)
@@ -259,15 +277,15 @@ def build():
     # Home
     render("/", "home.html", "Centro Estetico e Parrucchiere a Gallarate | La Charmerie",
            "Centro estetico e parrucchiere a Gallarate dal 2009: viso, corpo, epilazione laser e capelli con il Metodo Estetico-Scientifico. Consulenza gratuita.",
-           ogs("team-la-charmerie-gallarate", "Centro estetico e parrucchiere a Gallarate"),
+           ogs("elena-laura-fino-la-charmerie", "Centro estetico e parrucchiere a Gallarate"),
            schema_extra=[faq_schema(HOME_FAQ)], priority="1.0", section="/",
            featured=[items_by_slug[s] for s in FEATURED], home_faq=HOME_FAQ,
-           images=["team-la-charmerie-gallarate", "elena-laura-fino-centro-estetico-gallarate"])
+           images=["elena-laura-fino-ritratto", "team-la-charmerie-gallarate", "elena-laura-fino-la-charmerie"])
     # Pagine storiche (URL invariati per non perdere posizionamento)
     render("/about/", "about.html", "Chi Siamo – Elena e Laura Fino | La Charmerie Gallarate",
            "Dal 2009 Elena e Laura Fino guidano La Charmerie, centro estetico e parrucchiere a Gallarate: un team qualificato, tecnologie avanzate e passione per la bellezza.",
-           ogs("team-banner", "Chi siamo – Elena e Laura Fino"), crumbs=[HOME, {"name": "Chi siamo", "path": "/about/"}],
-           webpage_type="AboutPage", priority="0.8", images=["team-la-charmerie-gallarate", "elena-fino-cosmetici"])
+           ogs("elena-laura-fino-la-charmerie", "Chi siamo – Elena e Laura Fino"), crumbs=[HOME, {"name": "Chi siamo", "path": "/about/"}],
+           webpage_type="AboutPage", priority="0.8", images=["elena-laura-fino-ritratto", "elena-fino-ritratto", "laura-fino-ritratto", "team-la-charmerie-gallarate"])
     render("/il-metodo/", "metodo.html", "Il Metodo Estetico-Scientifico | La Charmerie Gallarate",
            "Analisi iniziale, protocolli testati, obiettivi misurabili e monitoraggio costante: il Metodo Estetico-Scientifico de La Charmerie a Gallarate.",
            ogs("elena-e-laura-fondatrici-la-charmerie", "Il Metodo Estetico-Scientifico"),
@@ -288,6 +306,10 @@ def build():
            "Prenota online il tuo appuntamento da La Charmerie a Gallarate: trattamenti viso, corpo, epilazione laser e parrucchiere. Ti richiamiamo noi.",
            ogs("analisi-viso-tecnologia", "Prenota un appuntamento"), crumbs=[HOME, {"name": "Prenota", "path": "/appointment/"}],
            priority="0.7", slug_map={t["slug"]: [t["name"], {"viso": "Trattamenti viso", "corpo": "Trattamenti corpo", "capelli": "Parrucchiere"}[t["category"]]] for t in items})
+    render("/recensioni/", "recensioni.html", "Recensioni La Charmerie Gallarate: 4,7 su Google",
+           "Leggi le recensioni Google delle clienti de La Charmerie, centro estetico e parrucchiere a Gallarate: 4,7 stelle su 39 recensioni.",
+           ogs("elena-laura-fino-la-charmerie", "Le recensioni delle nostre clienti"),
+           crumbs=[HOME, {"name": "Recensioni", "path": "/recensioni/"}], priority="0.7")
     render("/zone-servite/", "zone.html", "Centro Estetico Vicino a Me: Gallarate e Dintorni | La Charmerie",
            "Cerchi un centro estetico o un parrucchiere vicino a te? La Charmerie è a Gallarate, a pochi minuti da Busto Arsizio, Cardano al Campo, Cassano Magnago e Samarate.",
            ogs("titolari-la-charmerie-gallarate", "Centro estetico vicino a te"),

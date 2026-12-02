@@ -93,20 +93,20 @@
   "stats": {
     "years": "15+",
     "clients": "1.000+",
-    "rating": "5,0",
-    "reviews": "21"
+    "rating": "4,7",
+    "reviews": "39"
   },
   "team": [
     {
       "name": "Elena Fino",
       "role": "Founder & Beauty Director",
-      "img": "elena-fino-beauty-director",
+      "img": "elena-fino-ritratto",
       "bio": "Titolare del centro, guida l'area estetica: viso, corpo, epilazione laser e il Metodo Estetico-Scientifico."
     },
     {
       "name": "Laura Fino",
       "role": "Founder & Creative Hair Director",
-      "img": "laura-fino-hair-director",
+      "img": "laura-fino-ritratto",
       "bio": "Esperta tecnica parrucchiera: tagli, colorazioni bio, acconciature sposa ed extension."
     },
     {
@@ -147,28 +147,111 @@
   ],
   "reviews": [
     {
+      "author": "Elisabetta Vitale",
+      "rating": 5,
+      "year": "2026",
+      "text": "La Charmerie è il miglior posto dove potersi concedere una pausa di \"bellessere\"! Non mi sento solo \"a casa\" bensì mi sento accolta in un ambiente curato e accogliente che mi dà la possibilità di rilassarmi mentre Laura e Giovanna si prendono cura dei miei capelli con attenzione e con trattamenti specifici. Bravissime con il colore nel trovare sempre la giusta sfumatura! La stessa professionalità e cura l'ho trovata nell'estetica dove Elena, oltre ai trattamenti estetici di routine, propone molte soluzioni di estetica avanzata accompagnandone sempre la presentazione con spiegazioni approfondite. La cosa che più apprezzo presso la Charmerie è che la loro professionalità è sempre accompagnata dell'ascolto dei miei dubbi, delle mie necessità e delle mie perenni indecisioni...e condita da tanta simpatia. Sanno sempre dare il suggerimento giusto spiegandomi le relative argomentazioni. Ottimo anche il rapporto prezzo/qualità del servizio offerto."
+    },
+    {
+      "author": "Monica Giacometti",
+      "rating": 5,
+      "year": "2026",
+      "text": "Ho conosciuto la Charmerie tramite una ricerca casuale in Internet. Scoprirla è stata una piacevolissima sorpresa: Laura, Elena e Giovanna sono super competenti, gentilissime e capaci di farti sentire davvero in buone mani! Ho testato un trattamento per la caduta di capelli con Giovanna e Laura, che hanno fatto un lavoro fantastico e il tatuaggio alle sopracciglia con Elena che, nonostante le particolarità della mia pelle, ci ha lavorato fino ad ottenere il risultato perfetto! Completamente soddisfatta, lo consiglio senza dubbi a chi cerca professionalità, qualità dei prodotti, cura e attenzione personale in un ambiente curato e accogliente."
+    },
+    {
+      "author": "Emmanuella Duah",
+      "rating": 5,
+      "year": "2026",
+      "text": "Ho i capelli afro, difficili da gestire, ma dopo questo trattamento di cheratina sono rimasta davvero soddisfatta del risultato! I miei capelli sono diventati lisci, morbidi, luminosi e molto più facili da gestire. Sono davvero felice di aver provato questo trattamento. Consiglio vivamente a chi desidera avere capelli più disciplinati, setosi e brillanti!"
+    },
+    {
+      "author": "Laura Consonni",
+      "rating": 5,
+      "year": "2026",
+      "text": "Un luogo magico dove tutti i pensieri e le ansie rimangono fuori dalla porta. Laura ed Elena ti accolgono come a casa e si prendono cura di te a 360 gradi. La loro professionalità è ad altissimi livelli. Non vedo l'ora del prossimo appuntamento ❤️"
+    },
+    {
+      "author": "Stella Fucci",
+      "rating": 5,
+      "year": "2026",
+      "text": "Sono parecchi anni che conosco Elena e Laura e mi sono sempre trovata benissimo con loro: sono molto professionali e sempre super gentili e pronte ad ascoltare ogni mia richiesta dandomi sempre ottimi consigli... oltre ad essere delle ragazze molto simpatiche, infatti mi faccio sempre un sacco di risate con loro... insomma non le cambierei mai ❤️"
+    },
+    {
+      "author": "Barbara Latisole",
+      "rating": 5,
+      "year": "2026",
+      "text": "Se potessi darei più di 5 stelle! Con l'ingresso in menopausa i miei capelli erano diventati il mio incubo peggiore: spenti, crespi, letteralmente senza vita. Dopo ben 3 tricologi e relative cure, ho affidato la mia \"testa\" a Laura e i miei capelli sono rinati (ed io con loro). Consigliatissimo!!!"
+    },
+    {
+      "author": "Aniska Sacco",
+      "rating": 5,
+      "year": "2026",
+      "text": "Esperienza fantastica! Ho seguito un percorso personalizzato e il risultato ha superato le aspettative. Fin dalla consulenza iniziale ho capito di essere in mani esperte. Hanno studiato un programma su misura per me e i risultati si vedono. Lo staff è super professionale, attento e ti fa sentire a casa dal primo minuto. Se cercate qualità e risultati veri, questo è il posto giusto. Ragazze siete il top!"
+    },
+    {
+      "author": "Maria Bambina Colnago",
+      "rating": 5,
+      "year": "2026",
+      "text": "Sono cliente sia della sezione estetica che parrucchiere. Oltre ai trattamenti mirati e personalizzati, apprezzo l'ambiente professionale ma sempre con grande attenzione alla persona."
+    },
+    {
       "author": "Ilenia Bianchi",
       "rating": 5,
+      "year": "2025",
       "text": "Andare alla Charmerie non è solo andare dal parrucchiere o dall'estetista. È andare a rilassarsi ed affidarsi alle loro mani, è meraviglioso. Serie, competenti, sincere. Grazie a tutte loro, che mi fanno sentire bene, bella e mi danno una carica pazzesca ogni volta. Vi adoro!"
     },
     {
-      "author": "Anna S.",
+      "author": "baby Matry",
       "rating": 5,
-      "text": "Professionali in tutto, estetica e capelli al top… molto disponibili ad ogni richiesta anche dell'ultimo minuto… davvero gentili."
+      "year": "2026",
+      "text": "Trattamento ringiovanimento oltretutto a buon prezzo, già alla seconda seduta tutti mi chiedono se ho fatto un lifting 😊, che dire... Felicissima di aver conosciuto il centro 😊"
     },
     {
       "author": "Daniela Martegani",
       "rating": 5,
-      "text": "Ho scoperto questo centro grazie a Facebook, ho conosciuto Elena che mi ha proposto un trattamento con il macchinario DHEA. Personale preparatissimo, centro molto curato. Oltre a lei ho conosciuto Jessica, Laura, Giovanna: tutte brave e preparate! Centro al di là delle mie aspettative."
+      "year": "2023",
+      "text": "Ho scoperto questo centro grazie a FB, ho conosciuto Elena che mi ha proposto un trattamento con il macchinario DHEA... Ho iniziato da un po', che dire? Personale preparatissimo, centro molto curato, oltre a lei, ho conosciuto Jessica, Laura, Giovanna... Tutte brave e preparate!!!! Centro al di là delle mie aspettative... Brave ragazze, continuate così!!!! 💖"
+    },
+    {
+      "author": "Anna S.",
+      "rating": 5,
+      "year": "2024",
+      "text": "Professionali in tutto, estetica e capelli al top… molto disponibili ad ogni richiesta anche dell'ultimo minuto… davvero gentili."
+    },
+    {
+      "author": "Nancy Perazzolo",
+      "rating": 5,
+      "year": "2025",
+      "text": "Consiglio tutti i trattamenti che vengono sempre effettuati con grande professionalità e attenzione."
+    },
+    {
+      "author": "Emanuela Garavaglia",
+      "rating": 5,
+      "year": "2022",
+      "text": "...simpatia, cortesia, professionalità... e sei tu a scegliere cosa fare ai tuoi capelli!!!"
+    },
+    {
+      "author": "Miriam Conti",
+      "rating": 5,
+      "year": "2022",
+      "text": "Affidandoti alla Charmerie sei sicura di essere in buone mani: centro estetico a 360 gradi."
     },
     {
       "author": "ossswin",
       "rating": 5,
+      "year": "2023",
       "text": "Mai stata così contenta per un taglio, fantastica Laura!"
+    },
+    {
+      "author": "Angelo Pariani",
+      "rating": 5,
+      "year": "2022",
+      "text": "Ambiente accogliente, personale gentilissimo e non invadente, prezzi nella norma. Consigliato."
     },
     {
       "author": "Maddalena Chiapperini",
       "rating": 5,
+      "year": "2025",
       "text": "Professionalità e gentilezza."
     }
   ],
@@ -261,5 +344,6 @@
   "indexnow_key": "aceaa3b767e5e2ecce20cb506250eb1d",
   "live": false,
   "company": "La Charmerie di Fino Elena",
-  "vat": "02400580029"
+  "vat": "02400580029",
+  "reviews_synced": "2026-12-02"
 }

@@ -18,7 +18,7 @@
       </div>
     </div>
     <div class="hero__media">
-      <div class="arch">{{ pic("team-la-charmerie-gallarate", "Il team de La Charmerie nel centro estetico di Gallarate", "(max-width:900px) 92vw, 540px", true) }}</div>
+      <div class="arch">{{ pic("elena-laura-fino-ritratto", "Elena e Laura Fino, titolari del centro estetico e parrucchiere La Charmerie a Gallarate", "(max-width:900px) 92vw, 540px", true) }}</div>
       <div class="hero__ring" aria-hidden="true"></div>
       <div class="hero__badge"><strong>N°1</strong><span>centro estetico e parrucchiere a Gallarate per le nostre clienti</span></div>
     </div>
@@ -33,7 +33,7 @@
   <div class="wrap split">
     <div class="split__media reveal">
       <div class="collage">
-        <div class="c1">{{ pic("elena-laura-fino-centro-estetico-gallarate", "Elena e Laura Fino, titolari de La Charmerie a Gallarate", "(max-width:900px) 80vw, 480px") }}</div>
+        <div class="c1">{{ pic("team-la-charmerie-gallarate", "Il team de La Charmerie: Elena, Laura e Giovanna nel salone di Gallarate", "(max-width:900px) 80vw, 480px") }}</div>
         <div class="c2">{{ pic("consulenza-colore-capelli-gallarate", "Consulenza colore capelli nel salone La Charmerie", "(max-width:900px) 40vw, 260px") }}</div>
       </div>
     </div>
@@ -123,17 +123,18 @@
   <div class="wrap">
     <div class="reviews-head reveal">
       <div><span class="eyebrow">Recensioni</span><h2 class="mb-0">Le opinioni delle nostre clienti</h2></div>
-      <a class="gscore" href="{{ site.reviews_url }}" target="_blank" rel="noopener"><strong>{{ site.stats.rating }}</strong><div><span class="stars">★★★★★</span><small>Eccellente · recensioni su Google</small></div></a>
+      <a class="gscore" href="{{ site.reviews_url }}" target="_blank" rel="noopener"><strong>{{ site.stats.rating }}</strong><div><span class="stars">★★★★★</span><small>{{ site.stats.reviews }} recensioni su Google</small></div></a>
     </div>
     <div class="reviews">
-      {% for r in site.reviews %}
+      {% for r in site.reviews[:6] %}
       <figure class="review reveal">
         <span class="stars" aria-label="{{ r.rating }} stelle su 5">★★★★★</span>
         <blockquote>“{{ r.text }}”</blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">{{ r.author[0] }}</span><span>{{ r.author }}<small>Recensione Google</small></span></figcaption>
+        <figcaption><span class="avatar" aria-hidden="true">{{ r.author[0] }}</span><span>{{ r.author }}<small>Recensione Google · {{ r.year }}</small></span></figcaption>
       </figure>
       {% endfor %}
     </div>
+    <div class="center mt-2"><a class="btn btn--dark" href="/recensioni/">Leggi tutte le recensioni</a></div>
   </div>
 </section>
 
@@ -172,7 +173,7 @@
       <span class="eyebrow">Desideri maggiori informazioni?</span>
       <h2>Richiedi una <em class="gold">consulenza gratuita</em></h2>
       <p>Lasciaci i tuoi dati: ti richiamiamo noi per capire le tue esigenze e fissare l'appuntamento. Se preferisci una risposta immediata, chiamaci al <a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a>.</p>
-      <div class="split__media" style="border-radius:var(--r-lg);overflow:hidden;margin-top:26px">{{ pic("analisi-viso-tecnologia", "Analisi della pelle con tecnologia avanzata da La Charmerie", "(max-width:900px) 92vw, 540px") }}</div>
+      <div class="split__media" style="border-radius:var(--r-lg);overflow:hidden;margin-top:26px">{{ pic("skin-analyzer-gallarate", "Analisi della pelle con Skin Analyzer da La Charmerie a Gallarate", "(max-width:900px) 92vw, 540px") }}</div>
     </div>
     <div class="reveal">{{ contact_form("home") }}</div>
   </div>

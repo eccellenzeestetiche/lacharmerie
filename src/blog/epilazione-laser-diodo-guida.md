@@ -17,6 +17,8 @@ Il laser emette una luce che viene assorbita dalla **melanina** del pelo. L'ener
 
 La lunghezza d'onda di **808 nm** è considerata un ottimo equilibrio tra efficacia sul bulbo e sicurezza per la pelle, per questo è adatta a un'ampia gamma di fototipi.
 
+[[img:epilazione-laser-trattamento|Epilazione laser diodo 808 nm nel centro estetico La Charmerie di Gallarate|Una seduta di epilazione laser con laser diodo 808 nm]]
+
 ## Quante sedute servono?
 
 Il pelo cresce a cicli e il laser è efficace solo sui peli in fase di crescita attiva. Per questo servono **più sedute**, distanziate di alcune settimane. Il numero esatto dipende da:

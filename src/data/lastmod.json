@@ -1,138 +1,166 @@
 {
  "/": {
   "date": "2026-12-02",
-  "hash": "d000d4ff10eea6e2"
+  "hash": "b010c41f3417b097"
  },
  "/about/": {
   "date": "2026-12-02",
-  "hash": "8aa1a60ea00638bb"
+  "hash": "c9d295f5f024f21d"
  },
  "/appointment/": {
   "date": "2026-12-02",
-  "hash": "529d6a642f701820"
+  "hash": "acd7c430d130a773"
  },
  "/blog/": {
   "date": "2026-12-02",
-  "hash": "2079e301359b0bb0"
+  "hash": "b790cf2150d4e713"
+ },
+ "/blog/caduta-capelli-analisi-microcamera/": {
+  "date": "2026-12-02",
+  "hash": "6163bc047b256edf"
  },
  "/blog/cellulite-onda-acustica-o-pressoterapia/": {
   "date": "2026-12-02",
-  "hash": "0375acc75c63b640"
+  "hash": "b3128804b1db0d11"
  },
  "/blog/come-scegliere-centro-estetico-gallarate/": {
   "date": "2026-12-02",
-  "hash": "fd952f777441a414"
+  "hash": "98bbd609063c907f"
  },
  "/blog/epilazione-laser-diodo-guida/": {
   "date": "2026-12-02",
-  "hash": "b04ea47d501bff61"
+  "hash": "588966cf45d3117a"
+ },
+ "/blog/needling-viso-cos-e-come-funziona/": {
+  "date": "2026-12-02",
+  "hash": "ff7d4c28f772ada6"
+ },
+ "/blog/skin-analyzer-analisi-pelle/": {
+  "date": "2026-12-02",
+  "hash": "eb4610ebf00a8446"
  },
  "/contact/": {
   "date": "2026-12-02",
-  "hash": "e13db651c0cf8b92"
+  "hash": "7293953f24b380f0"
  },
  "/il-metodo/": {
   "date": "2026-12-02",
-  "hash": "d08719ff64b2a61c"
+  "hash": "38af3cea4b548eac"
  },
  "/parrucchiere-gallarate/": {
   "date": "2026-12-02",
-  "hash": "6c64a873b53c10bb"
+  "hash": "d99d22d54ec20e71"
+ },
+ "/recensioni/": {
+  "date": "2026-12-02",
+  "hash": "c781de4ede5e40d1"
  },
  "/trattamenti-corpo-gallarate/": {
   "date": "2026-12-02",
-  "hash": "0b703ffe8eb928af"
+  "hash": "b2f96ebb6f507188"
  },
  "/trattamenti-viso-gallarate/": {
   "date": "2026-12-02",
-  "hash": "657a0886a3aa1d84"
+  "hash": "40908cc5364ce455"
  },
  "/trattamenti/": {
   "date": "2026-12-02",
-  "hash": "54b837fd96ac81d4"
+  "hash": "521a0edf18c272af"
  },
  "/trattamenti/acconciature-sposa-gallarate/": {
   "date": "2026-12-02",
-  "hash": "3485a16675718826"
+  "hash": "bc3a9913975f7c2a"
+ },
+ "/trattamenti/analisi-capello-microcamera/": {
+  "date": "2026-12-02",
+  "hash": "b9fe4231036cad13"
  },
  "/trattamenti/biolift/": {
   "date": "2026-12-02",
-  "hash": "2ef5340765343384"
+  "hash": "b6ef07e6b56016cf"
  },
  "/trattamenti/colorazioni-bio/": {
   "date": "2026-12-02",
-  "hash": "108ba68d6f669b2d"
+  "hash": "eace192fbebd48b3"
  },
  "/trattamenti/epilazione-laser-gallarate/": {
   "date": "2026-12-02",
-  "hash": "ee9322267e47511a"
+  "hash": "804473182261be5b"
  },
  "/trattamenti/global-age-performance/": {
   "date": "2026-12-02",
-  "hash": "a369edbf48d2797c"
+  "hash": "dbec075848a90415"
  },
  "/trattamenti/hair-extension-gallarate/": {
   "date": "2026-12-02",
-  "hash": "b94c590d999b2730"
+  "hash": "ffba42202e23961c"
+ },
+ "/trattamenti/needling-viso-gallarate/": {
+  "date": "2026-12-02",
+  "hash": "3a91e58f75ac97f9"
  },
  "/trattamenti/new-skin/": {
   "date": "2026-12-02",
-  "hash": "a901f8466af29ab6"
+  "hash": "aa69e6ff0075c6f6"
  },
  "/trattamenti/onda-acustica-cellulite/": {
   "date": "2026-12-02",
-  "hash": "f977aa9f1596c996"
+  "hash": "efa964a338d31fb5"
  },
  "/trattamenti/oxy-station/": {
   "date": "2026-12-02",
-  "hash": "a07e68a45907737b"
+  "hash": "3c902ed8edf595df"
  },
  "/trattamenti/perfect-body/": {
   "date": "2026-12-02",
-  "hash": "001d945df1aaa831"
+  "hash": "3852ebae827a6a8c"
  },
  "/trattamenti/perfect-skin/": {
   "date": "2026-12-02",
-  "hash": "2d5ae01d6e605ddc"
+  "hash": "78813560bfec4ab9"
  },
  "/trattamenti/personal-bio-trainer-dhea/": {
   "date": "2026-12-02",
-  "hash": "b2738f436d7d5074"
+  "hash": "6b6b467b884183f1"
  },
  "/trattamenti/pressoterapia-gallarate/": {
   "date": "2026-12-02",
-  "hash": "6f453125544f573d"
+  "hash": "7b750caee84d6881"
  },
  "/trattamenti/pulizia-viso-gallarate/": {
   "date": "2026-12-02",
-  "hash": "017af9552a482ac3"
+  "hash": "270ea7759cc025cf"
  },
  "/trattamenti/ricostruzione-capelli/": {
   "date": "2026-12-02",
-  "hash": "270ce880d28203ad"
+  "hash": "18605ad25256aae9"
  },
  "/trattamenti/sfumature-degrade/": {
   "date": "2026-12-02",
-  "hash": "86a9080435e1f1bf"
+  "hash": "38825f884ef294dc"
+ },
+ "/trattamenti/skin-analyzer-gallarate/": {
+  "date": "2026-12-02",
+  "hash": "0e7246a273569919"
  },
  "/trattamenti/skin-led-mask/": {
   "date": "2026-12-02",
-  "hash": "25233f79a7511caa"
+  "hash": "2331ff5274f59a70"
  },
  "/trattamenti/stiratura-capelli/": {
   "date": "2026-12-02",
-  "hash": "71b66349558fe045"
+  "hash": "1153992776deae91"
  },
  "/trattamenti/tagli-donna-uomo/": {
   "date": "2026-12-02",
-  "hash": "4d5b3a3bb8ef14cd"
+  "hash": "cd629c45fd9b2e33"
  },
  "/trattamenti/trattamento-anticaduta/": {
   "date": "2026-12-02",
-  "hash": "4deb317ca7deb22b"
+  "hash": "12916d2f50158c09"
  },
  "/zone-servite/": {
   "date": "2026-12-02",
-  "hash": "6c654b9b109cdd41"
+  "hash": "6e7f2315b7254705"
  }
 }

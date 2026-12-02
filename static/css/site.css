@@ -325,3 +325,10 @@ html,body{overflow-x:clip}
 .hero__grid>*,.split>*,.contact-grid>*,.tdetail>*{min-width:0}
 @media (max-width:980px){.nav{visibility:hidden;transition:transform .35s ease,visibility 0s .35s}body.nav-open .nav{visibility:visible;transition:transform .35s ease}}
 @media (max-width:600px){.btn{white-space:normal;text-align:center;line-height:1.3}.btns .btn{flex:1 1 100%}}
+
+/* blog */
+.post-fig{margin:2em 0}
+.post-fig img{border-radius:var(--r);margin:0;width:100%;max-height:640px;object-fit:cover}
+.post-fig figcaption{font-size:.85rem;color:var(--muted);margin-top:8px;text-align:center}
+.author-box{margin-top:2.5em}
+.prose ul li,.prose ol li{margin:.35em 0}

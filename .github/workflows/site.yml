@@ -44,6 +44,13 @@ jobs:
           GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
         run: python scripts/gsc.py
 
+      # --- Ogni giorno: recensioni Google (se configurata la chiave Places)
+      - name: Recensioni Google
+        if: github.event_name != 'push'
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: python scripts/reviews.py
+
       # --- Ogni lunedì: nuovo articolo del blog
       - name: Articolo settimanale (Claude)
         if: github.event_name == 'schedule' || inputs.task == 'article'

@@ -15,6 +15,8 @@ Quando si cerca **"centro estetico vicino a me"** i risultati sono tanti, e le p
 
 Un buon centro estetico non ti vende un pacchetto al primo minuto. Prima osserva: la pelle, il corpo, i capelli, le tue abitudini, cosa hai già provato. Solo dopo propone un percorso. Se ti viene proposto lo stesso trattamento che fanno tutte, è un campanello d'allarme.
 
+[[img:skin-analyzer-risultati|Analisi della pelle con Skin Analyzer da La Charmerie a Gallarate|Da La Charmerie ogni percorso viso parte da un'analisi con lo Skin Analyzer]]
+
 ## 2. Gli obiettivi sono chiari e misurabili?
 
 "Vedrai che migliora" non è un obiettivo. Chiedi sempre: *cosa dovrei aspettarmi, in quanto tempo, e come lo misuriamo?* Nel nostro [Metodo Estetico-Scientifico](/il-metodo/) ogni percorso ha tappe di controllo documentate.
@@ -30,6 +32,8 @@ L'estetica evolve in fretta. Un team che partecipa a corsi e aggiornamenti è un
 ## 5. Le recensioni sono reali e recenti?
 
 Leggi le recensioni su Google, ma non fermarti al punteggio: guarda *cosa* raccontano le clienti. Professionalità, ascolto, risultati, puntualità. Sono dettagli che parlano più delle stelle.
+
+[[img:elena-laura-fino-la-charmerie|Elena e Laura Fino nel centro estetico e parrucchiere La Charmerie di Gallarate|Elena e Laura Fino, fondatrici de La Charmerie]]
 
 ## 6. Prezzi e percorsi sono trasparenti?
 

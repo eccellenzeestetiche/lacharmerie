@@ -5,8 +5,13 @@
 <section class="section">
   <div class="wrap tdetail">
     <article class="prose">
+      <div class="feature-img">{{ pic(post.img, post.title, "(max-width:980px) 92vw, 760px", true) }}</div>
       <p class="post-meta">Di <strong>{{ post.author }}</strong> · <time datetime="{{ post.date }}">{{ post.date_it }}</time>{% if post.updated and post.updated != post.date %} · aggiornato il <time datetime="{{ post.updated }}">{{ post.updated_it }}</time>{% endif %} · {{ post.read_min }} min di lettura</p>
-      {{ post.html }}
+      {{ post.html|safe }}
+      <div class="box author-box">
+        <span class="eyebrow">Chi scrive</span>
+        <p class="mb-0"><strong>Il team de La Charmerie</strong> – centro estetico e parrucchiere a Gallarate dal 2009, guidato da Elena Fino (Beauty Director) e Laura Fino (Creative Hair Director). Gli articoli nascono dalle domande che le clienti ci fanno ogni giorno in salone. <a href="/about/">Conosci il team</a>.</p>
+      </div>
     </article>
     <aside class="aside">
       <div class="box box--dark">

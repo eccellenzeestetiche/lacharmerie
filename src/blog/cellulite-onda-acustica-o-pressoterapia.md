@@ -21,6 +21,8 @@ Semplificando molto, possiamo distinguere:
 
 Spesso convivono. Per questo partiamo sempre da un'analisi iniziale.
 
+[[img:bendaggio-elastocompressivo|Bendaggio elastocompressivo per cellulite e ritenzione a Gallarate|Il bendaggio elastocompressivo è parte dei nostri percorsi corpo]]
+
 ## Pressoterapia: per drenare
 
 La [pressoterapia](/trattamenti/pressoterapia-gallarate/) usa gambali che esercitano una pressione controllata e progressiva per favorire il drenaggio dei liquidi e il ritorno circolatorio. È ideale quando il problema principale è la **ritenzione**: gambe più leggere, gonfiori ridotti.
@@ -28,6 +30,8 @@ La [pressoterapia](/trattamenti/pressoterapia-gallarate/) usa gambali che eserci
 ## Onda acustica: per lavorare sui tessuti
 
 L'[onda acustica](/trattamenti/onda-acustica-cellulite/) trasmette impulsi meccanici ai tessuti, stimola la microcircolazione e agisce sul tessuto connettivo. È indicata quando c'è **cellulite strutturata, adipe localizzato o pelle poco tonica**.
+
+[[img:onda-acustica-addome|Trattamento con onda acustica sull'addome|Onda acustica durante un trattamento corpo]]
 
 ## Perché spesso funzionano meglio insieme
 

@@ -521,5 +521,102 @@
   "w": 512,
   "h": 512,
   "logo": true
+ },
+ "elena-fino-ritratto": {
+  "w": 1480,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1480
+  ]
+ },
+ "laura-fino-ritratto": {
+  "w": 1474,
+  "h": 1993,
+  "widths": [
+   480,
+   800,
+   1200,
+   1474
+  ]
+ },
+ "elena-laura-fino-la-charmerie": {
+  "w": 1600,
+  "h": 1066,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "elena-laura-fino-ritratto": {
+  "w": 1600,
+  "h": 1778,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "needling-viso-gallarate": {
+  "w": 1125,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1125
+  ]
+ },
+ "needling-elena-fino": {
+  "w": 1333,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1333
+  ]
+ },
+ "skin-analyzer-gallarate": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "skin-analyzer-risultati": {
+  "w": 1125,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1125
+  ]
+ },
+ "anticaduta-lavaggio-laura": {
+  "w": 1333,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1200,
+   1333
+  ]
+ },
+ "trattamento-viso-elena-fino": {
+  "w": 1125,
+  "h": 2000,
+  "widths": [
+   480,
+   800,
+   1125
+  ]
  }
 }
