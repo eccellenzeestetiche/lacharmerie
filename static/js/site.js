@@ -93,4 +93,18 @@
   });
 
   var y = d.getElementById('y'); if (y) y.textContent = new Date().getFullYear();
+
+  // Banner cookie iubenda: iubenda imposta sfondo e testo inline con !important, qui li riportiamo ai colori del brand
+  function brandIubenda() {
+    var c = d.querySelector('#iubenda-cs-banner .iubenda-cs-content');
+    if (!c || c.getAttribute('data-brand')) return;
+    c.style.setProperty('background-color', '#FBF7F1', 'important');
+    c.style.setProperty('color', '#1E1915', 'important');
+    c.setAttribute('data-brand', '1');
+  }
+  if ('MutationObserver' in window) {
+    var mo = new MutationObserver(brandIubenda);
+    mo.observe(d.body, { childList: true, subtree: true });
+    setTimeout(function () { mo.disconnect(); }, 30000);
+  }
 })();

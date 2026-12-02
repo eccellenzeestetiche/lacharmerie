@@ -350,3 +350,15 @@ html,body{overflow-x:clip}
   body.nav-open .mbar{display:none}
 }
 .photo-land{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}.photo-land img{width:100%;height:100%;object-fit:cover}
+/* banner cookie iubenda nei colori del brand (selettori rinforzati: iubenda carica il suo CSS dopo) */
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-content{background:#FBF7F1!important;color:#1E1915!important;font-family:"DM Sans",system-ui,sans-serif!important;border-radius:18px!important;box-shadow:0 20px 60px -20px rgba(30,25,21,.45)!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-content *:not(button):not(input){color:#1E1915!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-content a{color:#8A6A26!important;text-decoration:underline!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-close-btn{background:transparent!important;color:#1E1915!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-opt-group button{border-radius:999px!important;font-family:"DM Sans",system-ui,sans-serif!important;font-weight:600!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-opt-group button.iubenda-cs-accept-btn{background:#CFAB5C!important;color:#1E1915!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-opt-group button.iubenda-cs-reject-btn{background:#1E1915!important;color:#FFFFFF!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iubenda-cs-opt-group button.iubenda-cs-customize-btn{background:#F3EBDF!important;color:#1E1915!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iub-toggle-checkbox span{background:transparent!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iub-toggle-checkbox input{background:#CDBFAE!important}
+html body #iubenda-cs-banner .iubenda-cs-container .iub-toggle-checkbox input:checked{background:#CFAB5C!important}

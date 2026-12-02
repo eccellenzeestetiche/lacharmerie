@@ -51,14 +51,14 @@ jobs:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
         run: python scripts/reviews.py
 
-      # --- Lunedì e giovedì: nuovo articolo del blog sui temi più caldi (ricerca web + Claude)
+      # --- Ogni lunedì: nuovo articolo sui temi più caldi (ricerca web + Claude), entro 2 €/mese
       - name: Articolo del blog (Claude)
         if: github.event_name == 'schedule' || inputs.task == 'article'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FORCE: ${{ inputs.task }}
         run: |
-          if [ "$FORCE" = "article" ] || [ "$(date -u +%u)" = "1" ] || [ "$(date -u +%u)" = "4" ]; then python scripts/ai_seo.py article; fi
+          if [ "$FORCE" = "article" ] || [ "$(date -u +%u)" = "1" ]; then python scripts/ai_seo.py article; fi
 
       - name: Prima build (serve all'ottimizzazione)
         run: python scripts/build.py

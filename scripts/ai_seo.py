@@ -21,6 +21,46 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "src" / "data"
 MODEL = "claude-opus-5-5"
 
+# --- Tetto di spesa mensile (richiesta del centro: max 2 € al mese) ----------------------------
+BUDGET_EUR = 2.0
+USD_EUR = 0.93                      # cambio prudenziale
+PRICE_IN, PRICE_OUT = 4.0, 20.0     # USD per milione di token (Claude Opus 5.5)
+PRICE_CACHE_READ = 0.20
+PRICE_SEARCH = 10.0 / 1000          # USD per ricerca web
+NEXT_RUN_ESTIMATE_EUR = 0.55        # costo massimo stimato di un articolo
+SPEND = ROOT / "reports" / "ai-spend.json"
+
+
+def _spend_data():
+    return json.loads(SPEND.read_text()) if SPEND.exists() else {}
+
+
+def month_spend():
+    return _spend_data().get(dt.date.today().strftime("%Y-%m"), 0.0)
+
+
+def track(resp, label):
+    """Calcola il costo reale di una risposta dall'usage e lo somma alla spesa del mese."""
+    u = resp.usage
+    searches = getattr(getattr(u, "server_tool_use", None), "web_search_requests", 0) or 0
+    usd = ((u.input_tokens + (getattr(u, "cache_creation_input_tokens", 0) or 0) * 1.25) * PRICE_IN
+           + (getattr(u, "cache_read_input_tokens", 0) or 0) * PRICE_CACHE_READ
+           + u.output_tokens * PRICE_OUT) / 1e6 + searches * PRICE_SEARCH
+    eur = usd * USD_EUR
+    d = _spend_data(); k = dt.date.today().strftime("%Y-%m")
+    d[k] = round(d.get(k, 0.0) + eur, 4)
+    SPEND.parent.mkdir(exist_ok=True)
+    SPEND.write_text(json.dumps(d, indent=1) + "\n")
+    print(f"[spesa] {label}: {eur:.3f} € (mese {k}: {d[k]:.2f} € su {BUDGET_EUR:.2f} €)")
+
+
+def budget_ok():
+    spent = month_spend()
+    if spent + NEXT_RUN_ESTIMATE_EUR > BUDGET_EUR:
+        print(f"Budget mensile raggiunto ({spent:.2f} € su {BUDGET_EUR:.2f} €): nessuna chiamata AI fino al mese prossimo.")
+        return False
+    return True
+
 STYLE = """Sei il copywriter SEO de La Charmerie, centro estetico e parrucchiere a Gallarate (VA),
 Via Egidio Checchi 3, fondato nel 2009 dalle sorelle Elena e Laura Fino. Tel. 0331 220899.
 Orari: mar-ven 9:00-19:30, sab 9:00-17:00. Il centro usa il "Metodo Estetico-Scientifico":
@@ -80,6 +120,7 @@ def parse(schema, prompt, max_tokens=16000):
         messages=[{"role": "user", "content": prompt}],
         output_format=schema,
     )
+    track(resp, "scrittura")
     if resp.stop_reason == "refusal":
         print("Richiesta rifiutata dal modello: nessuna modifica.")
         sys.exit(0)
@@ -107,11 +148,12 @@ e temi già trattati in questi articoli: {existing_titles}"""
             model=MODEL, max_tokens=8000, system=STYLE,
             betas=["server-side-fallback-2026-07-01"], fallbacks="default",
             output_config={"effort": "medium"},
-            tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 8,
+            tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 5,
                     "user_location": {"type": "approximate", "country": "IT", "region": "Lombardia",
                                       "city": "Gallarate", "timezone": "Europe/Rome"}}],
             messages=msgs,
         )
+        track(resp, "ricerca web")
         if resp.stop_reason == "pause_turn":  # ricerca lunga: si continua dal punto in cui si è fermata
             msgs = msgs + [{"role": "assistant", "content": resp.content}]
             continue
@@ -257,5 +299,7 @@ Usa come path solo chiavi presenti tra quelle attuali."""
 if __name__ == "__main__":
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("ANTHROPIC_API_KEY non impostata: ottimizzazione AI saltata.")
+        sys.exit(0)
+    if not budget_ok():
         sys.exit(0)
     {"article": article, "optimize": optimize}[sys.argv[1]]()

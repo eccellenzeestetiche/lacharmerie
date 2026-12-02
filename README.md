@@ -41,7 +41,7 @@ python -m http.server 8000 --directory _site
 |---|---|
 | Ogni push | Build, audit SEO bloccante, pubblicazione, notifica IndexNow |
 | Ogni giorno | Sincronizza le recensioni Google, scarica i dati di Search Console, aggiorna la sitemap (lastmod reali), ripubblica |
-| Lunedì e giovedì | Claude cerca sul web i temi di estetica più caldi del momento e scrive un articolo che li collega ai trattamenti de La Charmerie (con foto, link interni, fonti e keyword locale) |
+| Ogni lunedì | Claude cerca sul web i temi di estetica più caldi del momento e scrive un articolo che li collega ai trattamenti de La Charmerie (con foto, link interni, fonti e keyword locale). Tetto di spesa: 2 € al mese, controllato in `reports/ai-spend.json` |
 | Il 1° del mese | Claude riscrive title/description delle pagine con CTR basso; apre un'issue con il report |
 
 ### Secrets da impostare (Settings → Secrets and variables → Actions)

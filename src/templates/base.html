@@ -35,6 +35,9 @@
 <link rel="preload" href="/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
 <style>{{ css|safe }}</style>
+{% if site.iubenda %}<script>var _iub=_iub||[];_iub.csConfiguration={"askConsentAtCookiePolicyUpdate":true,"perPurposeConsent":true,"siteId":{{ site.iubenda.siteId }},"cookiePolicyId":{{ site.iubenda.cookiePolicyId }},"lang":"it","storage":{"useSiteId":true},"whitelabel":false,"floatingPreferencesButtonDisplay":false,"banner":{"position":"float-bottom-center","backgroundOverlay":false,"showTitle":false,"listPurposes":true,"explicitWithdrawal":true,"showPurposesToggles":true,"closeButtonDisplay":false,"acceptButtonDisplay":true,"rejectButtonDisplay":true,"customizeButtonDisplay":true,"ownerName":"La Charmerie","backgroundColor":"#FBF7F1","textColor":"#1E1915","acceptButtonColor":"#CFAB5C","acceptButtonCaptionColor":"#1E1915","rejectButtonColor":"#1E1915","rejectButtonCaptionColor":"#FFFFFF","customizeButtonColor":"#EFE6D8","customizeButtonCaptionColor":"#1E1915","fontSizeBody":"14px"}};</script>
+<script src="https://cdn.iubenda.com/cs/iubenda_cs.js" charset="UTF-8" async></script>
+{% endif %}
 {% for s in page.schema %}<script type="application/ld+json">{{ s|tojson }}</script>
 {% endfor %}
 {% if site.ga4_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4_id }}"></script>
@@ -119,6 +122,7 @@
           <li><a href="/appointment/">Prenota</a></li>
           <li><a href="{{ site.privacy_url }}" target="_blank" rel="noopener nofollow">Privacy policy</a></li>
           <li><a href="{{ site.cookie_url }}" target="_blank" rel="noopener nofollow">Cookie policy</a></li>
+          <li><a href="#" class="iubenda-cs-preferences-link">Preferenze cookie</a></li>
         </ul>
       </div>
     </div>

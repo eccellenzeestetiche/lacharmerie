@@ -342,8 +342,12 @@
     ]
   },
   "indexnow_key": "aceaa3b767e5e2ecce20cb506250eb1d",
-  "live": false,
+  "live": true,
   "company": "La Charmerie di Fino Elena",
   "vat": "02400580029",
-  "reviews_synced": "2026-12-02"
+  "reviews_synced": "2026-12-02",
+  "iubenda": {
+    "siteId": 4312860,
+    "cookiePolicyId": 94925742
+  }
 }
