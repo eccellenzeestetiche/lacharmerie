@@ -5,7 +5,7 @@ description: Cos'è lo Skin Analyzer, cosa misura (idratazione, pori, macchie, r
 date: 2026-12-02
 author: Team La Charmerie
 category: Viso
-img: skin-analyzer-gallarate
+img: skin-analyzer-scansione-viso
 keyword: analisi della pelle gallarate
 related: skin-analyzer-gallarate, needling-viso-gallarate, pulizia-viso-gallarate
 ---

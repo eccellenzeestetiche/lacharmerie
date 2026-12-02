@@ -339,3 +339,4 @@ html,body{overflow-x:clip}
 .feature-video figcaption{background:#fff;padding:10px 16px;font-size:.88rem;color:var(--muted)}
 .post-video{max-width:480px;margin-inline:auto}
 .post-video video{border-radius:var(--r)}
+.feature-img--tall{aspect-ratio:4/5;max-width:520px}

@@ -706,5 +706,23 @@
    1200,
    1351
   ]
+ },
+ "salone-parrucchiere-laura-cliente": {
+  "w": 1080,
+  "h": 1350,
+  "widths": [
+   480,
+   800,
+   1080
+  ]
+ },
+ "skin-analyzer-scansione-viso": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   480,
+   800,
+   1080
+  ]
  }
 }
