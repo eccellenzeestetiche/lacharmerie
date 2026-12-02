@@ -2,7 +2,7 @@
 
 Sito statico di **La Charmerie**, centro estetico e parrucchiere a Gallarate (VA) – https://lacharmerie.com
 
-Generato con Python (Jinja2 + Markdown), pubblicato con GitHub Pages, con un'automazione SEO che gira ogni giorno.
+Generato con Python (Jinja2 + Markdown). Il codice sta su GitHub; a ogni aggiornamento GitHub Actions costruisce il sito e lo carica su **SiteGround** via SSH. Un'automazione SEO gira ogni giorno.
 
 ## Struttura
 
@@ -50,11 +50,10 @@ python -m http.server 8000 --directory _site
 - `GOOGLE_PLACES_API_KEY` – chiave Google Places API: sincronizza ogni giorno voto, numero e nuove recensioni Google
 - `GSC_CREDENTIALS` – JSON di un service account Google aggiunto come utente in Search Console (senza, i dati di posizionamento non vengono letti)
 
-## Passaggio del dominio
+## Hosting su SiteGround
 
-Quando il sito è approvato: impostare `"live": true` in `src/data/site.json` (crea il file CNAME e attiva IndexNow), poi su SiteGround puntare i DNS:
-
-- `A  @  185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
-- `CNAME  www  eccellenzeestetiche.github.io`
-
-I record MX (email) non vanno toccati.
+- Cartella pubblicata: `~/www/lacharmerie.com/public_html` (caricata con rsync dal workflow).
+- Secrets necessari: `SG_HOST`, `SG_USER`, `SG_PORT` (dati SSH di Site Tools), `SG_SSH_KEY` e `SG_SSH_PASSPHRASE` (chiave creata in Site Tools → Sviluppatori → Gestione chiavi SSH).
+- Il vecchio WordPress è stato spostato in `~/www/lacharmerie.com/wp-backup-AAAAMMGG-HHMM/` (database invariato): per ripristinarlo basta riportare quei file in `public_html`.
+- Regole server (HTTPS, redirect 301 dai vecchi URL, cache) in `static/.htaccess`.
+- DNS ed email restano su SiteGround.

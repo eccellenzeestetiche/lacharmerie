@@ -279,7 +279,7 @@ def build():
     OUT.mkdir()
     for sub in ("fonts", "img", "js", "video"):
         shutil.copytree(STATIC / sub, OUT / sub, ignore=shutil.ignore_patterns("manifest.json"))
-    for f in ("favicon.ico", "apple-touch-icon.png"):
+    for f in ("favicon.ico", "apple-touch-icon.png", ".htaccess"):
         shutil.copy(STATIC / f, OUT / f)
 
     def ogs(name, title):
@@ -495,8 +495,7 @@ def write_extras():
 
     (OUT / f'{site["indexnow_key"]}.txt').write_text(site["indexnow_key"])
     (OUT / ".nojekyll").write_text("")
-    if site.get("live"):
-        (OUT / "CNAME").write_text(U.replace("https://", "") + "\n")
+    # Hosting: SiteGround (caricato da GitHub Actions via SSH). Il file CNAME serviva solo per GitHub Pages.
     print(f"Build ok: {len(pages)} pagine, {len(changed)} modificate")
 
 

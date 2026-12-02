@@ -18,8 +18,6 @@ env:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
   issues: write
 
 concurrency:
@@ -98,19 +96,26 @@ jobs:
             gh issue create --title "Report SEO $(date -u +%B\ %Y)" --body-file /tmp/report.md || true
           fi
 
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
+      - name: Pubblicazione su SiteGround (SSH + rsync)
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_SSH_KEY: ${{ secrets.SG_SSH_KEY }}
+          SG_SSH_PASSPHRASE: ${{ secrets.SG_SSH_PASSPHRASE }}
+        run: |
+          if [ -z "$SG_SSH_KEY" ] || [ -z "$SG_HOST" ]; then echo "Credenziali SiteGround mancanti: pubblicazione saltata."; exit 0; fi
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SG_SSH_KEY" > ~/.ssh/sg && chmod 600 ~/.ssh/sg
+          if [ -n "$SG_SSH_PASSPHRASE" ]; then ssh-keygen -p -q -P "$SG_SSH_PASSPHRASE" -N "" -f ~/.ssh/sg >/dev/null; fi
+          ssh-keyscan -p "$SG_PORT" "$SG_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          SSH="ssh -p $SG_PORT -i $HOME/.ssh/sg -o IdentitiesOnly=yes"
+          DOC="www/lacharmerie.com/public_html"
+          # Prima pubblicazione: sposta il vecchio WordPress in una cartella di backup non visibile dal web
+          $SSH "$SG_USER@$SG_HOST" "set -e; if [ -f $DOC/wp-config.php ]; then B=www/lacharmerie.com/wp-backup-\$(date +%Y%m%d-%H%M); mkdir -p \$B; shopt -s dotglob; for f in $DOC/*; do case \$(basename \$f) in .well-known) ;; *) mv \$f \$B/ ;; esac; done; echo WordPress spostato in \$B; fi"
+          rsync -az --delete --exclude '.well-known/' -e "$SSH" _site/ "$SG_USER@$SG_HOST:$DOC/"
+          rm -f ~/.ssh/sg
+          echo "Pubblicato su SiteGround"
 
       - name: IndexNow (Bing e altri motori)
         run: python scripts/indexnow.py
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
