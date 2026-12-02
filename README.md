@@ -52,8 +52,9 @@ python -m http.server 8000 --directory _site
 
 ## Hosting su SiteGround
 
-- Cartella pubblicata: `~/www/lacharmerie.com/public_html` (caricata con rsync dal workflow).
-- Secrets necessari: `SG_HOST`, `SG_USER`, `SG_PORT` (dati SSH di Site Tools), `SG_SSH_KEY` e `SG_SSH_PASSPHRASE` (chiave creata in Site Tools → Sviluppatori → Gestione chiavi SSH).
+- GitHub Actions costruisce il sito e lo pubblica nel ramo `deploy` del repository (con un file `VERSION`).
+- Su SiteGround un **cron job ogni 15 minuti** esegue `scripts/siteground_pull.sh`: se la versione è cambiata scarica il ramo `deploy` e aggiorna `~/www/lacharmerie.com/public_html`. Nessuna password o chiave necessaria (repository pubblico).
+- Log delle pubblicazioni: `~/www/lacharmerie.com/deploy.log`.
 - Il vecchio WordPress è stato spostato in `~/www/lacharmerie.com/wp-backup-AAAAMMGG-HHMM/` (database invariato): per ripristinarlo basta riportare quei file in `public_html`.
 - Regole server (HTTPS, redirect 301 dai vecchi URL, cache) in `static/.htaccess`.
 - DNS ed email restano su SiteGround.
