@@ -341,6 +341,29 @@ def build():
             f'<body><a href="{target}">La Charmerie</a></body></html>', encoding="utf-8")
 
     write_extras()
+    apply_base_path()
+
+
+def apply_base_path():
+    """Anteprima su eccellenzeestetiche.github.io/lacharmerie/: prefissa i percorsi interni.
+    Non usato quando il dominio e' attivo (live=true)."""
+    import os
+    base = "" if site.get("live") else os.environ.get("BASE_PATH", "").rstrip("/")
+    if not base:
+        return
+
+    def fix_srcset(m):
+        parts = [x.strip() for x in m.group(2).split(",")]
+        parts = [base + x if x.startswith("/") and not x.startswith("//") else x for x in parts]
+        return m.group(1) + ", ".join(parts) + '"'
+
+    for f in OUT.rglob("*.html"):
+        h = f.read_text(encoding="utf-8")
+        h = re.sub(r'((?:href|src|action)=")/(?!/)', lambda m: m.group(1) + base + "/", h)
+        h = re.sub(r'(srcset=")([^"]*)"', fix_srcset, h)
+        h = h.replace("url(/fonts/", "url(" + base + "/fonts/").replace("url=/", "url=" + base + "/")
+        f.write_text(h, encoding="utf-8")
+    print("Percorsi di anteprima con base", base)
 
 
 # ----------------------------------------------------------------- OG images

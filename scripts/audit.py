@@ -6,6 +6,7 @@ JSON-LD valido, link interni rotti, pagine nella sitemap, peso pagina.
 Scrive reports/audit-latest.md
 """
 import json
+import os
 import re
 import sys
 from html.parser import HTMLParser
@@ -63,6 +64,9 @@ def main():
         for l in p.links:
             if l.startswith("/") and not l.startswith("//"):
                 path = l.split("#")[0].split("?")[0]
+                base = os.environ.get("BASE_PATH", "").rstrip("/")
+                if base and path.startswith(base + "/"):
+                    path = path[len(base):]
                 t = SITE / path.lstrip("/")
                 if not (t.exists() or (t / "index.html").exists()):
                     errors.append(f"{rel}: link interno rotto → {l}")

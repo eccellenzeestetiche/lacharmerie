@@ -13,6 +13,9 @@ on:
         options: [none, article, optimize]
         default: none
 
+env:
+  BASE_PATH: /lacharmerie   # solo anteprima: ignorato quando site.json ha "live": true
+
 permissions:
   contents: write
   pages: write
