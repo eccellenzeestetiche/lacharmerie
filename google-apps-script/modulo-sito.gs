@@ -2,7 +2,7 @@
  * La Charmerie – richieste dal sito -> foglio "LA CHARMERIE | LEADS", scheda CONTATTI.
  *
  * Installazione (una volta sola, dall'account Google proprietario del foglio):
- *  1. Apri il foglio LEADS -> Estensioni -> Apps Script.
+ *  1. script.google.com -> Nuovo progetto (oppure dal foglio: Estensioni -> Apps Script).
  *  2. Incolla tutto questo file al posto del contenuto e salva.
  *  3. Esegui una volta la funzione "prova" (menu in alto) e autorizza l'accesso:
  *     aggiunge una riga di TEST nel foglio, che poi puoi cancellare.
@@ -11,6 +11,7 @@
  *  5. Copia l'URL che finisce con /exec e mettilo in src/data/site.json -> "sheet_endpoint".
  */
 
+var SPREADSHEET_ID = '1VWosBs_zV3cttmbOWUfzLSG2ZzdGR4JTqgriqN-BYUU';
 var SHEET_NAME = 'CONTATTI';
 var REFERRAL = 'SITO';
 var NOTIFY = 'lacharmeriegallarate@gmail.com';
@@ -40,7 +41,7 @@ function saveLead_(data) {
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
-    var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_NAME);
+    var sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(SHEET_NAME);
     var row = firstFreeRow_(sh);
     var note = [clean_(data.Messaggio), data.Pagina ? 'Pagina: ' + clean_(data.Pagina) : '']
       .filter(String).join(' – ');
