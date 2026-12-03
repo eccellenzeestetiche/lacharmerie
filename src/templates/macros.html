@@ -34,19 +34,25 @@
 <div class="form-card">
   <h2 class="h3" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">{{ title }}</h2>
   {% if subtitle %}<p style="color:var(--muted)">{{ subtitle }}</p>{% endif %}
-  <form class="form" action="{{ site.form_endpoint }}" method="POST" data-ajax="{{ id }}">
+  <form class="form" action="{{ site.sheet_endpoint or site.form_endpoint }}" method="POST" data-ajax="{{ id }}"{% if site.sheet_endpoint %} data-sheet="1"{% endif %}>
     <input type="hidden" name="_subject" value="Nuova richiesta dal sito – {{ title }}">
     <input type="hidden" name="_template" value="table">
     <input type="hidden" name="Pagina" value="{{ page.path }}">
     <div class="hp" aria-hidden="true"><label for="{{ id }}-h">Non compilare</label><input id="{{ id }}-h" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
-    <div><label for="{{ id }}-n">Nome e cognome *</label><input id="{{ id }}-n" name="Nome" required autocomplete="name"></div>
+    <div><label for="{{ id }}-n">Nome *</label><input id="{{ id }}-n" name="Nome" required autocomplete="given-name"></div>
+    <div><label for="{{ id }}-c">Cognome *</label><input id="{{ id }}-c" name="Cognome" required autocomplete="family-name"></div>
     <div><label for="{{ id }}-t">Telefono *</label><input id="{{ id }}-t" name="Telefono" type="tel" required autocomplete="tel" inputmode="tel"></div>
     <div><label for="{{ id }}-e">Email</label><input id="{{ id }}-e" name="email" type="email" autocomplete="email"></div>
-    <div><label for="{{ id }}-s">Sono interessata a</label>
+    <div><label for="{{ id }}-ci">Città</label><input id="{{ id }}-ci" name="Citta" autocomplete="address-level2"></div>
+    <div><label for="{{ id }}-o">Orario preferito per la chiamata</label>
+      <select id="{{ id }}-o" name="Orario">
+        <option value="">Indifferente</option><option>- Tra le 9 e le 12</option><option>- Tra le 12 e le 15</option><option>- Tra le 15 e 19</option>
+      </select></div>
+    <div class="full"><label for="{{ id }}-s">Sono interessata a</label>
       <select id="{{ id }}-s" name="Tipologia">
         <option>Trattamenti corpo</option><option>Trattamenti viso</option><option>Epilazione laser</option><option>Parrucchiere</option><option>Offerta nuove clienti</option><option>Altro</option>
       </select></div>
-    <div class="full"><label for="{{ id }}-m">Messaggio</label><textarea id="{{ id }}-m" name="Messaggio" placeholder="Raccontaci cosa desideri e quando preferisci essere richiamata"></textarea></div>
+    <div class="full"><label for="{{ id }}-m">Messaggio</label><textarea id="{{ id }}-m" name="Messaggio" placeholder="Raccontaci cosa desideri"></textarea></div>
     <label class="consent full"><input type="checkbox" required name="Consenso privacy" value="Sì"> <span>Ho letto l'<a href="{{ site.privacy_url }}" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattata. *</span></label>
     <div class="full"><button class="btn btn--gold" type="submit">Invia la richiesta</button></div>
     <p class="form-status" role="status" aria-live="polite"></p>

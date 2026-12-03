@@ -63,9 +63,11 @@
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = v; });
       btn.disabled = true; status.className = 'form-status'; status.textContent = 'Invio in corso…';
+      // Con data-sheet la richiesta va al Google Apps Script del foglio LEADS (text/plain evita il preflight CORS)
+      var sheet = form.hasAttribute('data-sheet');
       fetch(form.action, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        headers: sheet ? { 'Content-Type': 'text/plain;charset=utf-8' } : { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
