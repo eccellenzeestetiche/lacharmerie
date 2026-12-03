@@ -166,12 +166,13 @@
   ]
  },
  "new-skin-scrub-corpo": {
-  "w": 1000,
-  "h": 1000,
+  "w": 1600,
+  "h": 1067,
   "widths": [
    480,
    800,
-   1000
+   1200,
+   1600
   ]
  },
  "perfect-skin-peeling-viso": {
@@ -458,13 +459,13 @@
   ]
  },
  "skin-led-mask-maschera-viso": {
-  "w": 1600,
+  "w": 1351,
   "h": 2400,
   "widths": [
    480,
    800,
    1200,
-   1600
+   1351
   ]
  },
  "elena-fino-cosmetici": {
@@ -697,13 +698,12 @@
   ]
  },
  "skin-analyzer-spiegazione": {
-  "w": 1351,
-  "h": 2400,
+  "w": 941,
+  "h": 1672,
   "widths": [
    480,
    800,
-   1200,
-   1351
+   941
   ]
  },
  "salone-parrucchiere-laura-cliente": {
