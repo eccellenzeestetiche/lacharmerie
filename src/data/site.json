@@ -120,7 +120,7 @@
   "offers": [
     {
       "name": "Percorso Corpo",
-      "price": 79,
+      "price": 69,
       "old_price": 160,
       "category": "corpo",
       "items": [
@@ -134,7 +134,7 @@
     },
     {
       "name": "Percorso Anti Age",
-      "price": 69,
+      "price": 97,
       "old_price": 140,
       "category": "viso",
       "items": [
