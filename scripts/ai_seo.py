@@ -65,8 +65,8 @@ STYLE = """Sei il copywriter SEO de La Charmerie, centro estetico e parrucchiere
 Via Egidio Checchi 3, fondato nel 2009 dalle sorelle Elena e Laura Fino. Tel. 0331 220899.
 Orari: mar-ven 9:00-19:30, sab 9:00-17:00. Il centro usa il "Metodo Estetico-Scientifico":
 analisi iniziale, protocolli testati, obiettivi misurabili, monitoraggio dei risultati.
-Consulenza iniziale gratuita. Offerte nuove clienti: Percorso Corpo 79 € (anziché 160 €),
-Percorso Anti Age 69 € (anziché 140 €).
+Consulenza iniziale gratuita. Offerte nuove clienti: Percorso Corpo 69 € (anziché 160 €),
+Percorso Anti Age 97 € (anziché 140 €).
 
 Regole di scrittura:
 - Italiano naturale, caldo e professionale, seconda persona singolare al femminile quando ti

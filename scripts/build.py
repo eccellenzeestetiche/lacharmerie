@@ -140,18 +140,18 @@ HOME_FAQ = [
     {"q": "La prima consulenza è gratuita?", "a": "Sì. La consulenza iniziale, con l'analisi delle tue esigenze, è gratuita e senza impegno."},
     {"q": "Fate sia estetica sia parrucchiere?", "a": "Sì, La Charmerie è un centro estetico e parrucchiere: trattamenti viso, corpo, epilazione laser, tagli, colorazioni bio, extension e acconciature, tutto in un unico posto."},
     {"q": "Come posso prenotare?", "a": "Puoi chiamarci allo 0331 220899, scriverci a lacharmeriegallarate@gmail.com oppure compilare il modulo di prenotazione online: ti richiamiamo noi."},
-    {"q": "Ci sono offerte per le nuove clienti?", "a": "Sì: il Percorso Corpo a 79 € anziché 160 € e il Percorso Anti Age a 69 € anziché 140 €."},
+    {"q": "Ci sono offerte per le nuove clienti?", "a": "Sì: il Percorso Corpo a 69 € anziché 160 € e il Percorso Anti Age a 97 € anziché 140 €."},
 ]
 CAT_FAQ = {
     "viso": [
         {"q": "Qual è il trattamento viso più adatto a me?", "a": "Dipende dal tipo di pelle e dagli obiettivi. Per questo ogni percorso inizia con un'analisi gratuita della pelle, da cui nasce un protocollo personalizzato."},
         {"q": "I trattamenti viso sono adatti anche agli uomini?", "a": "Sì, tutti i nostri trattamenti viso sono adatti anche alla pelle maschile."},
-        {"q": "C'è un'offerta per provare un trattamento anti age?", "a": "Sì, il Percorso Anti Age per nuove clienti costa 69 € anziché 140 €."},
+        {"q": "C'è un'offerta per provare un trattamento anti age?", "a": "Sì, il Percorso Anti Age per nuove clienti costa 97 € anziché 140 €."},
     ],
     "corpo": [
         {"q": "Qual è il trattamento migliore contro la cellulite?", "a": "Non esiste un trattamento unico: dipende dal tipo di cellulite, dalla ritenzione e dal tono della pelle. Spesso combiniamo onda acustica, pressoterapia e bendaggi in un percorso su misura."},
         {"q": "L'epilazione laser è adatta a tutti i fototipi?", "a": "Utilizziamo un laser diodo 808 nm con raffreddamento integrato, indicato per tutti i fototipi, anche su pelle abbronzata, sempre dopo una valutazione."},
-        {"q": "C'è un'offerta per iniziare un percorso corpo?", "a": "Sì, il Percorso Corpo per nuove clienti costa 79 € anziché 160 €."},
+        {"q": "C'è un'offerta per iniziare un percorso corpo?", "a": "Sì, il Percorso Corpo per nuove clienti costa 69 € anziché 160 €."},
     ],
     "capelli": [
         {"q": "Fate servizi parrucchiere anche per uomo?", "a": "Sì, offriamo tagli e servizi dedicati sia alle donne sia agli uomini."},
