@@ -43,4 +43,4 @@ Nessun trattamento fa miracoli da solo. Bere a sufficienza, muoversi ogni giorno
 
 ## Prova il nostro percorso corpo
 
-Per le nuove clienti c'è il **Percorso Corpo a 79 € anziché 160 €**: il modo migliore per capire quale combinazione funziona per te. [Richiedilo qui](/appointment/?offerta=corpo).
+Per le nuove clienti c'è il **Percorso Corpo a 69 € anziché 160 €**: il modo migliore per capire quale combinazione funziona per te. [Richiedilo qui](/appointment/?offerta=corpo).

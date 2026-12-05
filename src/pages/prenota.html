@@ -21,7 +21,7 @@
 <script>
 (function(){var q=new URLSearchParams(location.search),s=document.getElementById('prenota-s'),m=document.getElementById('prenota-m');
 if(!s)return;var o=q.get('offerta'),t=q.get('trattamento');
-if(o){s.value='Offerta nuove clienti';m.value='Vorrei informazioni sull\'offerta '+(o==='corpo'?'Percorso Corpo (79 €)':'Percorso Anti Age (69 €)')+'.';}
+if(o){s.value='Offerta nuove clienti';m.value='Vorrei informazioni sull\'offerta '+(o==='corpo'?'Percorso Corpo (69 €)':'Percorso Anti Age (97 €)')+'.';}
 if(t){var map={{ slug_map|tojson }};var c=map[t];if(c){s.value=c[1];m.value='Vorrei prenotare: '+c[0]+'.';}}})();
 </script>
 {% endblock %}

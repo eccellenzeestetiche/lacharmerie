@@ -1,51 +1,51 @@
 {
  "/": {
   "date": "2026-12-05",
-  "hash": "d58510c44ddc96fe"
+  "hash": "15b3aef948944a91"
  },
  "/about/": {
   "date": "2026-12-05",
-  "hash": "cf1884d32200a364"
+  "hash": "1e0ac10e7fac1bcc"
  },
  "/appointment/": {
-  "date": "2026-12-03",
-  "hash": "64f8bbed8980136b"
+  "date": "2026-12-05",
+  "hash": "866b87e514b85d12"
  },
  "/blog/": {
   "date": "2026-12-05",
-  "hash": "7caffd71edec2065"
+  "hash": "1611b0ad2456366b"
  },
  "/blog/caduta-capelli-analisi-microcamera/": {
   "date": "2026-12-05",
-  "hash": "d44f72afd538046b"
+  "hash": "2ccc6d917471239c"
  },
  "/blog/cellulite-onda-acustica-o-pressoterapia/": {
   "date": "2026-12-05",
-  "hash": "56d017f6e530ceca"
+  "hash": "5503b9e25825e2bb"
  },
  "/blog/come-scegliere-centro-estetico-gallarate/": {
   "date": "2026-12-05",
-  "hash": "64bfe07b44ff0951"
+  "hash": "f2df54e1394e453b"
  },
  "/blog/epilazione-laser-diodo-guida/": {
   "date": "2026-12-05",
-  "hash": "56ca64081d82ebf3"
+  "hash": "9585f9ba8ac88075"
  },
  "/blog/needling-viso-cos-e-come-funziona/": {
   "date": "2026-12-05",
-  "hash": "df854c26931ca188"
+  "hash": "a6bbf9a24e56adb3"
  },
  "/blog/pelle-secca-inverno-viso-gallarate/": {
   "date": "2026-12-05",
-  "hash": "4daacb8f544a9a19"
+  "hash": "9fe5be8e2a221e7d"
  },
  "/blog/skin-analyzer-analisi-pelle/": {
   "date": "2026-12-05",
-  "hash": "33b7ec3e26e6e241"
+  "hash": "cf1881013a96c9bb"
  },
  "/contact/": {
   "date": "2026-12-05",
-  "hash": "504c38adb3cdde33"
+  "hash": "543eafef5b105465"
  },
  "/il-metodo/": {
   "date": "2026-12-03",
@@ -61,11 +61,11 @@
  },
  "/trattamenti-corpo-gallarate/": {
   "date": "2026-12-05",
-  "hash": "bf49cb58d91943d9"
+  "hash": "75fd68d79dfdf0d3"
  },
  "/trattamenti-viso-gallarate/": {
   "date": "2026-12-05",
-  "hash": "4d8e841e78fb2e6d"
+  "hash": "0581d623f87f1c17"
  },
  "/trattamenti/": {
   "date": "2026-12-03",
@@ -81,7 +81,7 @@
  },
  "/trattamenti/biolift/": {
   "date": "2026-12-05",
-  "hash": "598e52fc4ed0d270"
+  "hash": "26dfb063c2ecdefd"
  },
  "/trattamenti/colorazioni-bio/": {
   "date": "2026-12-03",
@@ -89,11 +89,11 @@
  },
  "/trattamenti/epilazione-laser-gallarate/": {
   "date": "2026-12-05",
-  "hash": "3165e133df535785"
+  "hash": "ba12ef286e9f8fbe"
  },
  "/trattamenti/global-age-performance/": {
   "date": "2026-12-05",
-  "hash": "9041e380cc42b36d"
+  "hash": "5c04f801df690b1f"
  },
  "/trattamenti/hair-extension-gallarate/": {
   "date": "2026-12-03",
@@ -101,15 +101,15 @@
  },
  "/trattamenti/needling-viso-gallarate/": {
   "date": "2026-12-05",
-  "hash": "4510693cccd2b61c"
+  "hash": "7e2b9f9466788c81"
  },
  "/trattamenti/new-skin/": {
   "date": "2026-12-05",
-  "hash": "39e05ba062d92cde"
+  "hash": "df82278f35df62d7"
  },
  "/trattamenti/onda-acustica-cellulite/": {
   "date": "2026-12-05",
-  "hash": "7b08e438defe7e88"
+  "hash": "93f91d05fdf571c8"
  },
  "/trattamenti/oxy-station/": {
   "date": "2026-12-03",
@@ -117,23 +117,23 @@
  },
  "/trattamenti/perfect-body/": {
   "date": "2026-12-05",
-  "hash": "df8c7b5793199969"
+  "hash": "cf6b306a1915efe2"
  },
  "/trattamenti/perfect-skin/": {
   "date": "2026-12-05",
-  "hash": "88901f4b76526f3a"
+  "hash": "db47a019ab8fee88"
  },
  "/trattamenti/personal-bio-trainer-dhea/": {
   "date": "2026-12-05",
-  "hash": "44296fdd4e02211f"
+  "hash": "0275be05d4429150"
  },
  "/trattamenti/pressoterapia-gallarate/": {
   "date": "2026-12-05",
-  "hash": "293d2ea6210b1c3a"
+  "hash": "bf71b7aa0eb23db7"
  },
  "/trattamenti/pulizia-viso-gallarate/": {
   "date": "2026-12-05",
-  "hash": "fa9c288c33cf1db5"
+  "hash": "428dd2599d4e7620"
  },
  "/trattamenti/ricostruzione-capelli/": {
   "date": "2026-12-03",
@@ -145,11 +145,11 @@
  },
  "/trattamenti/skin-analyzer-gallarate/": {
   "date": "2026-12-05",
-  "hash": "0928c9929169078b"
+  "hash": "1d7dcfe036cd3386"
  },
  "/trattamenti/skin-led-mask/": {
   "date": "2026-12-05",
-  "hash": "c5d753a2dfe610cd"
+  "hash": "7b4f6509e2c7f306"
  },
  "/trattamenti/stiratura-capelli/": {
   "date": "2026-12-03",
@@ -165,6 +165,6 @@
  },
  "/zone-servite/": {
   "date": "2026-12-05",
-  "hash": "1da32d4b1600bde0"
+  "hash": "520609589c7c3b9d"
  }
 }
