@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /changed-urls.json
+
+Sitemap: https://lacharmerie.com/sitemap.xml

@@ -1,0 +1,52 @@
+# La Charmerie – sito statico su SiteGround (generato da GitHub)
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# HTTPS obbligatorio e dominio senza www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://lacharmerie.com/$1 [R=301,L]
+
+# Vecchi indirizzi WordPress -> pagine nuove (301 permanenti, utili alla SEO)
+RewriteRule ^(shop|shop-2|cart-2|checkout-2|my-account-2|wishlist)/?$ / [R=301,L]
+RewriteRule ^chi-siamo/?$ /about/ [R=301,L]
+RewriteRule ^contatti/?$ /contact/ [R=301,L]
+RewriteRule ^prenota/?$ /appointment/ [R=301,L]
+RewriteRule ^feed/?$ /feed.xml [R=301,L]
+RewriteRule ^sitemap\.rss$ /feed.xml [R=301,L]
+RewriteRule ^(post|page)-sitemap\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^sitemap_index\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^wp-(admin|login\.php|content|includes)(/.*)?$ / [R=301,L]
+RewriteRule ^xmlrpc\.php$ - [F,L]
+</IfModule>
+
+# Compressione
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/xml application/xml application/rss+xml application/json image/svg+xml text/plain
+</IfModule>
+
+# Cache: HTML sempre aggiornato, risorse statiche a lungo
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|xml|txt|json)$">
+Header set Cache-Control "public, max-age=300, must-revalidate"
+</FilesMatch>
+<FilesMatch "\.(webp|jpg|jpeg|png|ico|svg|woff2|mp4)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType application/manifest+json .webmanifest
